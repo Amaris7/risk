@@ -7,7 +7,7 @@ En webbsida som matchar Karlstads universitets masterprogram **Riskhantering i s
 | Fil | Vad den gör |
 |---|---|
 | `index.html` | Den färdiga sidan, en fristående fil som kan läggas på vilket webbhotell som helst |
-| `uppdatera.sh` | Hämtar nya annonser och bygger om `index.html` i ett steg |
+| `uppdatera.sh` | Hämtar nya annonser, kopierar in kurskalendern och bygger om `index.html`. `./uppdatera.sh kalender` eller `./uppdatera.sh annonser` gör bara det ena |
 | `skript/hamta_annonser.py` | Hämtar och filtrerar annonser. Sökord, filter, arbetsområden och kurskoppling står överst i filen |
 | `skript/bygg_sida.py` | Lägger in datan i mallen och skriver `index.html` |
 | `skript/mall.html` | Sidans utseende, texter och flikar. `__DATA__` ersätts med annonsdatan |
@@ -26,10 +26,12 @@ Allt kräver bara Python 3, inga extra paket.
 ## Uppdatera för hand
 
 ```bash
-./uppdatera.sh
+./uppdatera.sh            # både annonser och kalender
+./uppdatera.sh kalender   # bara kalendern, tar några sekunder
+./uppdatera.sh annonser   # bara annonserna
 ```
 
-Det tar ungefär en minut. Om API:et inte svarar (färre än 200 annonser) avbryts körningen och den gamla datan behålls.
+Annonserna tar ungefär en minut att hämta. Om API:et inte svarar (färre än 200 annonser) avbryts körningen och den gamla datan behålls.
 
 ## Automatisk veckouppdatering
 
