@@ -1,20 +1,20 @@
 {
  "statistik": {
-  "antal": 1227,
+  "antal": 1206,
   "fakta": {
-   "annonser": 1227,
-   "aktuella": 118,
-   "hog_matchning": 479,
-   "orter": 177,
-   "arbetsgivare": 657,
+   "annonser": 1206,
+   "aktuella": 95,
+   "hog_matchning": 470,
+   "orter": 176,
+   "arbetsgivare": 638,
    "nyexaminerade": 27,
    "klimat": 39,
    "klimat_procent": 3,
    "klimat_omst": 22,
    "klimat_omst_procent": 2,
-   "kraver_erfarenhet": 966,
-   "kraver_inte_erfarenhet": 261,
-   "erfarenhet_bara_ruta": 201
+   "kraver_erfarenhet": 955,
+   "kraver_inte_erfarenhet": 251,
+   "erfarenhet_bara_ruta": 196
   },
   "roller": [
    {
@@ -34,12 +34,12 @@
      "Beredskaps- och säkerhetssamordnare",
      "Säkerhetssamordnare",
      "Säkerhetssamordnare med fokus",
-     "Beredskaps- & säkerhetssamordnare"
+     "Ulricehamns Energi AB söker beredskaps- och säkerhetssamordnare"
     ],
     "arbetsgivare": [
      "Hylte kommun",
-     "Kommunledningsförvaltningen, Stabsavdelningen",
-     "Telge Nät"
+     "Ulricehamns Energi",
+     "Kultur- och fritidsförvaltningen"
     ],
     "kurser": [
      "RHAD21/RHAD31",
@@ -54,8 +54,8 @@
      ],
      [
       "Erfarenhet av beredskap/kris",
-      12,
-      50
+      13,
+      54
      ],
      [
       "Säkerhetsprövning",
@@ -72,8 +72,8 @@
    {
     "namn": "Beredskapssamordnare",
     "beskrivning": "Samordnar kommunens, regionens eller myndighetens krisberedskap och civila försvar: RSA, beredskapsplaner, krisledningsorganisation, övningar och utbildning.",
-    "antal": 151,
-    "aktuella": 15,
+    "antal": 146,
+    "aktuella": 9,
     "klimat": [
      3,
      2
@@ -85,13 +85,13 @@
     "titlar": [
      "Beredskapssamordnare",
      "Säkerhets- och beredskapssamordnare",
-     "Krisberedskapssamordnare",
-     "Samordnare"
+     "Samordnare",
+     "Krisberedskapssamordnare"
     ],
     "arbetsgivare": [
      "Livsmedelsverket",
      "Region Västernorrland",
-     "Norrköpings kommun"
+     "Tillväxtverket"
     ],
     "kurser": [
      "RHAD21/RHAD31",
@@ -101,48 +101,48 @@
     "krav": [
      [
       "Akademisk examen",
-      116,
+      112,
       77
      ],
      [
       "Säkerhetsprövning",
-      111,
-      74
+      105,
+      72
      ],
      [
       "Erfarenhet av beredskap/kris",
-      84,
-      56
+      80,
+      55
      ],
      [
       "Körkort",
-      82,
-      54
+      78,
+      53
      ]
     ]
    },
    {
     "namn": "Beredskapshandläggare & -planerare",
     "beskrivning": "Handlägger och utvecklar beredskapsplanering på länsstyrelser, civilområden och statliga myndigheter, ofta med fokus på höjd beredskap.",
-    "antal": 132,
-    "aktuella": 4,
+    "antal": 135,
+    "aktuella": 8,
     "klimat": [
      1,
      1
     ],
     "omst": [
-     0,
-     0
+     1,
+     1
     ],
     "titlar": [
      "Beredskapshandläggare",
      "Beredskapsstrateg",
      "Säkerhets- och beredskapschef",
-     "Kvalificerad Beredskapshandläggare"
+     "Handläggare"
     ],
     "arbetsgivare": [
      "Tillväxtverket",
-     "Livsmedelsverket",
+     "Länsstyrelsen i Hallands län, Beredskapsenheten",
      "LÄNSSTYRELSEN SKÅNE, Civilområdeskansliet"
     ],
     "kurser": [
@@ -152,32 +152,32 @@
     ],
     "krav": [
      [
-      "Säkerhetsprövning",
-      97,
-      73
+      "Akademisk examen",
+      96,
+      71
      ],
      [
-      "Akademisk examen",
-      94,
+      "Säkerhetsprövning",
+      96,
       71
      ],
      [
       "Erfarenhet av beredskap/kris",
-      74,
-      56
+      78,
+      58
      ],
      [
       "Svenskt medborgarskap",
-      71,
-      54
+      72,
+      53
      ]
     ]
    },
    {
     "namn": "Civilt försvar & totalförsvar",
     "beskrivning": "Roller som bygger upp det civila försvaret: planering för höjd beredskap, krigsorganisation, försörjningsberedskap och samverkan med Försvarsmakten.",
-    "antal": 83,
-    "aktuella": 3,
+    "antal": 88,
+    "aktuella": 7,
     "klimat": [
      0,
      0
@@ -195,7 +195,7 @@
     "arbetsgivare": [
      "Myndigheten för civilt försvar",
      "FOI Totalförsvarets Forskningsinstitut",
-     "Socialstyrelsen"
+     "RISE Research Institutes of Sweden AB"
     ],
     "kurser": [
      "RHAD21/RHAD31",
@@ -205,22 +205,22 @@
     "krav": [
      [
       "Akademisk examen",
-      64,
+      68,
       77
      ],
      [
       "Säkerhetsprövning",
-      52,
+      55,
       63
      ],
      [
       "Erfarenhet av beredskap/kris",
-      44,
-      53
+      45,
+      51
      ],
      [
       "Svenskt medborgarskap",
-      33,
+      35,
       40
      ]
     ]
@@ -228,8 +228,8 @@
    {
     "namn": "Säkerhetssamordnare",
     "beskrivning": "Samordnar en organisations säkerhetsarbete: riskbedömningar, incidenthantering, säkerhetsrutiner och ofta även krisberedskap.",
-    "antal": 169,
-    "aktuella": 15,
+    "antal": 154,
+    "aktuella": 3,
     "klimat": [
      1,
      1
@@ -246,8 +246,8 @@
     ],
     "arbetsgivare": [
      "Statens institutionsstyrelse",
-     "Migrationsverket, Huvudkontor, Säkerhetsavdelningen",
-     "Infranord AB, Syd Underhåll"
+     "Statens institutionsstyrelse (SIS) - Platsbanken",
+     "Centio"
     ],
     "kurser": [
      "RHAD39",
@@ -257,31 +257,31 @@
     "krav": [
      [
       "Akademisk examen",
-      124,
-      73
+      115,
+      75
      ],
      [
       "Säkerhetsprövning",
-      111,
+      102,
       66
      ],
      [
       "Körkort",
-      86,
-      51
+      80,
+      52
      ],
      [
       "Erfarenhet av säkerhet/risk",
-      76,
-      45
+      73,
+      47
      ]
     ]
    },
    {
     "namn": "Säkerhetsstrateg & säkerhetschef",
     "beskrivning": "Strategiskt ansvar för säkerhet, beredskap och kontinuitet. Ofta krav på erfarenhet och ledningsförmåga.",
-    "antal": 165,
-    "aktuella": 18,
+    "antal": 156,
+    "aktuella": 7,
     "klimat": [
      0,
      0
@@ -309,22 +309,22 @@
     "krav": [
      [
       "Akademisk examen",
-      113,
-      68
+      109,
+      70
      ],
      [
       "Säkerhetsprövning",
-      105,
+      100,
       64
      ],
      [
       "Erfarenhet av säkerhet/risk",
-      91,
-      55
+      88,
+      56
      ],
      [
       "Körkort",
-      61,
+      58,
       37
      ]
     ]
@@ -332,8 +332,8 @@
    {
     "namn": "Säkerhetsskydd",
     "beskrivning": "Säkerhetsskyddschefer och handläggare som skyddar säkerhetskänslig verksamhet. Kräver oftast kompletterande kunskap om säkerhetsskyddslagen.",
-    "antal": 43,
-    "aktuella": 7,
+    "antal": 52,
+    "aktuella": 12,
     "klimat": [
      0,
      0
@@ -345,47 +345,47 @@
     "titlar": [
      "Säkerhetsskyddsspecialist",
      "Säkerhetsskyddschef",
-     "Biträdande säkerhetsskyddschef",
-     "Säkerhets- och säkerhetsskyddschef"
+     "Säkerhetsskyddssamordnare",
+     "Biträdande säkerhetsskyddschef"
     ],
     "arbetsgivare": [
-     "Svenska Kraftnät",
      "Combitech AB",
+     "Avaron AB",
      "IT-avdelningen, Enheten för säkerhet IT"
     ],
     "kurser": [
      "RHAD39",
      "RHAD21/RHAD31",
-     "RHAD38"
+     "RHAD35"
     ],
     "krav": [
      [
       "Säkerhetsprövning",
-      38,
-      88
+      45,
+      87
      ],
      [
       "Erfarenhet av säkerhet/risk",
-      33,
-      77
+      41,
+      79
      ],
      [
       "Akademisk examen",
-      28,
-      65
+      30,
+      58
      ],
      [
       "Svenskt medborgarskap",
-      25,
-      58
+      27,
+      52
      ]
     ]
    },
    {
     "namn": "Trygghet & brottsförebyggande",
     "beskrivning": "Arbetar lokalt med trygghetsskapande och brottsförebyggande åtgärder, ofta i kommuner och bostadsbolag.",
-    "antal": 92,
-    "aktuella": 12,
+    "antal": 82,
+    "aktuella": 5,
     "klimat": [
      0,
      0
@@ -397,13 +397,13 @@
     "titlar": [
      "Trygghetssamordnare",
      "Brottsförebyggande samordnare",
-     "Verksamhetsutvecklare",
-     "Trygghetsstrateg"
+     "Enhetschef",
+     "Brottsförebyggande specialist brottsbekämpningsavdelningen"
     ],
     "arbetsgivare": [
      "Bolagsverket, Brottsförebyggande avdelningen",
-     "Malmö Stad",
-     "Skatteverket"
+     "Örebro kommun",
+     "Malmö Stad"
     ],
     "kurser": [
      "RHAD12/RHAD22",
@@ -413,31 +413,31 @@
     "krav": [
      [
       "Akademisk examen",
-      66,
-      72
+      61,
+      74
      ],
      [
       "Tidigare erfarenhet",
-      48,
-      52
+      44,
+      54
      ],
      [
       "Säkerhetsprövning",
-      36,
-      39
+      33,
+      40
      ],
      [
       "Körkort",
       26,
-      28
+      32
      ]
     ]
    },
    {
     "namn": "Kontinuitetshantering",
     "beskrivning": "Ser till att verksamheten fungerar vid störningar: kontinuitetsplaner, beroendeanalyser och övningar.",
-    "antal": 11,
-    "aktuella": 0,
+    "antal": 12,
+    "aktuella": 1,
     "klimat": [
      0,
      0
@@ -449,13 +449,13 @@
     "titlar": [
      "Kontinuitetsspecialist",
      "Kontinuitetsansvarig",
-     "Verksamhetsutvecklare inom säkerhet",
-     "Verksamhetsutvecklare inom kontinuitets- och beredskap"
+     "Kris- och kontinuitetssamordnare Drift",
+     "Verksamhetsutvecklare inom säkerhet"
     ],
     "arbetsgivare": [
      "Riksbanken",
      "Försäkringskassan",
-     "Peab Sweden AB"
+     "Svenska Kraftnät"
     ],
     "kurser": [
      "RHAD21/RHAD31",
@@ -465,31 +465,31 @@
     "krav": [
      [
       "Akademisk examen",
-      9,
-      82
+      10,
+      83
      ],
      [
       "Tidigare erfarenhet",
       6,
-      55
+      50
+     ],
+     [
+      "Erfarenhet av beredskap/kris",
+      4,
+      33
      ],
      [
       "Säkerhetsprövning",
       4,
-      36
-     ],
-     [
-      "Svenskt medborgarskap",
-      4,
-      36
+      33
      ]
     ]
    },
    {
     "namn": "Riskanalytiker & riskkonsult",
     "beskrivning": "Analyserar och bedömer risker, på myndighet, i industri eller som konsult. Inkluderar även finansiella riskroller, som är mer angränsande.",
-    "antal": 45,
-    "aktuella": 6,
+    "antal": 42,
+    "aktuella": 5,
     "klimat": [
      1,
      2
@@ -501,13 +501,13 @@
     "titlar": [
      "Risk Manager",
      "Senior riskkonsult",
-     "Riskanalytiker",
-     "Senior Risk Manager"
+     "Senior Risk Manager",
+     "Internrevisor med intresse för styrning"
     ],
     "arbetsgivare": [
      "Swedbank",
      "Ernst & Young AB",
-     "Centio"
+     "Framtiden AB"
     ],
     "kurser": [
      "RHAD01/RHAD02",
@@ -516,34 +516,34 @@
     ],
     "krav": [
      [
-      "Erfarenhet av säkerhet/risk",
-      19,
-      42
+      "Akademisk examen",
+      20,
+      48
      ],
      [
-      "Akademisk examen",
-      19,
-      42
+      "Erfarenhet av säkerhet/risk",
+      16,
+      38
      ],
      [
       "Engelska i tal och skrift",
       16,
-      36
+      38
      ],
      [
       "Flera års erfarenhet",
       14,
-      31
+      33
      ]
     ]
    },
    {
     "namn": "Klimatanpassning",
     "beskrivning": "Strateger och projektledare som arbetar med klimatanpassning, översvämnings- och skredrisker i fysisk planering.",
-    "antal": 29,
-    "aktuella": 0,
+    "antal": 30,
+    "aktuella": 2,
     "klimat": [
-     29,
+     30,
      100
     ],
     "omst": [
@@ -552,9 +552,9 @@
     ],
     "titlar": [
      "Expert inom klimatanpassning",
+     "Projektledare",
      "Konsult inom klimatanpassning",
-     "VA- och dagvattenutredare inom klimatanpassning",
-     "Hydraulisk VA-modellör med inriktning mot klimatanpassning"
+     "VA- och dagvattenutredare inom klimatanpassning"
     ],
     "arbetsgivare": [
      "Ramboll Sverige AB, UMEÅ",
@@ -570,46 +570,46 @@
      [
       "Akademisk examen",
       25,
-      86
+      83
      ],
      [
       "Tidigare erfarenhet",
       19,
-      66
+      63
      ],
      [
       "Projektledning",
       14,
-      48
+      47
      ],
      [
       "Engelska i tal och skrift",
       13,
-      45
+      43
      ]
     ]
    },
    {
     "namn": "Klimatomställning & energi",
     "beskrivning": "Klimat-, miljö- och energistrateger som arbetar med att minska utsläpp och energianvändning. Angränsande till programmet: klimatfrågan är gemensam, men fokus är omställning snarare än risk.",
-    "antal": 22,
-    "aktuella": 2,
+    "antal": 21,
+    "aktuella": 1,
     "klimat": [
      0,
      0
     ],
     "omst": [
-     22,
+     21,
      100
     ],
     "titlar": [
      "Klimat- och energistrateg",
      "Klimatstrateg",
      "Miljö- och klimatstrateg",
-     "Handläggare"
+     "Miljökonsult"
     ],
     "arbetsgivare": [
-     "Naturvårdsverket",
+     "Agile Resources AB",
      "LÄNSSTYRELSEN I SÖDERMANLANDS LÄN",
      "Eskilstuna kommun, Kommunledningskontoret"
     ],
@@ -621,34 +621,34 @@
     "krav": [
      [
       "Akademisk examen",
-      16,
-      73
+      14,
+      67
      ],
      [
       "Tidigare erfarenhet",
-      12,
-      55
+      11,
+      52
      ],
      [
       "Körkort",
-      9,
-      41
+      8,
+      38
      ],
      [
       "Säkerhetsprövning",
       7,
-      32
+      33
      ]
     ]
    },
    {
     "namn": "Skadeförebyggande & räddningstjänst",
     "beskrivning": "Förebyggande arbete mot olyckor och skador: trafiksäkerhet, räddningstjänstens förebyggande verksamhet och olycksutredning.",
-    "antal": 80,
-    "aktuella": 9,
+    "antal": 84,
+    "aktuella": 13,
     "klimat": [
      2,
-     3
+     2
     ],
     "omst": [
      0,
@@ -657,8 +657,8 @@
     "titlar": [
      "Brandingenjör",
      "Räddningschef",
-     "Brandinspektör/Brandingenjör",
-     "Depåmedarbetare inom trafiksäkerhet"
+     "Projektledare inom ubåtssystem & ubåtsräddning",
+     "Brandinspektör/Brandingenjör"
     ],
     "arbetsgivare": [
      "Myndigheten för civilt försvar",
@@ -674,30 +674,30 @@
      [
       "Körkort",
       57,
-      71
+      68
      ],
      [
       "Säkerhetsprövning",
-      36,
-      45
+      41,
+      49
      ],
      [
       "Tidigare erfarenhet",
-      28,
-      35
+      32,
+      38
      ],
      [
       "Svenskt medborgarskap",
-      21,
-      26
+      24,
+      29
      ]
     ]
    },
    {
     "namn": "Krisledning & krisstöd",
     "beskrivning": "Krishantering, krisledning och krisstöd, ofta i regioner, myndigheter och företag.",
-    "antal": 19,
-    "aktuella": 3,
+    "antal": 17,
+    "aktuella": 1,
     "klimat": [
      0,
      0
@@ -708,40 +708,40 @@
     ],
     "titlar": [
      "Kommunikatör inom kriskommunikation",
-     "Biträdande avdelningschef krisberedskap och civilförsvar",
-     "Kommunikatör med fokus",
-     "Kommunikatör med ansvar för press- och kriskommunikation"
+     "Verksamhetsutvecklare i krisberedskap inom vård och omsorg",
+     "Luftfartsverket söker senior kriskommunikatör",
+     "Senior upphandlingsstrateg inom krisberedskap"
     ],
     "arbetsgivare": [
      "Funktionsrätt Sverige",
      "Avaron AB",
-     "Jordbruksverket, Avdelningen för krisberedskap och civilt försvar"
+     "Soros Consulting AB"
     ],
     "kurser": [
      "RHAD21/RHAD31",
      "RHAD39",
-     "RHAD01/RHAD02"
+     "RHAD03"
     ],
     "krav": [
      [
       "Akademisk examen",
-      15,
-      79
+      12,
+      71
      ],
      [
       "Erfarenhet av beredskap/kris",
-      11,
-      58
+      10,
+      59
      ],
      [
       "Flera års erfarenhet",
       8,
-      42
+      47
      ],
      [
       "Säkerhetsprövning",
-      7,
-      37
+      6,
+      35
      ]
     ]
    },
@@ -749,10 +749,10 @@
     "namn": "Analytiker & utredare",
     "beskrivning": "Andra analytiker-, utredar- och samordnarroller med koppling till risk, beredskap eller säkerhet.",
     "antal": 79,
-    "aktuella": 9,
+    "aktuella": 7,
     "klimat": [
-     1,
-     1
+     0,
+     0
     ],
     "omst": [
      0,
@@ -760,48 +760,48 @@
     ],
     "titlar": [
      "Säkerhetshandläggare",
-     "Utredare inriktning kvalitet och produktsäkerhet",
      "Säkerhetsanalytiker",
+     "Utredare inriktning kvalitet och produktsäkerhet",
      "Expert inom civil beredskap"
     ],
     "arbetsgivare": [
      "Fortifikationsverket",
      "Migrationsverket, Operativ verksamhet, Nationella operativa avdelningen",
-     "Riksbanken"
+     "Försvarsmakten"
     ],
     "kurser": [
      "RHAD39",
-     "RHAD38",
-     "RHAD21/RHAD31"
+     "RHAD21/RHAD31",
+     "RHAD38"
     ],
     "krav": [
      [
       "Säkerhetsprövning",
-      62,
-      78
+      60,
+      76
      ],
      [
       "Akademisk examen",
-      57,
-      72
+      59,
+      75
      ],
      [
       "Svenskt medborgarskap",
-      55,
-      70
+      51,
+      65
      ],
      [
       "Engelska i tal och skrift",
-      31,
-      39
+      32,
+      41
      ]
     ]
    },
    {
     "namn": "Övrigt",
     "beskrivning": "Annonser som inte passade in i någon av grupperna ovan.",
-    "antal": 83,
-    "aktuella": 13,
+    "antal": 84,
+    "aktuella": 12,
     "klimat": [
      1,
      1
@@ -817,33 +817,33 @@
      "Enhetschef"
     ],
     "arbetsgivare": [
-     "Livsmedelsverket",
      "Försäkringskassan",
-     "Techrytera AB"
+     "Techrytera AB",
+     "Livsmedelsverket"
     ],
     "kurser": [
      "RHAD21/RHAD31",
      "RHAD35",
-     "RHAD39"
+     "RHAD01/RHAD02"
     ],
     "krav": [
      [
       "Akademisk examen",
-      46,
-      55
+      49,
+      58
      ],
      [
       "Säkerhetsprövning",
-      30,
-      36
+      32,
+      38
      ],
      [
       "Svenska i tal och skrift",
-      28,
-      34
+      29,
+      35
      ],
      [
-      "Körkort",
+      "Engelska i tal och skrift",
       24,
       29
      ]
@@ -853,19 +853,19 @@
   "omraden": [
    [
     "Krisberedskap & civilt försvar",
-    600
+    601
    ],
    [
     "Säkerhet & trygghet",
-    452
+    435
    ],
    [
     "Skadeförebyggande & personsäkerhet",
-    157
+    150
    ],
    [
     "Riskanalys & riskkonsult",
-    72
+    67
    ],
    [
     "Klimatanpassning & naturolyckor",
@@ -873,144 +873,132 @@
    ],
    [
     "Finansiell & operativ risk (angränsande)",
-    26
-   ],
-   [
-    "Kontinuitetshantering",
     24
    ],
    [
+    "Kontinuitetshantering",
+    23
+   ],
+   [
     "Riskkommunikation",
-    4
+    3
    ]
   ],
   "nyckelord": [
    [
     "utbildning",
-    926
+    905
    ],
    [
     "säkerhetsprövning",
-    702
+    706
    ],
    [
     "samverkan",
-    633
+    619
    ],
    [
     "krisberedskap",
-    508
+    502
    ],
    [
     "civilt försvar",
-    443
+    436
    ],
    [
     "körkort",
-    433
+    429
    ],
    [
     "säkerhetsskydd",
-    407
+    408
    ],
    [
     "höjd beredskap",
-    286
+    284
    ],
    [
     "övningar",
-    283
+    275
    ],
    [
     "totalförsvar",
-    230
+    223
    ],
    [
     "brottsförebyggande",
-    219
+    203
    ],
    [
     "kontinuitetsplanering",
-    181
+    185
    ]
   ],
   "kurser": [
    [
     "RHAD39",
-    939
+    929
    ],
    [
     "RHAD21/RHAD31",
-    934
+    924
    ],
    [
     "RHAD38",
-    817
+    803
    ],
    [
     "RHAD35",
-    773
+    775
    ],
    [
     "RHAD01/RHAD02",
-    683
+    677
    ],
    [
     "RHAD03",
-    501
-   ],
-   [
-    "MVAE34",
     498
    ],
    [
+    "MVAE34",
+    482
+   ],
+   [
     "RHAD12/RHAD22",
-    402
+    385
    ],
    [
     "RHAD14",
-    24
+    22
    ]
   ],
   "arbetsgivare": [
    [
     "Myndigheten för civilt försvar",
-    31
-   ],
-   [
-    "Livsmedelsverket",
-    19
+    32
    ],
    [
     "Tillväxtverket",
     18
    ],
    [
+    "Livsmedelsverket",
+    17
+   ],
+   [
     "Försvarsmakten",
-    14
+    16
    ],
    [
     "Fortifikationsverket",
     14
    ],
    [
-    "Malmö Stad",
+    "Avaron AB",
     13
    ],
    [
-    "Migrationsverket, Huvudkontor, Säkerhetsavdelningen",
-    12
-   ],
-   [
-    "Centio",
-    12
-   ],
-   [
-    "Svenska Kraftnät",
-    12
-   ],
-   [
-    "Avaron AB",
+    "Malmö Stad",
     12
    ],
    [
@@ -1018,18 +1006,30 @@
     11
    ],
    [
-    "Bolagsverket, Brottsförebyggande avdelningen",
-    10
+    "Centio",
+    11
+   ],
+   [
+    "Länsstyrelsen i Hallands län, Beredskapsenheten",
+    9
+   ],
+   [
+    "Svenska Kraftnät",
+    9
+   ],
+   [
+    "Riksbanken",
+    9
    ]
   ],
   "lan": [
    [
     "Stockholms län",
-    377
+    365
    ],
    [
     "Västra Götalands län",
-    152
+    149
    ],
    [
     "Skåne län",
@@ -1037,27 +1037,27 @@
    ],
    [
     "Östergötlands län",
-    63
-   ],
-   [
-    "Uppsala län",
-    53
+    64
    ],
    [
     "Västernorrlands län",
-    51
+    52
+   ],
+   [
+    "Uppsala län",
+    50
    ],
    [
     "Värmlands län",
-    47
+    48
    ],
    [
     "Norrbottens län",
-    42
+    40
    ],
    [
     "Jönköpings län",
-    37
+    38
    ],
    [
     "Örebro län",
@@ -1065,22 +1065,22 @@
    ],
    [
     "Västmanlands län",
+    32
+   ],
+   [
+    "Hallands län",
     31
    ],
    [
     "Västerbottens län",
-    31
-   ],
-   [
-    "Hallands län",
-    30
-   ],
-   [
-    "Södermanlands län",
-    28
+    29
    ],
    [
     "Jämtlands län",
+    27
+   ],
+   [
+    "Södermanlands län",
     26
    ],
    [
@@ -1089,15 +1089,15 @@
    ],
    [
     "Kronobergs län",
-    22
+    23
    ],
    [
     "Gävleborgs län",
-    17
+    14
    ],
    [
     "Kalmar län",
-    14
+    13
    ],
    [
     "Ospecificerat",
@@ -1105,7 +1105,7 @@
    ],
    [
     "Gotlands län",
-    12
+    11
    ],
    [
     "Dalarnas län",
@@ -1115,57 +1115,57 @@
   "krav": [
    [
     "Akademisk examen",
-    829,
+    817,
     68
    ],
    [
     "Säkerhetsprövning",
-    718,
+    710,
     59
    ],
    [
     "Körkort",
-    481,
+    468,
     39
    ],
    [
     "Svenskt medborgarskap",
-    417,
+    410,
     34
    ],
    [
     "Erfarenhet av beredskap/kris",
-    347,
+    341,
     28
    ],
    [
     "Erfarenhet av säkerhet/risk",
-    332,
-    27
+    335,
+    28
    ],
    [
     "Svenska i tal och skrift",
-    329,
+    331,
     27
    ],
    [
     "Engelska i tal och skrift",
-    307,
-    25
+    310,
+    26
    ],
    [
     "Tidigare erfarenhet",
-    287,
+    280,
     23
    ],
    [
     "Flera års erfarenhet",
-    262,
+    254,
     21
    ],
    [
     "Projektledning",
-    191,
+    197,
     16
    ]
   ],
@@ -1173,16 +1173,12 @@
    "kommuner": {
     "": [
      [
-      "Ale",
-      1
-     ],
-     [
       "Alingsås",
       3
      ],
      [
       "Arboga",
-      1
+      2
      ],
      [
       "Arvidsjaur",
@@ -1190,7 +1186,7 @@
      ],
      [
       "Askersund",
-      1
+      2
      ],
      [
       "Avesta",
@@ -1202,7 +1198,7 @@
      ],
      [
       "Boden",
-      3
+      2
      ],
      [
       "Bollnäs",
@@ -1214,7 +1210,7 @@
      ],
      [
       "Borås",
-      11
+      13
      ],
      [
       "Botkyrka",
@@ -1226,7 +1222,7 @@
      ],
      [
       "Bräcke",
-      2
+      1
      ],
      [
       "Burlöv",
@@ -1237,10 +1233,6 @@
       2
      ],
      [
-      "Eda",
-      1
-     ],
-     [
       "Ekerö",
       3
      ],
@@ -1249,7 +1241,7 @@
       4
      ],
      [
-      "Enköping",
+      "Emmaboda",
       1
      ],
      [
@@ -1266,7 +1258,7 @@
      ],
      [
       "Falköping",
-      2
+      3
      ],
      [
       "Falun",
@@ -1274,7 +1266,7 @@
      ],
      [
       "Finspång",
-      1
+      4
      ],
      [
       "Flen",
@@ -1286,7 +1278,7 @@
      ],
      [
       "Gotland",
-      12
+      11
      ],
      [
       "Grästorp",
@@ -1302,7 +1294,7 @@
      ],
      [
       "Gävle",
-      13
+      10
      ],
      [
       "Göteborg",
@@ -1318,11 +1310,11 @@
      ],
      [
       "Halmstad",
-      18
+      20
      ],
      [
       "Haninge",
-      4
+      2
      ],
      [
       "Haparanda",
@@ -1334,11 +1326,11 @@
      ],
      [
       "Helsingborg",
-      7
+      5
      ],
      [
       "Huddinge",
-      5
+      4
      ],
      [
       "Hudiksvall",
@@ -1354,11 +1346,11 @@
      ],
      [
       "Härnösand",
-      10
+      13
      ],
      [
       "Härryda",
-      3
+      2
      ],
      [
       "Hässleholm",
@@ -1382,11 +1374,11 @@
      ],
      [
       "Järfälla",
-      3
+      2
      ],
      [
       "Jönköping",
-      23
+      24
      ],
      [
       "Kalix",
@@ -1394,7 +1386,11 @@
      ],
      [
       "Kalmar",
-      8
+      6
+     ],
+     [
+      "Karlsborg",
+      1
      ],
      [
       "Karlshamn",
@@ -1410,11 +1406,7 @@
      ],
      [
       "Karlstad",
-      41
-     ],
-     [
-      "Katrineholm",
-      1
+      43
      ],
      [
       "Kinda",
@@ -1426,7 +1418,7 @@
      ],
      [
       "Klippan",
-      3
+      2
      ],
      [
       "Kramfors",
@@ -1434,7 +1426,7 @@
      ],
      [
       "Kristianstad",
-      4
+      5
      ],
      [
       "Kristinehamn",
@@ -1490,7 +1482,7 @@
      ],
      [
       "Lidköping",
-      3
+      1
      ],
      [
       "Linköping",
@@ -1498,11 +1490,11 @@
      ],
      [
       "Luleå",
-      25
+      24
      ],
      [
       "Lund",
-      16
+      19
      ],
      [
       "Lysekil",
@@ -1510,7 +1502,7 @@
      ],
      [
       "Malmö",
-      50
+      47
      ],
      [
       "Malå",
@@ -1562,11 +1554,11 @@
      ],
      [
       "Norrköping",
-      31
+      29
      ],
      [
       "Norrtälje",
-      5
+      4
      ],
      [
       "Nybro",
@@ -1578,7 +1570,7 @@
      ],
      [
       "Nyköping",
-      10
+      9
      ],
      [
       "Nynäshamn",
@@ -1630,7 +1622,7 @@
      ],
      [
       "Skara",
-      2
+      1
      ],
      [
       "Skellefteå",
@@ -1650,7 +1642,7 @@
      ],
      [
       "Solna",
-      26
+      27
      ],
      [
       "Stenungsund",
@@ -1658,7 +1650,7 @@
      ],
      [
       "Stockholm",
-      265
+      260
      ],
      [
       "Strängnäs",
@@ -1670,11 +1662,11 @@
      ],
      [
       "Sundbyberg",
-      25
+      21
      ],
      [
       "Sundsvall",
-      21
+      19
      ],
      [
       "Svalöv",
@@ -1702,7 +1694,7 @@
      ],
      [
       "Södertälje",
-      7
+      8
      ],
      [
       "Sölvesborg",
@@ -1758,11 +1750,11 @@
      ],
      [
       "Umeå",
-      24
+      22
      ],
      [
       "Upplands Väsby",
-      2
+      1
      ],
      [
       "Upplands-Bro",
@@ -1770,7 +1762,7 @@
      ],
      [
       "Uppsala",
-      45
+      43
      ],
      [
       "Uppvidinge",
@@ -1782,15 +1774,19 @@
      ],
      [
       "Vara",
-      2
+      1
      ],
      [
       "Varberg",
-      5
+      4
      ],
      [
       "Vaxholm",
       2
+     ],
+     [
+      "Vellinge",
+      1
      ],
      [
       "Vetlanda",
@@ -1814,7 +1810,7 @@
      ],
      [
       "Värmdö",
-      1
+      2
      ],
      [
       "Värnamo",
@@ -1826,7 +1822,7 @@
      ],
      [
       "Växjö",
-      17
+      18
      ],
      [
       "Ydre",
@@ -1834,7 +1830,7 @@
      ],
      [
       "Ystad",
-      3
+      4
      ],
      [
       "Ängelholm",
@@ -1854,11 +1850,11 @@
      ],
      [
       "Öckerö",
-      2
+      1
      ],
      [
       "Örebro",
-      25
+      24
      ],
      [
       "Örkelljunga",
@@ -1870,7 +1866,7 @@
      ],
      [
       "Östersund",
-      18
+      20
      ],
      [
       "Österåker",
@@ -1932,7 +1928,7 @@
     "Gotlands län": [
      [
       "Gotland",
-      12
+      11
      ]
     ],
     "Gävleborgs län": [
@@ -1942,7 +1938,7 @@
      ],
      [
       "Gävle",
-      13
+      10
      ],
      [
       "Hudiksvall",
@@ -1964,7 +1960,7 @@
      ],
      [
       "Halmstad",
-      18
+      20
      ],
      [
       "Hylte",
@@ -1976,7 +1972,7 @@
      ],
      [
       "Varberg",
-      5
+      4
      ]
     ],
     "Jämtlands län": [
@@ -1986,7 +1982,7 @@
      ],
      [
       "Bräcke",
-      2
+      1
      ],
      [
       "Härjedalen",
@@ -2002,7 +1998,7 @@
      ],
      [
       "Östersund",
-      18
+      20
      ]
     ],
     "Jönköpings län": [
@@ -2020,7 +2016,7 @@
      ],
      [
       "Jönköping",
-      23
+      24
      ],
      [
       "Mullsjö",
@@ -2045,12 +2041,16 @@
     ],
     "Kalmar län": [
      [
+      "Emmaboda",
+      1
+     ],
+     [
       "Högsby",
       1
      ],
      [
       "Kalmar",
-      8
+      6
      ],
      [
       "Nybro",
@@ -2084,7 +2084,7 @@
      ],
      [
       "Växjö",
-      17
+      18
      ]
     ],
     "Norrbottens län": [
@@ -2094,7 +2094,7 @@
      ],
      [
       "Boden",
-      3
+      2
      ],
      [
       "Gällivare",
@@ -2114,7 +2114,7 @@
      ],
      [
       "Luleå",
-      25
+      24
      ],
      [
       "Piteå",
@@ -2142,7 +2142,7 @@
      ],
      [
       "Helsingborg",
-      7
+      5
      ],
      [
       "Hässleholm",
@@ -2158,11 +2158,11 @@
      ],
      [
       "Klippan",
-      3
+      2
      ],
      [
       "Kristianstad",
-      4
+      5
      ],
      [
       "Kävlinge",
@@ -2174,11 +2174,11 @@
      ],
      [
       "Lund",
-      16
+      19
      ],
      [
       "Malmö",
-      50
+      47
      ],
      [
       "Sjöbo",
@@ -2201,8 +2201,12 @@
       1
      ],
      [
+      "Vellinge",
+      1
+     ],
+     [
       "Ystad",
-      3
+      4
      ],
      [
       "Ängelholm",
@@ -2224,15 +2228,15 @@
      ],
      [
       "Haninge",
-      4
+      2
      ],
      [
       "Huddinge",
-      5
+      4
      ],
      [
       "Järfälla",
-      3
+      2
      ],
      [
       "Lidingö",
@@ -2244,7 +2248,7 @@
      ],
      [
       "Norrtälje",
-      5
+      4
      ],
      [
       "Nykvarn",
@@ -2268,23 +2272,23 @@
      ],
      [
       "Solna",
-      26
+      27
      ],
      [
       "Stockholm",
-      265
+      260
      ],
      [
       "Sundbyberg",
-      25
+      21
      ],
      [
       "Södertälje",
-      7
+      8
      ],
      [
       "Upplands Väsby",
-      2
+      1
      ],
      [
       "Upplands-Bro",
@@ -2296,7 +2300,7 @@
      ],
      [
       "Värmdö",
-      1
+      2
      ],
      [
       "Österåker",
@@ -2313,12 +2317,8 @@
       1
      ],
      [
-      "Katrineholm",
-      1
-     ],
-     [
       "Nyköping",
-      10
+      9
      ],
      [
       "Oxelösund",
@@ -2330,10 +2330,6 @@
      ]
     ],
     "Uppsala län": [
-     [
-      "Enköping",
-      1
-     ],
      [
       "Heby",
       1
@@ -2348,7 +2344,7 @@
      ],
      [
       "Uppsala",
-      45
+      43
      ],
      [
       "Östhammar",
@@ -2357,12 +2353,8 @@
     ],
     "Värmlands län": [
      [
-      "Eda",
-      1
-     ],
-     [
       "Karlstad",
-      41
+      43
      ],
      [
       "Kristinehamn",
@@ -2392,7 +2384,7 @@
      ],
      [
       "Umeå",
-      24
+      22
      ],
      [
       "Vilhelmina",
@@ -2406,7 +2398,7 @@
     "Västernorrlands län": [
      [
       "Härnösand",
-      10
+      13
      ],
      [
       "Kramfors",
@@ -2418,7 +2410,7 @@
      ],
      [
       "Sundsvall",
-      21
+      19
      ],
      [
       "Timrå",
@@ -2436,7 +2428,7 @@
     "Västmanlands län": [
      [
       "Arboga",
-      1
+      2
      ],
      [
       "Hallstahammar",
@@ -2461,20 +2453,16 @@
     ],
     "Västra Götalands län": [
      [
-      "Ale",
-      1
-     ],
-     [
       "Alingsås",
       3
      ],
      [
       "Borås",
-      11
+      13
      ],
      [
       "Falköping",
-      2
+      3
      ],
      [
       "Grästorp",
@@ -2490,7 +2478,11 @@
      ],
      [
       "Härryda",
-      3
+      2
+     ],
+     [
+      "Karlsborg",
+      1
      ],
      [
       "Kungälv",
@@ -2502,7 +2494,7 @@
      ],
      [
       "Lidköping",
-      3
+      1
      ],
      [
       "Lysekil",
@@ -2526,7 +2518,7 @@
      ],
      [
       "Skara",
-      2
+      1
      ],
      [
       "Skövde",
@@ -2566,7 +2558,7 @@
      ],
      [
       "Vara",
-      2
+      1
      ],
      [
       "Vänersborg",
@@ -2574,13 +2566,13 @@
      ],
      [
       "Öckerö",
-      2
+      1
      ]
     ],
     "Örebro län": [
      [
       "Askersund",
-      1
+      2
      ],
      [
       "Degerfors",
@@ -2596,13 +2588,13 @@
      ],
      [
       "Örebro",
-      25
+      24
      ]
     ],
     "Östergötlands län": [
      [
       "Finspång",
-      1
+      4
      ],
      [
       "Kinda",
@@ -2622,7 +2614,7 @@
      ],
      [
       "Norrköping",
-      31
+      29
      ],
      [
       "Ydre",
@@ -2645,35 +2637,35 @@
     ],
     [
      "Gotlands län",
-     12
+     11
     ],
     [
      "Gävleborgs län",
-     17
-    ],
-    [
-     "Hallands län",
-     30
-    ],
-    [
-     "Jämtlands län",
-     26
-    ],
-    [
-     "Jönköpings län",
-     37
-    ],
-    [
-     "Kalmar län",
      14
     ],
     [
+     "Hallands län",
+     31
+    ],
+    [
+     "Jämtlands län",
+     27
+    ],
+    [
+     "Jönköpings län",
+     38
+    ],
+    [
+     "Kalmar län",
+     13
+    ],
+    [
      "Kronobergs län",
-     22
+     23
     ],
     [
      "Norrbottens län",
-     42
+     40
     ],
     [
      "Ospecificerat",
@@ -2685,35 +2677,35 @@
     ],
     [
      "Stockholms län",
-     377
+     365
     ],
     [
      "Södermanlands län",
-     28
+     26
     ],
     [
      "Uppsala län",
-     53
+     50
     ],
     [
      "Värmlands län",
-     47
+     48
     ],
     [
      "Västerbottens län",
-     31
+     29
     ],
     [
      "Västernorrlands län",
-     51
+     52
     ],
     [
      "Västmanlands län",
-     31
+     32
     ],
     [
      "Västra Götalands län",
-     152
+     149
     ],
     [
      "Örebro län",
@@ -2721,25 +2713,25 @@
     ],
     [
      "Östergötlands län",
-     63
+     64
     ]
    ],
    "omraden": [
     [
      "Krisberedskap & civilt försvar",
-     600
+     601
     ],
     [
      "Säkerhet & trygghet",
-     452
+     435
     ],
     [
      "Skadeförebyggande & personsäkerhet",
-     157
+     150
     ],
     [
      "Riskanalys & riskkonsult",
-     72
+     67
     ],
     [
      "Klimatanpassning & naturolyckor",
@@ -2747,65 +2739,65 @@
     ],
     [
      "Finansiell & operativ risk (angränsande)",
-     26
-    ],
-    [
-     "Kontinuitetshantering",
      24
     ],
     [
+     "Kontinuitetshantering",
+     23
+    ],
+    [
      "Riskkommunikation",
-     4
+     3
     ]
    ],
    "roller": [
     [
-     "Säkerhetssamordnare",
-     169
+     "Säkerhetsstrateg & säkerhetschef",
+     156
     ],
     [
-     "Säkerhetsstrateg & säkerhetschef",
-     165
+     "Säkerhetssamordnare",
+     154
     ],
     [
      "Beredskapssamordnare",
-     151
+     146
     ],
     [
      "Beredskapshandläggare & -planerare",
-     132
-    ],
-    [
-     "Trygghet & brottsförebyggande",
-     92
-    ],
-    [
-     "Övrigt",
-     83
+     135
     ],
     [
      "Civilt försvar & totalförsvar",
-     83
+     88
     ],
     [
      "Skadeförebyggande & räddningstjänst",
-     80
+     84
+    ],
+    [
+     "Övrigt",
+     84
+    ],
+    [
+     "Trygghet & brottsförebyggande",
+     82
     ],
     [
      "Analytiker & utredare",
      79
     ],
     [
-     "Riskanalytiker & riskkonsult",
-     45
+     "Säkerhetsskydd",
+     52
     ],
     [
-     "Säkerhetsskydd",
-     43
+     "Riskanalytiker & riskkonsult",
+     42
     ],
     [
      "Klimatanpassning",
-     29
+     30
     ],
     [
      "Säkerhets- och beredskapssamordnare",
@@ -2813,15 +2805,15 @@
     ],
     [
      "Klimatomställning & energi",
-     22
+     21
     ],
     [
      "Krisledning & krisstöd",
-     19
+     17
     ],
     [
      "Kontinuitetshantering",
-     11
+     12
     ]
    ]
   }
@@ -2949,27 +2941,27 @@
   "grupper": {
    "alla": {
     "namn": "Alla annonser",
-    "antal": 1227,
-    "aktuella": 118,
+    "antal": 1206,
+    "aktuella": 95,
     "andel": {
-     "rsa": 0.223,
-     "kontinuitet": 0.32,
-     "utredning": 0.068,
-     "larande": 0.071,
-     "implementering": 0.634,
-     "kommunikation": 0.019,
+     "rsa": 0.221,
+     "kontinuitet": 0.323,
+     "utredning": 0.07,
+     "larande": 0.072,
+     "implementering": 0.633,
+     "kommunikation": 0.017,
      "klimat": 0.041,
-     "hallbarhet": 0.081
+     "hallbarhet": 0.085
     },
     "traff": {
-     "rsa": 274,
-     "kontinuitet": 393,
+     "rsa": 267,
+     "kontinuitet": 389,
      "utredning": 84,
      "larande": 87,
-     "implementering": 778,
-     "kommunikation": 23,
+     "implementering": 764,
+     "kommunikation": 21,
      "klimat": 50,
-     "hallbarhet": 100
+     "hallbarhet": 102
     },
     "procent": {
      "rsa": 22,
@@ -2984,100 +2976,100 @@
     "procent_av_alla": {
      "rsa": 22,
      "kontinuitet": 32,
-     "utredning": 6.8,
-     "larande": 7.1,
+     "utredning": 7.0,
+     "larande": 7.2,
      "implementering": 63,
-     "kommunikation": 1.9,
+     "kommunikation": 1.7,
      "klimat": 4.1,
-     "hallbarhet": 8.1
+     "hallbarhet": 8.5
     }
    },
    "sak": {
     "namn": "Säkerhetssamordnare",
-    "antal": 193,
-    "aktuella": 17,
+    "antal": 178,
+    "aktuella": 5,
     "andel": {
-     "rsa": 0.311,
-     "kontinuitet": 0.383,
-     "utredning": 0.104,
-     "larande": 0.067,
-     "implementering": 0.731,
-     "kommunikation": 0.005,
-     "klimat": 0.005,
-     "hallbarhet": 0.073
+     "rsa": 0.32,
+     "kontinuitet": 0.382,
+     "utredning": 0.107,
+     "larande": 0.073,
+     "implementering": 0.719,
+     "kommunikation": 0.0,
+     "klimat": 0.006,
+     "hallbarhet": 0.062
     },
     "traff": {
-     "rsa": 60,
-     "kontinuitet": 74,
-     "utredning": 20,
+     "rsa": 57,
+     "kontinuitet": 68,
+     "utredning": 19,
      "larande": 13,
-     "implementering": 141,
-     "kommunikation": 1,
+     "implementering": 128,
+     "kommunikation": 0,
      "klimat": 1,
-     "hallbarhet": 14
+     "hallbarhet": 11
     },
     "procent": {
-     "rsa": 31,
+     "rsa": 32,
      "kontinuitet": 38,
-     "utredning": 10,
+     "utredning": 11,
      "larande": 7,
-     "implementering": 73,
-     "kommunikation": 1,
+     "implementering": 72,
+     "kommunikation": 0,
      "klimat": 1,
-     "hallbarhet": 7
+     "hallbarhet": 6
     },
     "procent_av_alla": {
-     "rsa": 4.9,
-     "kontinuitet": 6.0,
+     "rsa": 4.7,
+     "kontinuitet": 5.6,
      "utredning": 1.6,
      "larande": 1.1,
      "implementering": 11,
-     "kommunikation": 0.1,
+     "kommunikation": 0.0,
      "klimat": 0.1,
-     "hallbarhet": 1.1
+     "hallbarhet": 0.9
     }
    },
    "ber": {
     "namn": "Beredskapssamordnare",
-    "antal": 175,
-    "aktuella": 17,
+    "antal": 170,
+    "aktuella": 11,
     "andel": {
-     "rsa": 0.514,
-     "kontinuitet": 0.709,
-     "utredning": 0.04,
-     "larande": 0.097,
+     "rsa": 0.518,
+     "kontinuitet": 0.706,
+     "utredning": 0.041,
+     "larande": 0.1,
      "implementering": 0.629,
-     "kommunikation": 0.023,
-     "klimat": 0.011,
-     "hallbarhet": 0.04
+     "kommunikation": 0.029,
+     "klimat": 0.012,
+     "hallbarhet": 0.041
     },
     "traff": {
-     "rsa": 90,
-     "kontinuitet": 124,
+     "rsa": 88,
+     "kontinuitet": 120,
      "utredning": 7,
      "larande": 17,
-     "implementering": 110,
-     "kommunikation": 4,
+     "implementering": 107,
+     "kommunikation": 5,
      "klimat": 2,
      "hallbarhet": 7
     },
     "procent": {
-     "rsa": 51,
+     "rsa": 52,
      "kontinuitet": 71,
      "utredning": 4,
      "larande": 10,
      "implementering": 63,
-     "kommunikation": 2,
+     "kommunikation": 3,
      "klimat": 1,
      "hallbarhet": 4
     },
     "procent_av_alla": {
      "rsa": 7.3,
-     "kontinuitet": 10,
+     "kontinuitet": 10.0,
      "utredning": 0.6,
      "larande": 1.4,
-     "implementering": 9.0,
-     "kommunikation": 0.3,
+     "implementering": 8.9,
+     "kommunikation": 0.4,
      "klimat": 0.2,
      "hallbarhet": 0.6
     }
@@ -3085,36 +3077,36 @@
    "klim": {
     "namn": "Klimatrisker och naturolyckor",
     "antal": 39,
-    "aktuella": 1,
+    "aktuella": 2,
     "andel": {
      "rsa": 0.154,
      "kontinuitet": 0.051,
      "utredning": 0.0,
      "larande": 0.0,
-     "implementering": 0.487,
+     "implementering": 0.462,
      "kommunikation": 0.0,
      "klimat": 0.974,
-     "hallbarhet": 0.359
+     "hallbarhet": 0.41
     },
     "traff": {
      "rsa": 6,
      "kontinuitet": 2,
      "utredning": 0,
      "larande": 0,
-     "implementering": 19,
+     "implementering": 18,
      "kommunikation": 0,
      "klimat": 38,
-     "hallbarhet": 14
+     "hallbarhet": 16
     },
     "procent": {
      "rsa": 15,
      "kontinuitet": 5,
      "utredning": 0,
      "larande": 0,
-     "implementering": 49,
+     "implementering": 46,
      "kommunikation": 0,
      "klimat": 97,
-     "hallbarhet": 36
+     "hallbarhet": 41
     },
     "procent_av_alla": {
      "rsa": 0.5,
@@ -3123,8 +3115,8 @@
      "larande": 0.0,
      "implementering": 1.5,
      "kommunikation": 0.0,
-     "klimat": 3.1,
-     "hallbarhet": 1.1
+     "klimat": 3.2,
+     "hallbarhet": 1.3
     }
    }
   }
