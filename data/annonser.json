@@ -1,6 +1,6 @@
 {
- "hamtad": "2026-12-03",
- "fran": "2025-12-03",
+ "hamtad": "2026-12-07",
+ "fran": "2025-12-07",
  "kurser": [
   [
    "RHAD01/RHAD02",
@@ -41,6 +41,760 @@
  ],
  "annonser": [
   {
+   "id": "31823445",
+   "rubrik": "Projektledare inom totalförsvar",
+   "arbetsgivare": "RISE Research Institutes of Sweden AB",
+   "kommun": "Stockholm",
+   "lan": "Stockholms län",
+   "publicerad": "2026-12-07",
+   "sista": "2027-01-06",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "totalförsvar",
+    "säkerhetsskydd",
+    "utbildning",
+    "samverkan",
+    "projektledning",
+    "säkerhetsprövning"
+   ],
+   "utdrag": "Vill du bidra till att stärka samhällets beredskap och samtidigt hjälpa offentliga organisationer att utveckla sin förmåga inför framtidens utmaningar? Hos RISE får du en central roll i att utveckla, ",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31823445",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD39"
+   ],
+   "match": "Medel",
+   "poang": 5,
+   "krav": [
+    "Akademisk examen",
+    "Säkerhetsprövning",
+    "Erfarenhet av beredskap/kris",
+    "Flera års erfarenhet",
+    "Projektledning",
+    "Svenska i tal och skrift",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Gedigen erfarenhet inom beredskapsområdet och som är van att självständigt driva komplexa uppdrag tillsammans …",
+    "Flerårig erfarenhet av civil beredskap, krisberedskap eller totalförsvarsplanering",
+    "Dokumenterad erfarenhet av att utveckla beredskaps- och kontinuitetsplaner",
+    "Erfarenhet av att leda och handleda offentliga organisationer i deras beredskapsarbete"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31820890",
+   "rubrik": "Risk & Business Continuity Manager",
+   "arbetsgivare": "Saab",
+   "kommun": "Arboga",
+   "lan": "Västmanlands län",
+   "publicerad": "2026-12-07",
+   "sista": "2027-01-04",
+   "omraden": [
+    "Riskanalys & riskkonsult"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "säkerhetsskydd",
+    "övningar",
+    "utbildning",
+    "säkerhetsprövning"
+   ],
+   "utdrag": "Vill du påverka och göra skillnad på riktigt? Här bidrar du till att skapa trygghet för människor och samhällen. Det du gör spelar roll. Din roll Vi söker nu en engagerad och affärsorienterad Risk & B",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31820890",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "MVAE34",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 7,
+   "krav": [
+    "Säkerhetsprövning",
+    "Erfarenhet av beredskap/kris",
+    "Erfarenhet av säkerhet/risk",
+    "Flera års erfarenhet",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Flerårig erfarenhet av arbete inom riskhantering, BCM, krisberedskap eller närliggande områden",
+    "Erfarenhet av att driva strukturerat förbättringsarbete i komplexa verksamheter",
+    "Erfarenhet av att arbeta i tvärfunktionella samarbeten och driva förändringsinitiativ"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31819513",
+   "rubrik": "Enhetschef till Förebyggande och hälsofrämjande enheten",
+   "arbetsgivare": "Kalmar kommun, Omsorgsförvaltningen",
+   "kommun": "Kalmar",
+   "lan": "Kalmar län",
+   "publicerad": "2026-12-07",
+   "sista": "2026-12-20",
+   "omraden": [
+    "Skadeförebyggande & personsäkerhet"
+   ],
+   "nyckelord": [
+    "höjd beredskap",
+    "omvärldsbevakning",
+    "samverkan",
+    "säkerhetsprövning",
+    "körkort"
+   ],
+   "utdrag": "Vad roligt att du är intresserad av att jobba hos oss! Då värderar du förmodligen, precis som vi, ett jobb som är viktigt på riktigt. Här på Kalmar kommun arbetar vi tillsammans för att hela tiden gör",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31819513",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD21/RHAD31",
+    "MVAE34",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Grundläggande",
+   "poang": 4,
+   "krav": [
+    "Akademisk examen",
+    "Säkerhetsprövning",
+    "Körkort",
+    "Tidigare erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av ledarskap i förändrings- och utvecklingsarbete inom vård, omsorg eller förebyggande verksamhet",
+    "Erfarenhet av förebyggande och hälsofrämjande arbete med individens behov i centrum"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31823607",
+   "rubrik": "Klimat - och energistrateg med inriktning mot klimatklivet",
+   "arbetsgivare": "LÄNSSTYRELSEN I SÖDERMANLANDS LÄN, Enheten för regional utveckling",
+   "kommun": "Nyköping",
+   "lan": "Södermanlands län",
+   "publicerad": "2026-12-07",
+   "sista": "2026-12-28",
+   "omraden": [
+    "Klimatanpassning & naturolyckor"
+   ],
+   "nyckelord": [
+    "utbildning",
+    "samverkan",
+    "säkerhetsprövning",
+    "körkort"
+   ],
+   "utdrag": "Länsstyrelsen är en expertmyndighet inom områden som natur och miljö, samhällsbyggnad och landsbygd, direkt underställd regeringen. Vi fungerar som en länk mellan människor, kommuner, regioner och oli",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31823607",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "MVAE34",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Grundläggande",
+   "poang": 4,
+   "krav": [
+    "Säkerhetsprövning",
+    "Körkort",
+    "Svenska i tal och skrift",
+    "Tidigare erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av arbete inom energi- och klimat på länsstyrelse, annan statlig myndighet, kommun eller region"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31819251",
+   "rubrik": "Säkerhetssamordnare med inriktning krisberedskap och civilt försvar",
+   "arbetsgivare": "Upplands Väsby",
+   "kommun": "Upplands Väsby",
+   "lan": "Stockholms län",
+   "publicerad": "2026-12-06",
+   "sista": "2027-01-03",
+   "omraden": [
+    "Krisberedskap & civilt försvar",
+    "Säkerhet & trygghet"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "civilt försvar",
+    "säkerhetsskydd",
+    "övningar",
+    "utbildning",
+    "samverkan",
+    "projektledning",
+    "brottsförebyggande",
+    "säkerhetsprövning"
+   ],
+   "utdrag": "Nu söker vi en säkerhetssamordnare med inriktning krisberedskap och civilt försvar till Enheten för social hållbarhet och säkerhet i Upplands Väsby kommun. Är du en strukturerad och lösningsorienterad",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31819251",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD12/RHAD22",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "MVAE34",
+    "RHAD39"
+   ],
+   "match": "Hög",
+   "poang": 8,
+   "krav": [
+    "Säkerhetsprövning",
+    "Svenskt medborgarskap",
+    "Erfarenhet av säkerhet/risk"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet från säkerhetsrelaterat arbete med fokus på riskanalyser, kontinuitetshantering, krisberedskap och …"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31818525",
+   "rubrik": "Senior brand- och riskkonsult inom byggprojektering",
+   "arbetsgivare": "Agile Resources AB",
+   "kommun": "Solna",
+   "lan": "Stockholms län",
+   "publicerad": "2026-12-05",
+   "sista": "2026-12-14",
+   "omraden": [
+    "Riskanalys & riskkonsult"
+   ],
+   "nyckelord": [
+    "utbildning"
+   ],
+   "utdrag": "Du bidrar till brandskyddsprojektering, riskbedömningar och samordning med arkitekter och teknikkonsulter i ett projekt för en idrottsanläggning. Du tar fram brandskyddsbeskrivningar och riskutredning",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31818525",
+   "status": "aktuell",
+   "omfattning": "Deltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD12/RHAD22",
+    "RHAD35"
+   ],
+   "match": "Medel",
+   "poang": 5,
+   "krav": [
+    "Tidigare erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Dokumenterad erfarenhet av riskutredningar för farligt gods och brandskydd vid större inomhusarenor eller …"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31818564",
+   "rubrik": "Hållbarhetsspecialist / Hållbarhets  Klimat - Climate - Sustainability",
+   "arbetsgivare": "Lund",
+   "kommun": "Lund",
+   "lan": "Skåne län",
+   "publicerad": "2026-12-05",
+   "sista": "2027-01-04",
+   "omraden": [
+    "Klimatanpassning & naturolyckor"
+   ],
+   "nyckelord": [
+    "klimatanpassning",
+    "utbildning"
+   ],
+   "utdrag": "🚀 Vi söker: Senior Hållbarhetsspecialist / Hållbarhetsansvarig – CSRD, ESRS & Klimatstrategi Företag: Hykmann Global Business Solutions AB Roll: Strategic Sustainability Specialist / Hållbarhetsansvar",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31818564",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD03",
+    "MVAE34",
+    "RHAD38",
+    "RHAD35"
+   ],
+   "match": "Grundläggande",
+   "poang": 4,
+   "krav": [
+    "Akademisk examen",
+    "Flera års erfarenhet",
+    "Svenska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Minst 5 års erfarenhet av att leda, samordna och driva hållbarhetsprojekt och processer med flera interna och …",
+    "Minst 5 års erfarenhet av att omsätta strategiska hållbarhetsmål till praktiskt verksamhetsarbete, styrning …",
+    "Dokumenterad erfarenhet av hållbarhetsrapportering",
+    "Erfarenhet av att ta fram beslutsunderlag, rapporter och hållbarhetskommunikation för ledning och verksamhet"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31817005",
+   "rubrik": "Krisberedskapshandläggare, inriktning process",
+   "arbetsgivare": "Länsstyrelsen Kalmar län, Avdelning samhälle, Krisberedskapsenheten",
+   "kommun": "Kalmar",
+   "lan": "Kalmar län",
+   "publicerad": "2026-12-04",
+   "sista": "2027-01-10",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "civilt försvar",
+    "säkerhetsskydd",
+    "övningar",
+    "utbildning",
+    "samverkan",
+    "säkerhetsprövning"
+   ],
+   "utdrag": "Nu ska vi utöka med nya kollegor som är skickliga på att driva utveckling och komplexa processer. Krisberedskapsenheten består idag av 15 personer som ansvarar för planering och utveckling av civilt f",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31817005",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD21/RHAD31",
+    "MVAE34",
+    "RHAD38",
+    "RHAD39"
+   ],
+   "match": "Medel",
+   "poang": 6,
+   "krav": [
+    "Säkerhetsprövning",
+    "Svenskt medborgarskap",
+    "Körkort",
+    "Erfarenhet av beredskap/kris",
+    "Flera års erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av arbete med krisberedskap och civilt försvar"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31816441",
+   "rubrik": "Krisberedskapshandläggare, inriktning teknik och samband",
+   "arbetsgivare": "Länsstyrelsen Kalmar län, Avdelning samhälle, Krisberedskapsenheten",
+   "kommun": "Kalmar",
+   "lan": "Kalmar län",
+   "publicerad": "2026-12-04",
+   "sista": "2027-01-10",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "civilt försvar",
+    "säkerhetsskydd",
+    "övningar",
+    "utbildning",
+    "samverkan",
+    "säkerhetsprövning"
+   ],
+   "utdrag": "Nu söker vi en kollega som ska driva utvecklingen av våra lokaler för ledning, tekniken i dem och sambandsutrustning. Krisberedskapsenheten består idag av 15 personer som ansvarar för planering och ut",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31816441",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD21/RHAD31",
+    "MVAE34",
+    "RHAD38",
+    "RHAD39"
+   ],
+   "match": "Medel",
+   "poang": 6,
+   "krav": [
+    "Säkerhetsprövning",
+    "Svenskt medborgarskap",
+    "Körkort",
+    "Flera års erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av arbete med utveckling, utbildning eller förvaltning av tekniska frågor"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31814629",
+   "rubrik": "Beredskapssamordnare med inriktning civil beredskap",
+   "arbetsgivare": "Skaraborgs Sjukhus, * Sjukhusgemensam Stab",
+   "kommun": "Skövde",
+   "lan": "Västra Götalands län",
+   "publicerad": "2026-12-04",
+   "sista": "2027-01-04",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "höjd beredskap",
+    "totalförsvar",
+    "säkerhetsskydd",
+    "omvärldsbevakning",
+    "utbildning",
+    "samverkan",
+    "säkerhetsprövning",
+    "körkort"
+   ],
+   "utdrag": "Skaraborgs Sjukhus – där engagemang, omtanke och kompetens möts. Med över 4 000 medarbetare inom ett trettiotal specialistområden arbetar vi tillsammans för att bedriva trauma- och specialistsjukvård ",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31814629",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD12/RHAD22",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 9,
+   "krav": [
+    "Säkerhetsprövning",
+    "Körkort"
+   ],
+   "junior": false,
+   "erfarenheter": [],
+   "erf_ruta": false
+  },
+  {
+   "id": "31817362",
+   "rubrik": "Säkerhetsstrateg",
+   "arbetsgivare": "Ronneby Miljö och Teknik",
+   "kommun": "Ronneby",
+   "lan": "Blekinge län",
+   "publicerad": "2026-12-04",
+   "sista": "2027-01-10",
+   "omraden": [
+    "Säkerhet & trygghet"
+   ],
+   "nyckelord": [
+    "kontinuitetsplanering",
+    "krisberedskap",
+    "samverkan",
+    "säkerhetsprövning",
+    "körkort",
+    "säkerhetsskyddsanalys"
+   ],
+   "utdrag": "På Ronneby Miljö & Teknik AB skapar vi förutsättningarna för att människor, företag och samhälle ska kunna växa och utvecklas. Som ett kommunalt bolag, helägt av Ronneby kommun, ansvarar vi för samhäl",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31817362",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD12/RHAD22",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD39"
+   ],
+   "match": "Hög",
+   "poang": 7,
+   "krav": [
+    "Akademisk examen",
+    "Säkerhetsprövning",
+    "Svenskt medborgarskap",
+    "Körkort",
+    "Erfarenhet av beredskap/kris",
+    "Erfarenhet av säkerhet/risk",
+    "Svenska i tal och skrift",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av arbete med säkerhetsfrågor och krisberedskap",
+    "Erfarenhet av arbete inom VA- och/eller energisektorn, alternativt myndighet eller motsvarande samhällsviktig …",
+    "Erfarenhet av arbete med totalförsvarsfrågor"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31813613",
+   "rubrik": "Säkerhetschef till Uddevalla Hamnterminal AB",
+   "arbetsgivare": "Solum Search AB",
+   "kommun": "Uddevalla",
+   "lan": "Västra Götalands län",
+   "publicerad": "2026-12-04",
+   "sista": "2027-01-04",
+   "omraden": [
+    "Säkerhet & trygghet"
+   ],
+   "nyckelord": [
+    "kontinuitetsplanering",
+    "krisberedskap",
+    "säkerhetsskydd",
+    "övningar",
+    "utbildning",
+    "samverkan",
+    "säkerhetsprövning"
+   ],
+   "utdrag": "Säkerhetschef till Uddevalla Hamnterminal AB Vill du leda säkerhetsarbetet i en av Västsveriges viktigaste logistiknoder och bidra till utvecklingen av en säker, robust och långsiktigt hållbar hamnver",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31813613",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "MVAE34",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 7,
+   "krav": [
+    "Akademisk examen",
+    "Säkerhetsprövning",
+    "Erfarenhet av beredskap/kris",
+    "Erfarenhet av säkerhet/risk",
+    "Flera års erfarenhet",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Gedigen erfarenhet av kvalificerat säkerhetsarbete i en komplex och operativ verksamhet, exempelvis inom …",
+    "Flerårig erfarenhet av strategiskt och operativt säkerhetsarbete",
+    "Erfarenhet av att leda och utveckla verksamhet, projekt eller förändringsprocesser",
+    "Erfarenhet av samverkan med myndigheter och andra externa aktörer"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31813541",
+   "rubrik": "Säkerhetssamordnare, Gymnasie- och vuxenutbildningen",
+   "arbetsgivare": "Utbildning, Gymnasie- och vuxenutbildningsnämnden",
+   "kommun": "Umeå",
+   "lan": "Västerbottens län",
+   "publicerad": "2026-12-04",
+   "sista": "2026-12-20",
+   "omraden": [
+    "Säkerhet & trygghet"
+   ],
+   "nyckelord": [
+    "kontinuitetsplanering",
+    "krisberedskap",
+    "säkerhetsskydd",
+    "utbildning",
+    "samverkan",
+    "trygghetsskapande",
+    "brottsförebyggande",
+    "körkort",
+    "styrdokument"
+   ],
+   "utdrag": "Gymnasie- och vuxenutbildningsförvaltningen i Umeå kommun ansvarar för gymnasieskolorna Dragonskolan, Midgård, Forslundagymnasiet och Maja Beskowgymnasiet. Höstterminen 2027 öppnar även Vasa gymnasium",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31813541",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD12/RHAD22",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD38",
+    "RHAD39"
+   ],
+   "match": "Hög",
+   "poang": 8,
+   "krav": [
+    "Akademisk examen",
+    "Körkort",
+    "Erfarenhet av beredskap/kris",
+    "Erfarenhet av säkerhet/risk",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av riskhantering, personlig säkerhet, säkerhetsskydd, civil beredskap, hot och våld eller …"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31817889",
+   "rubrik": "Medarbetarskyddsexpert med inriktning resesäkerhet",
+   "arbetsgivare": "Migrationsverket, Huvudkontor, Säkerhetsavdelningen",
+   "kommun": "Stockholm",
+   "lan": "Stockholms län",
+   "publicerad": "2026-12-04",
+   "sista": "2026-12-18",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "civilt försvar",
+    "säkerhetsskydd",
+    "omvärldsbevakning",
+    "utbildning",
+    "säkerhetsprövning",
+    "körkort"
+   ],
+   "utdrag": "På Migrationsverket arbetar vi med en av vår tids stora samhällsfrågor – migrationen. Totalt är vi cirka 6 000 personer här, och vi har ett ovanligt viktigt jobb! Migrationsverkets säkerhetsavdelning ",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31817889",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "MVAE34",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Medel",
+   "poang": 5,
+   "krav": [
+    "Akademisk examen",
+    "Säkerhetsprövning",
+    "Svenskt medborgarskap",
+    "Körkort",
+    "Erfarenhet av säkerhet/risk",
+    "Svenska i tal och skrift",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av strategiskt och operativt arbete med medarbetarskydd inom offentlig förvaltning eller annan …",
+    "Erfarenhet av arbete med resesäkerhet",
+    "Erfarenhet av arbete med hot- och riskanalyser",
+    "Erfarenhet av att ta fram styrande och stödjande dokument"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31813596",
+   "rubrik": "Skolvärd fokus Säkerhet och beredskap, Umeås gymnasieskolor",
+   "arbetsgivare": "Utbildning, Gymnasie- och vuxenutbildningsnämnden",
+   "kommun": "Umeå",
+   "lan": "Västerbottens län",
+   "publicerad": "2026-12-04",
+   "sista": "2026-12-20",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "utbildning",
+    "samverkan",
+    "trygghetsskapande",
+    "brottsförebyggande"
+   ],
+   "utdrag": "Gymnasie- och vuxenutbildningsförvaltningen i Umeå kommun ansvarar för gymnasieskolorna Dragonskolan, Midgård, Forslundagymnasiet och Maja Beskowgymnasiet. Höstterminen 2027 startar även Vasa gymnasiu",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31813596",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD12/RHAD22",
+    "RHAD38"
+   ],
+   "match": "Grundläggande",
+   "poang": 4,
+   "krav": [
+    "Svenska i tal och skrift",
+    "Tidigare erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av arbete med ungdomar",
+    "Erfarenhet av relationsskapande och förebyggande arbete med ungdomar",
+    "Erfarenhet av att bemöta och hantera konflikter"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31816219",
+   "rubrik": "Transportsäkerhetsspecialist",
+   "arbetsgivare": "Saab Dynamics AB",
+   "kommun": "Linköping",
+   "lan": "Östergötlands län",
+   "publicerad": "2026-12-04",
+   "sista": "2027-01-01",
+   "omraden": [
+    "Säkerhet & trygghet"
+   ],
+   "nyckelord": [
+    "säkerhetsskydd",
+    "utbildning",
+    "samverkan",
+    "säkerhetsprövning"
+   ],
+   "utdrag": "Vill du påverka och göra skillnad på riktigt? Här bidrar du till att skapa trygghet för människor och samhällen. Det du gör spelar roll. Din roll På Saab utvecklar vi teknik och lösningar som bidrar t",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31816219",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Grundläggande",
+   "poang": 4,
+   "krav": [
+    "Akademisk examen",
+    "Säkerhetsprövning",
+    "Erfarenhet av säkerhet/risk",
+    "Svenska i tal och skrift",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av transport, logistik eller säkerhet med koppling till riskhantering eller regelefterlevnad",
+    "Erfarenhet av riskbedömningar och arbete med avvikelser eller incidenter"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31810493",
+   "rubrik": "Säkerhetsoperatör till rättspsykiatrin, Växjö i sommar",
+   "arbetsgivare": "Region Kronoberg, Rättspsykiatriska Regionkliniken",
+   "kommun": "Växjö",
+   "lan": "Kronobergs län",
+   "publicerad": "2026-12-03",
+   "sista": "2027-03-31",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "krisberedskap"
+   ],
+   "utdrag": "Rättspsykiatriska regionkliniken i Växjö bedriver högspecialiserad rättspsykiatrisk vård med höga krav på säkerhet, professionalism och samarbete. Här vårdas patienter som av domstol överlämnats till ",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31810493",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD21/RHAD31",
+    "RHAD38",
+    "RHAD35"
+   ],
+   "match": "Grundläggande",
+   "poang": 3,
+   "krav": [
+    "Säkerhetsprövning",
+    "Svenska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [],
+   "erf_ruta": true
+  },
+  {
    "id": "31808563",
    "rubrik": "Räddningschef operativ räddningstjänst till Räddningstjänsten Skaraborg",
    "arbetsgivare": "Räddningstjänsten Skaraborg",
@@ -77,6 +831,79 @@
    "junior": false,
    "erfarenheter": [
     "Erfarenhet av att leda operativ räddningstjänst, är van att hantera komplexa situationer och har dokumenterad …"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31812584",
+   "rubrik": "API-management & API-säkerhetsspecialist (Sundbyberg)",
+   "arbetsgivare": "Soros Consulting AB",
+   "kommun": "Sundbyberg",
+   "lan": "Stockholms län",
+   "publicerad": "2026-12-03",
+   "sista": "2026-12-09",
+   "omraden": [
+    "Riskanalys & riskkonsult"
+   ],
+   "nyckelord": [
+    "säkerhetsprövning"
+   ],
+   "utdrag": "Vi söker en senior specialist inom API-management och API-säkerhet till ett konsultuppdrag hos en myndighet inom energisektorn i Sundbyberg. Uppdraget passar dig med praktisk erfarenhet av att etabler",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31812584",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD38",
+    "RHAD39"
+   ],
+   "match": "Grundläggande",
+   "poang": 3,
+   "krav": [
+    "Säkerhetsprövning",
+    "Tidigare erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av att etablera API-management-plattformar med hög säkerhetsnivå"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "31812282",
+   "rubrik": "Universitetsadjunkt i besluts-, risk- och policyanalys",
+   "arbetsgivare": "Högskolan i Gävle",
+   "kommun": "Gävle",
+   "lan": "Gävleborgs län",
+   "publicerad": "2026-12-03",
+   "sista": "2026-12-20",
+   "omraden": [
+    "Riskanalys & riskkonsult"
+   ],
+   "nyckelord": [
+    "riskanalys",
+    "utbildning",
+    "kandidatexamen"
+   ],
+   "utdrag": "Om arbetsplatsen Högskolan i Gävle är en av Sveriges populäraste högskolor. Vi erbjuder ett 60-tal utbildningsprogram och 330 fristående kurser inom humaniora, vård och medicin, samhälls- och naturvet",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31812282",
+   "status": "aktuell",
+   "omfattning": "Deltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "MVAE34",
+    "RHAD35"
+   ],
+   "match": "Grundläggande",
+   "poang": 3,
+   "krav": [
+    "Akademisk examen",
+    "Svenska i tal och skrift",
+    "Tidigare erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av undervisning inom ämnesområdet besluts-, risk- och policyanalys, eller annat närliggande område …"
    ],
    "erf_ruta": false
   },
@@ -1002,6 +1829,41 @@
    "erf_ruta": false
   },
   {
+   "id": "31786214",
+   "rubrik": "Utbildningskoordinator till Industrins Räddningstjänst i Stenungsund",
+   "arbetsgivare": "Industrins Räddningstjänst i Stenungsund",
+   "kommun": "Stenungsund",
+   "lan": "Västra Götalands län",
+   "publicerad": "2026-11-27",
+   "sista": "2026-12-20",
+   "omraden": [
+    "Skadeförebyggande & personsäkerhet"
+   ],
+   "nyckelord": [
+    "övningar",
+    "utbildning",
+    "körkort"
+   ],
+   "utdrag": "Vill du ha en nyckelroll där ditt arbete bidrar direkt till ökad säkerhet och beredskap inom kemiklustret i Stenungsund? Industrins Räddningstjänst i Stenungsund söker nu en strukturerad och engagerad",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31786214",
+   "status": "aktuell",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD12/RHAD22",
+    "RHAD38",
+    "RHAD39"
+   ],
+   "match": "Grundläggande",
+   "poang": 4,
+   "krav": [
+    "Körkort"
+   ],
+   "junior": false,
+   "erfarenheter": [],
+   "erf_ruta": true
+  },
+  {
    "id": "31788974",
    "rubrik": "Trygghetssamordnare med inriktning social prevention - vikariat",
    "arbetsgivare": "Österåkers kommun",
@@ -1647,44 +2509,6 @@
    "erf_ruta": false
   },
   {
-   "id": "31770005",
-   "rubrik": "Säkerhetsskyddssamordnare - inriktning personalsäkerhet",
-   "arbetsgivare": "Q Sverige ",
-   "kommun": "Finspång",
-   "lan": "Östergötlands län",
-   "publicerad": "2026-11-24",
-   "sista": "2026-12-06",
-   "omraden": [
-    "Säkerhet & trygghet"
-   ],
-   "nyckelord": [
-    "säkerhetsskydd",
-    "masterexamen"
-   ],
-   "utdrag": "Om jobbet För en kunds räkning söker vi en säkerhetsskyddssamordnare som vill arbeta nära både människor och projekt. Du samordnar det dagliga säkerhetsskyddsarbetet, håller ihop arbetet med säkerhets",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31770005",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Grundläggande",
-   "poang": 3,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Projektledning",
-    "Tidigare erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av avvikelsehantering, incidenthantering eller interna utredningar är också värdefull i rollen"
-   ],
-   "erf_ruta": false
-  },
-  {
    "id": "31767136",
    "rubrik": "Områdesansvarig beredskap och civilt försvar till Region Västmanland",
    "arbetsgivare": "Region Västmanland",
@@ -1995,92 +2819,6 @@
    "erf_ruta": false
   },
   {
-   "id": "31764900",
-   "rubrik": "Förebyggandechef till Samhällsskydd mellersta Skaraborg",
-   "arbetsgivare": "Samhällsskyddsförvaltningen",
-   "kommun": "Falköping",
-   "lan": "Västra Götalands län",
-   "publicerad": "2026-11-23",
-   "sista": "2026-12-06",
-   "omraden": [
-    "Skadeförebyggande & personsäkerhet"
-   ],
-   "nyckelord": [
-    "utbildning",
-    "samverkan",
-    "körkort"
-   ],
-   "utdrag": "Chef till förebyggandeenheten vid Samhällsskydd Mellersta Skaraborg Vill du leda arbetet som gör skillnad innan olyckan inträffar? Samhällsskydd Mellersta Skaraborg söker en engagerad enhetschef till ",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31764900",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "MVAE34",
-    "RHAD38",
-    "RHAD39"
-   ],
-   "match": "Medel",
-   "poang": 5,
-   "krav": [
-    "Akademisk examen",
-    "Körkort"
-   ],
-   "junior": false,
-   "erfarenheter": [],
-   "erf_ruta": true
-  },
-  {
-   "id": "31761671",
-   "rubrik": "Säkerhets- och beredskapssamordnare till Skarpnäck",
-   "arbetsgivare": "Stockholms stad, Skarpnäcks stadsdelsförvaltning, Individ- och familjestöd",
-   "kommun": "Stockholm",
-   "lan": "Stockholms län",
-   "publicerad": "2026-11-20",
-   "sista": "2026-12-03",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "risk- och sårbarhetsanalys",
-    "kontinuitetsplanering",
-    "krisberedskap",
-    "civilt försvar",
-    "övningar",
-    "utbildning",
-    "samverkan",
-    "brottsförebyggande",
-    "styrdokument"
-   ],
-   "utdrag": "Stockholm – vår huvudstad med miljoner drömmar, förväntningar och ambitioner. Vi jobbar för alla som lever här idag och i framtiden. Nu söker vi dig som vill tänka stort, nytt och annorlunda med oss –",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31761671",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD12/RHAD22",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "MVAE34",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 10,
-   "krav": [
-    "Erfarenhet av säkerhet/risk"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet från kvalificerat civilt säkerhetsarbete, med tonvikt på utredningsmetodik, riskbedömningar och …",
-    "Erfarenhet av risk- och sårbarhetsanalys, kontinuitetshantering, stabsarbete och krisberedskap eller …",
-    "Erfarenhet av strategiskt arbete, såsom utveckling och implementering av processer och rutiner, framtagande …"
-   ],
-   "erf_ruta": false
-  },
-  {
    "id": "31760893",
    "rubrik": "Utvecklingsledare med inriktning säkerhet",
    "arbetsgivare": "Idrotts- och föreningsförvaltningen",
@@ -2120,47 +2858,6 @@
     "Erfarenhet av försäkringsfrågor, skadeförebyggande arbete och/eller skadeanalys",
     "Erfarenhet av att ta fram och utveckla projektsäkerhetsinstruktioner (PSI) eller motsvarande …"
    ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31761027",
-   "rubrik": "Säkerhetsskyddsadministratör - vikariat",
-   "arbetsgivare": "Stadsledningskontoret",
-   "kommun": "Göteborg",
-   "lan": "Västra Götalands län",
-   "publicerad": "2026-11-20",
-   "sista": "2026-12-04",
-   "omraden": [
-    "Säkerhet & trygghet"
-   ],
-   "nyckelord": [
-    "civilt försvar",
-    "totalförsvar",
-    "säkerhetsskydd",
-    "utbildning",
-    "säkerhetsprövning",
-    "högskoleexamen"
-   ],
-   "utdrag": "Om arbetsplatsen En hållbar stad öppen för världen. Göteborgs Stad är en av Sveriges största arbetsgivare. Hos oss jobbar du tillsammans med fler än 60 000 kollegor för ett gott liv för alla i vår sta",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31761027",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD12/RHAD22",
-    "RHAD21/RHAD31",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Medel",
-   "poang": 5,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap"
-   ],
-   "junior": true,
-   "erfarenheter": [],
    "erf_ruta": false
   },
   {
@@ -2294,134 +2991,6 @@
     "Erfarenhet av arbete inom säkerhetsskyddsområdet, exempelvis med risk- och sårbarhetsanalyser …",
     "Erfarenhet av att samordna och kvalitetssäkra underlag",
     "Erfarenhet av att hantera och utreda säkerhetsincidenter"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31750877",
-   "rubrik": "​Utredare inom civilt försvar och beredskap​",
-   "arbetsgivare": "Förskoleförvaltningen",
-   "kommun": "Göteborg",
-   "lan": "Västra Götalands län",
-   "publicerad": "2026-11-19",
-   "sista": "2026-12-03",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "krisberedskap",
-    "civilt försvar",
-    "höjd beredskap",
-    "utbildning",
-    "projektledning",
-    "kandidatexamen",
-    "samhällsvetenskap",
-    "styrdokument"
-   ],
-   "utdrag": "Vill du arbeta med frågor som är viktiga för samhällets förmåga att förebygga och hantera kriser? Vi söker nu en utredare inom civilt försvar och beredskap som vill bidra med analys, utredning och utv",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31750877",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 8,
-   "krav": [
-    "Akademisk examen",
-    "Projektledning",
-    "Tidigare erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av kvalificerat utrednings-, analys- eller utvecklingsarbete",
-    "Erfarenhet av att ta fram beslutsunderlag, rapporter eller styrande dokument"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31750873",
-   "rubrik": "Junior projektledare inom civilt försvar och beredskap",
-   "arbetsgivare": "Förskoleförvaltningen",
-   "kommun": "Göteborg",
-   "lan": "Västra Götalands län",
-   "publicerad": "2026-11-19",
-   "sista": "2026-12-03",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "krisberedskap",
-    "civilt försvar",
-    "höjd beredskap",
-    "utbildning",
-    "projektledning",
-    "samhällsvetenskap"
-   ],
-   "utdrag": "Vill du vara med och bidra till att stärka förskolans beredskap inför framtidens utmaningar? Vi söker nu en junior projektledare som vill vara med och skapa struktur, samordna arbetet och bidra till u",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31750873",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 7,
-   "krav": [
-    "Akademisk examen",
-    "Projektledning"
-   ],
-   "junior": true,
-   "erfarenheter": [],
-   "erf_ruta": false
-  },
-  {
-   "id": "31745488",
-   "rubrik": "Samordnare inom krisberedskap och säkerhet, Solna stad",
-   "arbetsgivare": "Socialförvaltningen, Stabsenheten",
-   "kommun": "Solna",
-   "lan": "Stockholms län",
-   "publicerad": "2026-11-18",
-   "sista": "2026-12-06",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "kontinuitetsplanering",
-    "krisberedskap",
-    "övningar",
-    "samverkan"
-   ],
-   "utdrag": "Vill du bidra till att socialförvaltningen står väl rustad inför störningar och kriser? Vi söker en samordnare för krisberedskap och säkerhet som vill utveckla förvaltningens beredskap och bidra till ",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31745488",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 8,
-   "krav": [
-    "Akademisk examen",
-    "Erfarenhet av säkerhet/risk"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av att samordna, utveckla och följa upp säkerhetsarbete"
    ],
    "erf_ruta": false
   },
@@ -2585,53 +3154,6 @@
    "erfarenheter": [
     "Erfarenhet av arbete med fordon, teknisk utrustning eller motsvarande tekniska system",
     "Dokumenterad erfarenhet av ledarskap med personalansvar"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31743305",
-   "rubrik": "Beredskaps- och säkerhetssamordnare",
-   "arbetsgivare": "Kultur- och fritidsförvaltningen",
-   "kommun": "Jönköping",
-   "lan": "Jönköpings län",
-   "publicerad": "2026-11-17",
-   "sista": "2026-12-06",
-   "omraden": [
-    "Krisberedskap & civilt försvar",
-    "Säkerhet & trygghet"
-   ],
-   "nyckelord": [
-    "risk- och sårbarhetsanalys",
-    "RSA",
-    "kontinuitetsplanering",
-    "utbildning",
-    "samverkan",
-    "projektledning",
-    "säkerhetsprövning",
-    "körkort"
-   ],
-   "utdrag": "Jönköpings kommun är en stor arbetsgivare med hundratals olika yrkesroller. Vi växer i takt med att kommunen utvecklas med fler invånare, fler bostäder och större utbud. Vi är alltid på jakt efter ny ",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31743305",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD12/RHAD22",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD39"
-   ],
-   "match": "Hög",
-   "poang": 7,
-   "krav": [
-    "Säkerhetsprövning",
-    "Körkort",
-    "Erfarenhet av beredskap/kris",
-    "Svenska i tal och skrift"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av arbete inom beredskap, säkerhet eller närliggande område och har god förståelse för risker och …"
    ],
    "erf_ruta": false
   },
@@ -2949,134 +3471,6 @@
    "erf_ruta": false
   },
   {
-   "id": "31729801",
-   "rubrik": "Beredskapssamordnare till Utbildningskontoret",
-   "arbetsgivare": "Norrköpings kommun",
-   "kommun": "Norrköping",
-   "lan": "Östergötlands län",
-   "publicerad": "2026-11-13",
-   "sista": "2026-12-06",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "krisberedskap",
-    "civilt försvar",
-    "övningar",
-    "utbildning",
-    "samverkan",
-    "körkort"
-   ],
-   "utdrag": "Vill du göra skillnad när det verkligen gäller? Utbildningskontoret i Norrköpings kommun söker dig som vill spela en nyckelroll i att stärka krisberedskapen och bidra till en tryggare och säkrare förs",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31729801",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD38",
-    "RHAD39"
-   ],
-   "match": "Hög",
-   "poang": 7,
-   "krav": [
-    "Akademisk examen",
-    "Körkort",
-    "Erfarenhet av beredskap/kris"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av beredskapsarbete i en större organisation och har goda kunskaper inom risk- och skadehantering …",
-    "Erfarenhet från kommunal eller annan offentlig verksamhet, liksom om du har en bakgrund inom polisiärt eller …",
-    "Erfarenhet av att leda arbete under kris, exempelvis i rollen som stabschef i en krisledningsstab"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31729727",
-   "rubrik": "Beredskapshandläggare, Gävle",
-   "arbetsgivare": "Lantmäteriet, Myndighetsgemensam verksamhet",
-   "kommun": "Gävle",
-   "lan": "Gävleborgs län",
-   "publicerad": "2026-11-13",
-   "sista": "2026-12-04",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "RSA",
-    "krisberedskap",
-    "höjd beredskap",
-    "utbildning",
-    "säkerhetsprövning",
-    "högskoleexamen"
-   ],
-   "utdrag": "Lantmäteriet är den myndighet som kartlägger Sverige. Till våra uppgifter hör också att registrera och säkra ägandet av alla fastigheter samt hantera deras gränser. Nu söker vi dig som har ett starkt ",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31729727",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD38",
-    "RHAD39"
-   ],
-   "match": "Hög",
-   "poang": 7,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Erfarenhet av beredskap/kris"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av arbete med beredskapsfrågor inom statlig myndighet"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31728863",
-   "rubrik": "Säkerhetshandläggare till häktet Sollentuna-vikariat",
-   "arbetsgivare": "Avdelningen för anstalt, häkte och frivård, Region Stockholm",
-   "kommun": "Sollentuna",
-   "lan": "Stockholms län",
-   "publicerad": "2026-11-13",
-   "sista": "2026-12-06",
-   "omraden": [
-    "Riskanalys & riskkonsult"
-   ],
-   "nyckelord": [
-    "utbildning",
-    "samverkan",
-    "säkerhetsprövning"
-   ],
-   "utdrag": "Om Kriminalvården Kriminalvården växer – vi bygger nytt, bygger om och bygger till och söker nu fler medarbetare. Vårt viktigaste mål är att minska återfall i brott – att bryta den onda cirkeln. Lycka",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31728863",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Medel",
-   "poang": 6,
-   "krav": [
-    "Erfarenhet av säkerhet/risk"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av kvalificerat säkerhetsarbete i operativ verksamhet"
-   ],
-   "erf_ruta": false
-  },
-  {
    "id": "31728285",
    "rubrik": "Ledningsbefäl till Ledningscentralen Räddningstjänsten Jönköping",
    "arbetsgivare": "Räddningstjänsten",
@@ -3156,96 +3550,6 @@
     "Erfarenhet av att leda genom andra och är van att utveckla både chefer och specialister",
     "Erfarenhet inom exempelvis teknik, säkerhet, arbetsmiljö eller miljö",
     "Erfarenhet från industriell verksamhet eller annan miljö där säkerhet och riskhantering är …"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31725345",
-   "rubrik": "Nyutexaminerad ingenjör inom maskinsäkerhet till AFRY",
-   "arbetsgivare": "Framtiden AB",
-   "kommun": "Gällivare",
-   "lan": "Norrbottens län",
-   "publicerad": "2026-11-13",
-   "sista": "2026-12-04",
-   "omraden": [
-    "Säkerhet & trygghet"
-   ],
-   "nyckelord": [
-    "utbildning",
-    "körkort"
-   ],
-   "utdrag": "Nyutexaminerad ingenjör inom maskinsäkerhet till AFRY Vill du kombinera teknik, arbetsmiljö och säkerhet i en roll där du gör verklig skillnad? Som Maskinsäkerhetskonsult hos AFRY arbetar du nära någr",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31725345",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "MVAE34",
-    "RHAD38",
-    "RHAD35"
-   ],
-   "match": "Grundläggande",
-   "poang": 4,
-   "krav": [
-    "Akademisk examen",
-    "Körkort",
-    "Projektledning",
-    "Svenska i tal och skrift",
-    "Engelska i tal och skrift"
-   ],
-   "junior": true,
-   "erfarenheter": [],
-   "erf_ruta": false
-  },
-  {
-   "id": "31721884",
-   "rubrik": "Beredskapssamordnare till Oskarshamns kommun",
-   "arbetsgivare": "Oskarshamns kommun, Kommunledningsförvaltningen",
-   "kommun": "Oskarshamn",
-   "lan": "Kalmar län",
-   "publicerad": "2026-11-12",
-   "sista": "2026-12-03",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "krisledning",
-    "säkerhetsskydd",
-    "övningar",
-    "utbildning",
-    "samverkan",
-    "lagen om extraordinära händelser",
-    "LEH",
-    "säkerhetsprövning",
-    "styrdokument"
-   ],
-   "utdrag": "Välkommen till öarnas och sjöarnas plats! Här i Oskarshamn kan du uppleva lugnet i värmen och tryggheten och finna din energi i närheten och gemenskapen. Vi är stolta över att vara landets fjärde örik",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31721884",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD12/RHAD22",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 9,
-   "krav": [
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Erfarenhet av beredskap/kris",
-    "Erfarenhet av säkerhet/risk"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet inom civil beredskap, säkerhet, signalskydd, säkerhetsskydd eller brandskydd",
-    "Erfarenhet från arbete med övergripande och strategiska frågor inom dessa områden",
-    "Erfarenhet av att driva projekt, stora som små",
-    "Erfarenhet av stabsarbete och krisledning"
    ],
    "erf_ruta": false
   },
@@ -3338,47 +3642,6 @@
    "erf_ruta": true
   },
   {
-   "id": "31724369",
-   "rubrik": "Brottsförebyggande samordnare",
-   "arbetsgivare": "Luleå kommun, Socialförvaltningen",
-   "kommun": "Luleå",
-   "lan": "Norrbottens län",
-   "publicerad": "2026-11-12",
-   "sista": "2026-12-03",
-   "omraden": [
-    "Säkerhet & trygghet",
-    "Skadeförebyggande & personsäkerhet"
-   ],
-   "nyckelord": [
-    "utbildning",
-    "samverkan",
-    "trygghetsskapande",
-    "brottsförebyggande"
-   ],
-   "utdrag": "1 plats(er). Vi söker dig med stort samhällsengagemang och intresse för brottsprevention! Luleå kommun utökar sin organisation kring det brottsförebyggande arbetet och söker en brottsförebyggande samo",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31724369",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD12/RHAD22",
-    "MVAE34",
-    "RHAD38",
-    "RHAD35"
-   ],
-   "match": "Medel",
-   "poang": 6,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Tidigare erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av att leda processer och driva arbetet framåt, med eller utan formellt chefsansvar"
-   ],
-   "erf_ruta": false
-  },
-  {
    "id": "31719878",
    "rubrik": "Kriminolog och brottsförebyggande strateg",
    "arbetsgivare": "Embrace Safety",
@@ -3441,135 +3704,6 @@
    "junior": false,
    "erfarenheter": [],
    "erf_ruta": true
-  },
-  {
-   "id": "31719568",
-   "rubrik": "Projektassistent forskning i risk- och miljöstudier",
-   "arbetsgivare": "Karlstads universitet / Institutionen för samhälls- och kulturvetenskap",
-   "kommun": "Karlstad",
-   "lan": "Värmlands län",
-   "publicerad": "2026-11-12",
-   "sista": "2026-12-03",
-   "omraden": [
-    "Riskanalys & riskkonsult"
-   ],
-   "nyckelord": [
-    "klimatanpassning",
-    "utbildning",
-    "samverkan",
-    "projektledning",
-    "samhällsvetenskap"
-   ],
-   "utdrag": "Sapere Aude – våga vara vis – är vårt motto. Våra studenter och medarbetare utvecklar samhällsviktig kunskap som berikar individen och världen. Vår akademiska miljö präglas av nyfikenhet, mod och öppe",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31719568",
-   "status": "aktuell",
-   "omfattning": "Deltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD03",
-    "MVAE34",
-    "RHAD35"
-   ],
-   "match": "Grundläggande",
-   "poang": 4,
-   "krav": [
-    "Projektledning",
-    "Engelska i tal och skrift",
-    "Tidigare erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Dokumenterad erfarenhet av att utveckla forsknings- och samverkansmiljöer för samskapande, experiment …",
-    "God erfarenhet av administration av forsknings- och samverkansprojekt",
-    "Erfarenhet av deltagande i forskningsprojekt"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31708900",
-   "rubrik": "Beredskapssamordnare till Heby kommun",
-   "arbetsgivare": "Kommunchefens stab",
-   "kommun": "Heby",
-   "lan": "Uppsala län",
-   "publicerad": "2026-11-10",
-   "sista": "2026-12-06",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "krisberedskap",
-    "övningar",
-    "samverkan",
-    "körkort"
-   ],
-   "utdrag": "I en föränderlig värld söker vi nu någon som delar vår höga ambitionsnivå för beredskap och säkerhet. Vill du bli en del av vårt fortsatta arbete med att skapa en trygg och hållbar kommun? Rollen Vi s",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31708900",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD39"
-   ],
-   "match": "Medel",
-   "poang": 6,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Körkort",
-    "Erfarenhet av beredskap/kris"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av krisberedskap och samhällssäkerhet från en liknande roll i en offentlig organisation"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31711280",
-   "rubrik": "Säkerhetsstrateg till Utbildningsförvaltningen",
-   "arbetsgivare": "Utbildningsförvaltningen",
-   "kommun": "Göteborg",
-   "lan": "Västra Götalands län",
-   "publicerad": "2026-11-10",
-   "sista": "2026-12-04",
-   "omraden": [
-    "Säkerhet & trygghet"
-   ],
-   "nyckelord": [
-    "krisberedskap",
-    "civilt försvar",
-    "utbildning",
-    "samverkan"
-   ],
-   "utdrag": "Beskrivning Vill du vara med och skapa goda förutsättningar för trygghet i våra skolor? Utbildningsförvaltningen söker en säkerhetsstrateg för att utveckla och samordna förvaltningens säkerhetsarbete.",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31711280",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD12/RHAD22",
-    "RHAD21/RHAD31",
-    "MVAE34",
-    "RHAD38",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 8,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Erfarenhet av säkerhet/risk",
-    "Flera års erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Flerårig erfarenhet av strategiskt säkerhetsarbete",
-    "Erfarenhet av att leda processer från analys till handlingsplan",
-    "Erfarenhet av att samverka med flera olika aktörer och intressenter"
-   ],
-   "erf_ruta": false
   },
   {
    "id": "31708398",
@@ -3745,39 +3879,6 @@
    "erf_ruta": false
   },
   {
-   "id": "31694267",
-   "rubrik": "Beredskapssamordnare",
-   "arbetsgivare": "Hälso- och sjukvårdsförvaltningen",
-   "kommun": "Gotland",
-   "lan": "Gotlands län",
-   "publicerad": "2026-11-06",
-   "sista": "2026-12-05",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [],
-   "utdrag": "På Gotland verkar hälso- och sjukvården i det mindre formatet med de fördelar det innebär av närhet och samarbete mellan olika verksamheter. Att vara Sveriges minsta region på en strategiskt viktig ö ",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31694267",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD21/RHAD31",
-    "RHAD38",
-    "RHAD39"
-   ],
-   "match": "Medel",
-   "poang": 5,
-   "krav": [
-    "Körkort",
-    "Flera års erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av akutsjukvård"
-   ],
-   "erf_ruta": false
-  },
-  {
    "id": "31695053",
    "rubrik": "Bli vår nästa säkerhetsspecialist!",
    "arbetsgivare": "Chas Visual Management AB",
@@ -3807,136 +3908,6 @@
    "junior": false,
    "erfarenheter": [
     "Erfarenhet av riskhantering, sårbarhetsanalys och incidenthantering"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31689147",
-   "rubrik": "Säkerhetsskyddssamordnare",
-   "arbetsgivare": "Boverket, Enheten för service och informationshantering",
-   "kommun": "Karlskrona",
-   "lan": "Blekinge län",
-   "publicerad": "2026-11-05",
-   "sista": "2026-12-06",
-   "omraden": [
-    "Säkerhet & trygghet"
-   ],
-   "nyckelord": [
-    "säkerhetsskydd",
-    "utbildning",
-    "samverkan",
-    "säkerhetsprövning"
-   ],
-   "utdrag": "Boverket är den nationella myndigheten för planering, byggande och boende. Vi vill bidra till ett hållbart samhälle med bra boende i livskraftiga miljöer. I fokus står frågor om byggd miljö, hushållni",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31689147",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "MVAE34",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Grundläggande",
-   "poang": 4,
-   "krav": [
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Erfarenhet av säkerhet/risk",
-    "Flera års erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Flerårig erfarenhet av kvalificerat arbete inom säkerhetsskydd eller ett närliggande område, exempelvis …",
-    "Erfarenhet av handläggning, utredning och dokumentation"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31672239",
-   "rubrik": "Security Officer tillika biträdande säkerhetsskyddschef",
-   "arbetsgivare": "Coromatic AB",
-   "kommun": "Stockholm",
-   "lan": "Stockholms län",
-   "publicerad": "2026-11-02",
-   "sista": "2026-12-03",
-   "omraden": [
-    "Säkerhet & trygghet"
-   ],
-   "nyckelord": [
-    "höjd beredskap",
-    "säkerhetsskydd",
-    "utbildning",
-    "samverkan",
-    "säkerhetskultur",
-    "säkerhetsprövning",
-    "styrdokument"
-   ],
-   "utdrag": "Vill du utveckla och stärka säkerhetsskyddet i en verksamhet med samhällsviktiga uppdrag? Vi söker nu en erfaren och engagerad Security Officer tillika biträdande säkerhetsskyddschef som vill vara med",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31672239",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD21/RHAD31",
-    "MVAE34",
-    "RHAD38",
-    "RHAD39"
-   ],
-   "match": "Grundläggande",
-   "poang": 4,
-   "krav": [
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Flera års erfarenhet",
-    "Engelska i tal och skrift"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Minst 5 års erfarenhet från handläggande roller inom säkerhet (ej bevakning)"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "31665664",
-   "rubrik": "Konservator till Naturhistoriska riksmuseet",
-   "arbetsgivare": "Naturhistoriska riksmuseet ",
-   "kommun": "Stockholm",
-   "lan": "Stockholms län",
-   "publicerad": "2026-10-30",
-   "sista": "2026-12-03",
-   "omraden": [
-    "Finansiell & operativ risk (angränsande)"
-   ],
-   "nyckelord": [
-    "omvärldsbevakning",
-    "utbildning",
-    "projektledning",
-    "körkort"
-   ],
-   "utdrag": "Naturhistoriska riksmuseet är Sveriges största museum och en ledande forskningsinstitution där nyfikenhet möter vetenskap. Vi är en statlig myndighet som ökar kunskapen om och intresset för naturen oc",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31665664",
-   "status": "aktuell",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "MVAE34",
-    "RHAD35"
-   ],
-   "match": "Grundläggande",
-   "poang": 3,
-   "krav": [
-    "Akademisk examen",
-    "Körkort",
-    "Projektledning",
-    "Svenska i tal och skrift",
-    "Tidigare erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av praktiskt arbete med föremålskonservering av naturhistoriska föremål inom minst ett av …",
-    "Erfarenhet av IPM (Integrated Pest Management)",
-    "Erfarenhet av arbete i samlingsförvaltningssystem",
-    "Erfarenhet av projektledning eller samordning"
    ],
    "erf_ruta": false
   },
@@ -4068,6 +4039,45 @@
    "erf_ruta": false
   },
   {
+   "id": "f476134cd12c14b0b5d941da5a39024a96127122",
+   "rubrik": "Riskanalytiker inom livsmedelsprocesser",
+   "arbetsgivare": "Agile Resources AB",
+   "kommun": "Karlshamn",
+   "lan": "Blekinge län",
+   "publicerad": "2026-11-26",
+   "sista": "2026-12-02",
+   "omraden": [
+    "Riskanalys & riskkonsult"
+   ],
+   "nyckelord": [
+    "riskanalys"
+   ],
+   "utdrag": "Vi söker en senior riskanalytiker som vill bidra till säker drift och livsmedelssäkerhet i en etablerad processanläggning. Vill du använda din erfarenhet av livsmedelsprocesser för att skapa en säkrar",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/f476134cd12c14b0b5d941da5a39024a96127122",
+   "status": "arkiverad",
+   "omfattning": "Deltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "MVAE34",
+    "RHAD38",
+    "RHAD35"
+   ],
+   "match": "Medel",
+   "poang": 6,
+   "krav": [
+    "Erfarenhet av säkerhet/risk",
+    "Svenska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av livsmedelsprocesser",
+    "Erfarenhet av processer inom livsmedelsindustrin",
+    "Erfarenhet av att genomföra riskbedömningar",
+    "Erfarenhet av konstruktion eller installation av processutrustning"
+   ],
+   "erf_ruta": false
+  },
+  {
    "id": "1b644f7472b74b782d62b1b3a3d378e989c29041",
    "rubrik": "Samordnare verksamhetsstöd, digital utveckling, krisberedskap Bildningsförv",
    "arbetsgivare": "Emmaboda kommun, Bildningsförvaltningen",
@@ -4161,6 +4171,55 @@
    "erf_ruta": false
   },
   {
+   "id": "0ff2097554f94023c651c63aa964b06d553bbc34",
+   "rubrik": "Säkerhets- och beredskapssamordnare till Skarpnäck",
+   "arbetsgivare": "Stockholms stad, Skarpnäcks stadsdelsförvaltning, Individ- och familjestöd",
+   "kommun": "Stockholm",
+   "lan": "Stockholms län",
+   "publicerad": "2026-11-20",
+   "sista": "2026-12-03",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "risk- och sårbarhetsanalys",
+    "kontinuitetsplanering",
+    "krisberedskap",
+    "civilt försvar",
+    "övningar",
+    "utbildning",
+    "samverkan",
+    "brottsförebyggande",
+    "styrdokument"
+   ],
+   "utdrag": "Stockholm – vår huvudstad med miljoner drömmar, förväntningar och ambitioner. Vi jobbar för alla som lever här idag och i framtiden. Nu söker vi dig som vill tänka stort, nytt och annorlunda med oss –",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/0ff2097554f94023c651c63aa964b06d553bbc34",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD12/RHAD22",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "MVAE34",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 10,
+   "krav": [
+    "Erfarenhet av säkerhet/risk"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet från kvalificerat civilt säkerhetsarbete, med tonvikt på utredningsmetodik, riskbedömningar och …",
+    "Erfarenhet av risk- och sårbarhetsanalys, kontinuitetshantering, stabsarbete och krisberedskap eller …",
+    "Erfarenhet av strategiskt arbete, såsom utveckling och implementering av processer och rutiner, framtagande …"
+   ],
+   "erf_ruta": false
+  },
+  {
    "id": "dd7de2de0f27e0814cc0d9845988a1ede2e863f5",
    "rubrik": "Elberedskapsspecialister  civilplikt och mobilisering (Stockholm)",
    "arbetsgivare": "Soros Consulting AB",
@@ -4196,6 +4255,93 @@
     "Minst 10 års arbetslivserfarenhet av utredningar och analyser inom beredskap eller totalförsvar",
     "Erfarenhet från minst ett uppdrag eller en utredning kopplad till personalförsörjning med civilplikt"
    ],
+   "erf_ruta": false
+  },
+  {
+   "id": "83c18c5818afc6ae067742d27533946d4c6afd8c",
+   "rubrik": "​Utredare inom civilt försvar och beredskap​",
+   "arbetsgivare": "Förskoleförvaltningen",
+   "kommun": "Göteborg",
+   "lan": "Västra Götalands län",
+   "publicerad": "2026-11-19",
+   "sista": "2026-12-03",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "civilt försvar",
+    "höjd beredskap",
+    "utbildning",
+    "projektledning",
+    "kandidatexamen",
+    "samhällsvetenskap",
+    "styrdokument"
+   ],
+   "utdrag": "Vill du arbeta med frågor som är viktiga för samhällets förmåga att förebygga och hantera kriser? Vi söker nu en utredare inom civilt försvar och beredskap som vill bidra med analys, utredning och utv",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/83c18c5818afc6ae067742d27533946d4c6afd8c",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 8,
+   "krav": [
+    "Akademisk examen",
+    "Projektledning",
+    "Tidigare erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av kvalificerat utrednings-, analys- eller utvecklingsarbete",
+    "Erfarenhet av att ta fram beslutsunderlag, rapporter eller styrande dokument"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "cbf66e66060deb44237cafe6269fca772e26a2f3",
+   "rubrik": "Junior projektledare inom civilt försvar och beredskap",
+   "arbetsgivare": "Förskoleförvaltningen",
+   "kommun": "Göteborg",
+   "lan": "Västra Götalands län",
+   "publicerad": "2026-11-19",
+   "sista": "2026-12-03",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "civilt försvar",
+    "höjd beredskap",
+    "utbildning",
+    "projektledning",
+    "samhällsvetenskap"
+   ],
+   "utdrag": "Vill du vara med och bidra till att stärka förskolans beredskap inför framtidens utmaningar? Vi söker nu en junior projektledare som vill vara med och skapa struktur, samordna arbetet och bidra till u",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/cbf66e66060deb44237cafe6269fca772e26a2f3",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 7,
+   "krav": [
+    "Akademisk examen",
+    "Projektledning"
+   ],
+   "junior": true,
+   "erfarenheter": [],
    "erf_ruta": false
   },
   {
@@ -4417,6 +4563,50 @@
    "erf_ruta": false
   },
   {
+   "id": "88932700e99d8024fc912e64af70b8fffacb9ebf",
+   "rubrik": "Beredskapshandläggare, Gävle",
+   "arbetsgivare": "Lantmäteriet, Myndighetsgemensam verksamhet",
+   "kommun": "Gävle",
+   "lan": "Gävleborgs län",
+   "publicerad": "2026-11-13",
+   "sista": "2026-12-04",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "RSA",
+    "krisberedskap",
+    "höjd beredskap",
+    "utbildning",
+    "säkerhetsprövning",
+    "högskoleexamen"
+   ],
+   "utdrag": "Lantmäteriet är den myndighet som kartlägger Sverige. Till våra uppgifter hör också att registrera och säkra ägandet av alla fastigheter samt hantera deras gränser. Nu söker vi dig som har ett starkt ",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/88932700e99d8024fc912e64af70b8fffacb9ebf",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD38",
+    "RHAD39"
+   ],
+   "match": "Hög",
+   "poang": 7,
+   "krav": [
+    "Akademisk examen",
+    "Säkerhetsprövning",
+    "Svenskt medborgarskap",
+    "Erfarenhet av beredskap/kris"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av arbete med beredskapsfrågor inom statlig myndighet"
+   ],
+   "erf_ruta": false
+  },
+  {
    "id": "9dc872ac9b73074b460148f7b1d0e90310ee62e7",
    "rubrik": "Riskanalytiker inom kapitalförvaltning, Stockholm",
    "arbetsgivare": "TNG Group AB",
@@ -4444,6 +4634,99 @@
    "erfarenheter": [
     "Gedigen erfarenhet av området, är trygg i regelverken och vill bidra med din kompetens från första dagen",
     "Erfarenhet av limituppföljning inom kapitalförvaltning och som har arbetat i SimCorp Dimension, specifikt …"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "ff0e61bbc1a7a6d3c28c0c43a2955036f76643df",
+   "rubrik": "Beredskapssamordnare till Oskarshamns kommun",
+   "arbetsgivare": "Oskarshamns kommun, Kommunledningsförvaltningen",
+   "kommun": "Oskarshamn",
+   "lan": "Kalmar län",
+   "publicerad": "2026-11-12",
+   "sista": "2026-12-03",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "krisledning",
+    "säkerhetsskydd",
+    "övningar",
+    "utbildning",
+    "samverkan",
+    "lagen om extraordinära händelser",
+    "LEH",
+    "säkerhetsprövning",
+    "styrdokument"
+   ],
+   "utdrag": "Välkommen till öarnas och sjöarnas plats! Här i Oskarshamn kan du uppleva lugnet i värmen och tryggheten och finna din energi i närheten och gemenskapen. Vi är stolta över att vara landets fjärde örik",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/ff0e61bbc1a7a6d3c28c0c43a2955036f76643df",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD12/RHAD22",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 9,
+   "krav": [
+    "Säkerhetsprövning",
+    "Svenskt medborgarskap",
+    "Erfarenhet av beredskap/kris",
+    "Erfarenhet av säkerhet/risk"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet inom civil beredskap, säkerhet, signalskydd, säkerhetsskydd eller brandskydd",
+    "Erfarenhet från arbete med övergripande och strategiska frågor inom dessa områden",
+    "Erfarenhet av att driva projekt, stora som små",
+    "Erfarenhet av stabsarbete och krisledning"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "162b380241353dd6bd5a3ebc80a78aadb2821eea",
+   "rubrik": "Brottsförebyggande samordnare",
+   "arbetsgivare": "Luleå kommun, Socialförvaltningen",
+   "kommun": "Luleå",
+   "lan": "Norrbottens län",
+   "publicerad": "2026-11-12",
+   "sista": "2026-12-03",
+   "omraden": [
+    "Säkerhet & trygghet",
+    "Skadeförebyggande & personsäkerhet"
+   ],
+   "nyckelord": [
+    "utbildning",
+    "samverkan",
+    "trygghetsskapande",
+    "brottsförebyggande"
+   ],
+   "utdrag": "1 plats(er). Vi söker dig med stort samhällsengagemang och intresse för brottsprevention! Luleå kommun utökar sin organisation kring det brottsförebyggande arbetet och söker en brottsförebyggande samo",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/162b380241353dd6bd5a3ebc80a78aadb2821eea",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD12/RHAD22",
+    "MVAE34",
+    "RHAD38",
+    "RHAD35"
+   ],
+   "match": "Medel",
+   "poang": 6,
+   "krav": [
+    "Akademisk examen",
+    "Säkerhetsprövning",
+    "Tidigare erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av att leda processer och driva arbetet framåt, med eller utan formellt chefsansvar"
    ],
    "erf_ruta": false
   },
@@ -4480,6 +4763,178 @@
     "Gedigen erfarenhet av att arbeta med uppföljning av investerings- och flaggningslimiter inom fond- eller …",
     "Dokumenterad erfarenhet av att genomföra flaggning av större innehav gentemot både svenska och utländska …",
     "Erfarenhet av att arbeta i SimCorp Dimension"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "385b9814ea014539f5ea1b24bc99a603cadf0740",
+   "rubrik": "Beredskapssamordnare",
+   "arbetsgivare": "Migrationsverket, Huvudkontor, Säkerhetsavdelningen",
+   "kommun": "Göteborg",
+   "lan": "Västra Götalands län",
+   "publicerad": "2026-11-12",
+   "sista": "2026-12-02",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "civilt försvar",
+    "totalförsvar",
+    "säkerhetsskydd",
+    "övningar",
+    "utbildning",
+    "samverkan",
+    "säkerhetsprövning"
+   ],
+   "utdrag": "På Migrationsverket arbetar vi med en av vår tids stora samhällsfrågor – migrationen. Totalt är vi cirka 6 000 personer här, och vi har ett ovanligt viktigt jobb! Vill du bidra till att stärka säkerhe",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/385b9814ea014539f5ea1b24bc99a603cadf0740",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 7,
+   "krav": [
+    "Akademisk examen",
+    "Svenskt medborgarskap",
+    "Erfarenhet av beredskap/kris",
+    "Svenska i tal och skrift",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [],
+   "erf_ruta": true
+  },
+  {
+   "id": "8c71e21a34eeb1f5688abee6153594b34bdf40a7",
+   "rubrik": "Handläggare för riskhänsyn inom fysisk planering - vikariat",
+   "arbetsgivare": "LÄNSSTYRELSEN I VÄSTRA GÖTALANDS LÄN, Enheten för extern planering",
+   "kommun": "Göteborg",
+   "lan": "Västra Götalands län",
+   "publicerad": "2026-11-12",
+   "sista": "2026-12-02",
+   "omraden": [
+    "Riskanalys & riskkonsult"
+   ],
+   "nyckelord": [
+    "civilt försvar",
+    "höjd beredskap",
+    "klimatanpassning",
+    "utbildning",
+    "säkerhetsprövning"
+   ],
+   "utdrag": "Länsstyrelsen är en drivande kraft för det hållbara samhället. Vi arbetar tillsammans med myndigheter, kommuner, näringsliv och andra aktörer med fokus på Västra Götalands län och våra 1,7 miljoner in",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/8c71e21a34eeb1f5688abee6153594b34bdf40a7",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD38",
+    "RHAD39"
+   ],
+   "match": "Medel",
+   "poang": 5,
+   "krav": [
+    "Akademisk examen"
+   ],
+   "junior": false,
+   "erfarenheter": [],
+   "erf_ruta": true
+  },
+  {
+   "id": "4ca2e9d36e7c5c56be36e9dc09984e99c6376e1d",
+   "rubrik": "Projektassistent forskning i risk- och miljöstudier",
+   "arbetsgivare": "Karlstads universitet / Institutionen för samhälls- och kulturvetenskap",
+   "kommun": "Karlstad",
+   "lan": "Värmlands län",
+   "publicerad": "2026-11-12",
+   "sista": "2026-12-03",
+   "omraden": [
+    "Riskanalys & riskkonsult"
+   ],
+   "nyckelord": [
+    "klimatanpassning",
+    "utbildning",
+    "samverkan",
+    "projektledning",
+    "samhällsvetenskap"
+   ],
+   "utdrag": "Våra studenter och medarbetare utvecklar samhällsviktig kunskap som berikar individen och världen. Vår akademiska miljö präglas av nyfikenhet, mod och öppenhet och det är nära mellan människor, roller",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/4ca2e9d36e7c5c56be36e9dc09984e99c6376e1d",
+   "status": "arkiverad",
+   "omfattning": "Deltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD03",
+    "MVAE34",
+    "RHAD35"
+   ],
+   "match": "Grundläggande",
+   "poang": 4,
+   "krav": [
+    "Projektledning",
+    "Engelska i tal och skrift",
+    "Tidigare erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Dokumenterad erfarenhet av att utveckla forsknings- och samverkansmiljöer för samskapande, experiment …",
+    "God erfarenhet av administration av forsknings- och samverkansprojekt",
+    "Erfarenhet av deltagande i forskningsprojekt"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "faabc0df314bfc4ad27a36b46cdbeb7c3f413272",
+   "rubrik": "Sektionschef verksamhetsskydd till stadskontoret",
+   "arbetsgivare": "Malmö Stad",
+   "kommun": "Malmö",
+   "lan": "Skåne län",
+   "publicerad": "2026-11-12",
+   "sista": "2026-12-02",
+   "omraden": [
+    "Säkerhet & trygghet"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "civilt försvar",
+    "skadeförebyggande",
+    "samverkan",
+    "brottsförebyggande",
+    "högskoleexamen",
+    "styrdokument"
+   ],
+   "utdrag": "Ref: **** Vill du vara del av att leda arbetet för ett resilient Malmö? Malmö är en stad i ständig utveckling med höga ambitioner för trygghet, social hållbarhet och förebyggande arbete. Vi söker nu e",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/faabc0df314bfc4ad27a36b46cdbeb7c3f413272",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD12/RHAD22",
+    "RHAD21/RHAD31",
+    "MVAE34",
+    "RHAD38",
+    "RHAD35"
+   ],
+   "match": "Medel",
+   "poang": 5,
+   "krav": [
+    "Akademisk examen",
+    "Flera års erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Flerårig erfarenhet av att leda grupper med specialistkompetenser",
+    "Erfarenhet av att leda, driva och samordna arbete med säkerhet och skyddsfrågor inom eller nära offentlig …",
+    "Erfarenhet av samverkan mellan olika aktörer",
+    "Dokumenterad erfarenhet av arbete med process- eller verksamhetsutveckling med goda resultat"
    ],
    "erf_ruta": false
   },
@@ -4527,6 +4982,51 @@
    "erfarenheter": [
     "Erfarenhet av att samordna projekt eller driva arbete där flera verksamheter/aktörer behöver samverka",
     "Erfarenhet av att utveckla och förvalta styrande dokument, ta fram rapporter och beslutsunderlag, hantera …"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "337beaa47c94cb4ecd5a1062b09462daa2d855ee",
+   "rubrik": "Säkerhetsstrateg till Utbildningsförvaltningen",
+   "arbetsgivare": "Utbildningsförvaltningen",
+   "kommun": "Göteborg",
+   "lan": "Västra Götalands län",
+   "publicerad": "2026-11-10",
+   "sista": "2026-12-04",
+   "omraden": [
+    "Säkerhet & trygghet"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "civilt försvar",
+    "utbildning",
+    "samverkan"
+   ],
+   "utdrag": "Beskrivning Vill du vara med och skapa goda förutsättningar för trygghet i våra skolor? Utbildningsförvaltningen söker en säkerhetsstrateg för att utveckla och samordna förvaltningens säkerhetsarbete.",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/337beaa47c94cb4ecd5a1062b09462daa2d855ee",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD12/RHAD22",
+    "RHAD21/RHAD31",
+    "MVAE34",
+    "RHAD38",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 8,
+   "krav": [
+    "Akademisk examen",
+    "Säkerhetsprövning",
+    "Erfarenhet av säkerhet/risk",
+    "Flera års erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Flerårig erfarenhet av strategiskt säkerhetsarbete",
+    "Erfarenhet av att leda processer från analys till handlingsplan",
+    "Erfarenhet av att samverka med flera olika aktörer och intressenter"
    ],
    "erf_ruta": false
   },
@@ -5947,6 +6447,43 @@
     "Erfarenhet av besiktningar och har arbetat med digitala skadeförebyggande lösningar, även om det inte"
    ],
    "erf_ruta": false
+  },
+  {
+   "id": "d6aafa977e88377208df7e0e608146e895b7c32c",
+   "rubrik": "Förebyggandechef till Samhällsskydd mellersta Skaraborg",
+   "arbetsgivare": "Samhällsskyddsförvaltningen",
+   "kommun": "Falköping",
+   "lan": "Västra Götalands län",
+   "publicerad": "2026-10-27",
+   "sista": "2026-11-22",
+   "omraden": [
+    "Skadeförebyggande & personsäkerhet"
+   ],
+   "nyckelord": [
+    "utbildning",
+    "samverkan",
+    "körkort"
+   ],
+   "utdrag": "Chef till förebyggandeenheten vid Samhällsskydd Mellersta Skaraborg Vill du leda arbetet som gör skillnad innan olyckan inträffar? Samhällsskydd Mellersta Skaraborg söker en engagerad enhetschef till ",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/d6aafa977e88377208df7e0e608146e895b7c32c",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "MVAE34",
+    "RHAD38",
+    "RHAD39"
+   ],
+   "match": "Medel",
+   "poang": 5,
+   "krav": [
+    "Akademisk examen",
+    "Körkort"
+   ],
+   "junior": false,
+   "erfarenheter": [],
+   "erf_ruta": true
   },
   {
    "id": "62072729f8f63aea3dd04765daaa41e48e049f1d",
@@ -7889,6 +8426,37 @@
     "Erfarenhet av ledarskap, chefsskap, förändringsledning eller annan erfarenhet som arbetsgivaren bedömer som …"
    ],
    "erf_ruta": false
+  },
+  {
+   "id": "c63ea595dc45afdad71f0b37e2e4cf705a3884ec",
+   "rubrik": "Beredskapssamordnare",
+   "arbetsgivare": "Patientsäkerhet, smittskydd och beredskap",
+   "kommun": "Gotland",
+   "lan": "Gotlands län",
+   "publicerad": "2026-10-13",
+   "sista": "2026-10-27",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "civilt försvar",
+    "samverkan"
+   ],
+   "utdrag": "Som en del av Region Gotland ansvarar hälso- och sjukvårdsförvaltningen för i stort sett all offentligt finansierad hälso- och sjukvård, samt tandvård på Gotland. Våra ca 1600 medarbetare värnar patie",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/c63ea595dc45afdad71f0b37e2e4cf705a3884ec",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "RHAD03"
+   ],
+   "match": "Medel",
+   "poang": 5,
+   "krav": [],
+   "junior": false,
+   "erfarenheter": [],
+   "erf_ruta": true
   },
   {
    "id": "c63c674f7b4ab1227887cbc11d21ab353a1f929c",
@@ -13466,6 +14034,49 @@
     "Erfarenhet av att ta fram beslutsunderlag eller delta i utredningsarbete",
     "Erfarenhet av arbete inom civil beredskap, krisberedskap eller totalförsvar",
     "Erfarenhet av sjukhusmiljöer eller samhällsviktig verksamhet"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "1b2d2419ddcfb02fc5b7f7847bc2a17a907d6669",
+   "rubrik": "Security Officer tillika biträdande säkerhetsskyddschef",
+   "arbetsgivare": "Coromatic AB",
+   "kommun": "Stockholm",
+   "lan": "Stockholms län",
+   "publicerad": "2026-09-04",
+   "sista": "2026-10-05",
+   "omraden": [
+    "Säkerhet & trygghet"
+   ],
+   "nyckelord": [
+    "höjd beredskap",
+    "säkerhetsskydd",
+    "utbildning",
+    "samverkan",
+    "säkerhetskultur",
+    "säkerhetsprövning",
+    "styrdokument"
+   ],
+   "utdrag": "Vill du utveckla och stärka säkerhetsskyddet i en verksamhet med samhällsviktiga uppdrag? Vi söker nu en erfaren och engagerad Security Officer tillika biträdande säkerhetsskyddschef som vill vara med",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/1b2d2419ddcfb02fc5b7f7847bc2a17a907d6669",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD21/RHAD31",
+    "RHAD38",
+    "RHAD39"
+   ],
+   "match": "Grundläggande",
+   "poang": 3,
+   "krav": [
+    "Säkerhetsprövning",
+    "Svenskt medborgarskap",
+    "Flera års erfarenhet",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Minst 5 års erfarenhet från handläggande roller inom säkerhet (ej bevakning)"
    ],
    "erf_ruta": false
   },
@@ -19556,104 +20167,6 @@
    "erf_ruta": false
   },
   {
-   "id": "7f3c20c1b629d7b33ccce0243be0c345a9f0ad11",
-   "rubrik": "Beredskapsspecialist- krisledning och omvärldsbevakning",
-   "arbetsgivare": "Svenska Kraftnät",
-   "kommun": "Sundbyberg",
-   "lan": "Stockholms län",
-   "publicerad": "2026-07-06",
-   "sista": "2026-08-17",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "risk- och sårbarhetsanalys",
-    "krisberedskap",
-    "civilt försvar",
-    "höjd beredskap",
-    "totalförsvar",
-    "krisledning",
-    "omvärldsbevakning",
-    "utbildning",
-    "samverkan",
-    "säkerhetsprövning",
-    "samhällsvetenskap",
-    "styrdokument"
-   ],
-   "utdrag": "Om tjänsten Vill du också arbeta i en utvecklande miljö där du blir en viktig länk i en samhällsviktig verksamhet? Samhällets ökande behov av el, klimatförändringar och en ökad säkerhetspolitisk hotbi",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/7f3c20c1b629d7b33ccce0243be0c345a9f0ad11",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 8,
-   "krav": [
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Erfarenhet av beredskap/kris",
-    "Engelska i tal och skrift"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av arbete med krisberedskap och erfarenhet av arbete med krisledning inklusive omvärldsbevakning …"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "972f20fef11cd1eae747e8c7ed806f53e8b0bc6e",
-   "rubrik": "Beredskapsspecialist med fokus totalförsvar",
-   "arbetsgivare": "Svenska Kraftnät",
-   "kommun": "Sundbyberg",
-   "lan": "Stockholms län",
-   "publicerad": "2026-07-06",
-   "sista": "2026-08-17",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "RSA",
-    "krisberedskap",
-    "höjd beredskap",
-    "totalförsvar",
-    "övningar",
-    "utbildning",
-    "samverkan",
-    "säkerhetsprövning",
-    "samhällsvetenskap"
-   ],
-   "utdrag": "Om tjänsten Vill du också arbeta i en utvecklande miljö där du blir en viktig länk i en samhällsviktig verksamhet? Samhällets ökande behov av el, klimatförändringar och en ökad säkerhetspolitisk hotbi",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/972f20fef11cd1eae747e8c7ed806f53e8b0bc6e",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 8,
-   "krav": [
-    "Erfarenhet av beredskap/kris",
-    "Flera års erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av arbete inom beredskapsområdet",
-    "Dokumenterad erfarenhet av arbete med analyser och rapportering inom krisberedskap och/eller totalförsvar hos …"
-   ],
-   "erf_ruta": false
-  },
-  {
    "id": "78ed8e0d7966ee091b9f020c702c89f0026aa043",
    "rubrik": "Beredskapssamordnare med inriktning civilt försvar",
    "arbetsgivare": "Beredskapsenheten",
@@ -19737,6 +20250,53 @@
    "junior": false,
    "erfarenheter": [],
    "erf_ruta": true
+  },
+  {
+   "id": "972f20fef11cd1eae747e8c7ed806f53e8b0bc6e",
+   "rubrik": "Beredskapsspecialist med fokus totalförsvar",
+   "arbetsgivare": "Svenska Kraftnät",
+   "kommun": "Sundbyberg",
+   "lan": "Stockholms län",
+   "publicerad": "2026-07-06",
+   "sista": "2026-08-17",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "RSA",
+    "krisberedskap",
+    "höjd beredskap",
+    "totalförsvar",
+    "övningar",
+    "utbildning",
+    "samverkan",
+    "säkerhetsprövning",
+    "samhällsvetenskap"
+   ],
+   "utdrag": "Om tjänsten Vill du också arbeta i en utvecklande miljö där du blir en viktig länk i en samhällsviktig verksamhet? Samhällets ökande behov av el, klimatförändringar och en ökad säkerhetspolitisk hotbi",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/972f20fef11cd1eae747e8c7ed806f53e8b0bc6e",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 8,
+   "krav": [
+    "Erfarenhet av beredskap/kris",
+    "Flera års erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av arbete inom beredskapsområdet",
+    "Dokumenterad erfarenhet av arbete med analyser och rapportering inom krisberedskap och/eller totalförsvar hos …"
+   ],
+   "erf_ruta": false
   },
   {
    "id": "5ca533c61afd00dd3f0196b0c3678b41ae6db56d",
@@ -19867,6 +20427,57 @@
    "junior": false,
    "erfarenheter": [],
    "erf_ruta": true
+  },
+  {
+   "id": "7f3c20c1b629d7b33ccce0243be0c345a9f0ad11",
+   "rubrik": "Beredskapsspecialist- krisledning och omvärldsbevakning",
+   "arbetsgivare": "Svenska Kraftnät",
+   "kommun": "Sundbyberg",
+   "lan": "Stockholms län",
+   "publicerad": "2026-07-06",
+   "sista": "2026-08-17",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "risk- och sårbarhetsanalys",
+    "krisberedskap",
+    "civilt försvar",
+    "höjd beredskap",
+    "totalförsvar",
+    "krisledning",
+    "omvärldsbevakning",
+    "utbildning",
+    "samverkan",
+    "säkerhetsprövning",
+    "samhällsvetenskap",
+    "styrdokument"
+   ],
+   "utdrag": "Om tjänsten Vill du också arbeta i en utvecklande miljö där du blir en viktig länk i en samhällsviktig verksamhet? Samhällets ökande behov av el, klimatförändringar och en ökad säkerhetspolitisk hotbi",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/7f3c20c1b629d7b33ccce0243be0c345a9f0ad11",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "RHAD03",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 8,
+   "krav": [
+    "Säkerhetsprövning",
+    "Svenskt medborgarskap",
+    "Erfarenhet av beredskap/kris",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av arbete med krisberedskap och erfarenhet av arbete med krisledning inklusive omvärldsbevakning …"
+   ],
+   "erf_ruta": false
   },
   {
    "id": "6dde9b92fad9e20af818ff7941938e0e100b1a7d",
@@ -22527,50 +23138,6 @@
    "junior": false,
    "erfarenheter": [
     "Erfarenhet av att leda större projekt"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "a6f36edb23a5d2cdcf12c7905937fbf32c329596",
-   "rubrik": "Trafiksäkerhetschef",
-   "arbetsgivare": "Försvarsmakten",
-   "kommun": "Stockholm",
-   "lan": "Stockholms län",
-   "publicerad": "2026-06-18",
-   "sista": "2026-08-23",
-   "omraden": [
-    "Säkerhet & trygghet",
-    "Skadeförebyggande & personsäkerhet"
-   ],
-   "nyckelord": [
-    "övningar",
-    "utbildning",
-    "säkerhetsprövning",
-    "styrdokument"
-   ],
-   "utdrag": "Vill du vara med och stärka trafiksäkerheten i Försvarsmaktens logistik? Som trafiksäkerhetschef får du en central roll i att utveckla, samordna och följa upp trafiksäkerhetsarbetet inom FMLOG. Rollen",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/a6f36edb23a5d2cdcf12c7905937fbf32c329596",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD12/RHAD22",
-    "RHAD21/RHAD31",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 7,
-   "krav": [
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Körkort",
-    "Tidigare erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Relevant erfarenhet från fordonstjänst, trafiksäkerhet, förarutbildning eller annat närliggande område",
-    "Erfarenhet av att arbeta med planering, dokumentation, uppföljning eller rapportering"
    ],
    "erf_ruta": false
   },
@@ -28756,6 +29323,54 @@
    "erf_ruta": false
   },
   {
+   "id": "394b89195dde8931c5b20010b03ac554a797362a",
+   "rubrik": "Beredskapskommunikatör till Länsstyrelsens kommunikationsenhet",
+   "arbetsgivare": "LÄNSSTYRELSEN I STOCKHOLMS LÄN, Verksamhets- och ledningsstöd, Kommunikation",
+   "kommun": "Stockholm",
+   "lan": "Stockholms län",
+   "publicerad": "2026-05-04",
+   "sista": "2026-05-20",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "krisberedskap",
+    "civilt försvar",
+    "höjd beredskap",
+    "omvärldsbevakning",
+    "övningar",
+    "utbildning",
+    "samverkan",
+    "säkerhetsprövning",
+    "styrdokument"
+   ],
+   "utdrag": "Vill du som kommunikatör vara med att skapa samhällsnytta och utveckla länets förmåga inom civilt försvar och krisberedskap? Då har vi ett intressant jobb för dig eftersom vi söker en beredskapskommun",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/394b89195dde8931c5b20010b03ac554a797362a",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD21/RHAD31",
+    "RHAD14",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Hög",
+   "poang": 7,
+   "krav": [
+    "Akademisk examen",
+    "Erfarenhet av beredskap/kris"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av operativ kriskommunikation",
+    "Erfarenhet av att arbeta strategiskt med kriskommunikation",
+    "Erfarenhet av att planera och genomföra övningar inom civilt försvar ock krisberedskap",
+    "Erfarenhet av omvärldsbevakning"
+   ],
+   "erf_ruta": false
+  },
+  {
    "id": "159b83d1cdfa8a3f9c18d93b5361915d94b38f52",
    "rubrik": "Brottsförebyggande samordnare",
    "arbetsgivare": "Kalmar kommun, Kommunledningskontoret",
@@ -31887,6 +32502,44 @@
    "erf_ruta": false
   },
   {
+   "id": "aa0c56e7cad3c361f5e12af52717571f5b677a60",
+   "rubrik": "Credit Risk Analyst Stockholm - Asap",
+   "arbetsgivare": "Sway Sourcing",
+   "kommun": "Stockholm",
+   "lan": "Stockholms län",
+   "publicerad": "2026-04-17",
+   "sista": "2026-10-14",
+   "omraden": [
+    "Finansiell & operativ risk (angränsande)"
+   ],
+   "nyckelord": [
+    "kandidatexamen"
+   ],
+   "utdrag": "Om uppdraget 🚀 Vi söker en senior Credit Risk Analyst till ett uppdrag inom bank. Du blir en nyckelperson i att analysera och följa upp finansiella risker i en global portfölj, med fokus på att identi",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/aa0c56e7cad3c361f5e12af52717571f5b677a60",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD38",
+    "RHAD35"
+   ],
+   "match": "Grundläggande",
+   "poang": 3,
+   "krav": [
+    "Akademisk examen",
+    "Flera års erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Minst 4–5 års erfarenhet inom risk management, kreditrisk, treasury eller konsult/audit inom finans",
+    "Erfarenhet av Python i analys- eller riskarbete",
+    "Erfarenhet av automatiserade beslutsmotorer eller kreditmodeller",
+    "Erfarenhet från bank eller finansiella tjänster"
+   ],
+   "erf_ruta": false
+  },
+  {
    "id": "ecf1f1bde48e0a7bc533835953b540fcfa72915c",
    "rubrik": "Senior riskkonsult | Technology Risk | Göteborg",
    "arbetsgivare": "Ernst & Young AB",
@@ -32158,6 +32811,47 @@
    "junior": false,
    "erfarenheter": [],
    "erf_ruta": true
+  },
+  {
+   "id": "5cbc8ad9b376bbc10ad8c33f66bb02f338319eca",
+   "rubrik": "Säkerhetsspecialister till SiS säkerhetsavdelning",
+   "arbetsgivare": "Statens institutionsstyrelse (SIS) - Platsbanken",
+   "kommun": "Solna",
+   "lan": "Stockholms län",
+   "publicerad": "2026-04-16",
+   "sista": "2026-05-07",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "utbildning",
+    "samverkan",
+    "projektledning",
+    "körkort"
+   ],
+   "utdrag": "Arbetsbeskrivning Vill du vara med och forma ett säkerhetsarbete som gör skillnad för samhället? Nu förstärker vi vårt nationella säkerhetsarbete och söker därför erfarna säkerhetsspecialister till vå",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/5cbc8ad9b376bbc10ad8c33f66bb02f338319eca",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "MVAE34",
+    "RHAD38",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Medel",
+   "poang": 5,
+   "krav": [
+    "Körkort",
+    "Svenska i tal och skrift",
+    "Tidigare erfarenhet"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av handläggning och utredningsarbete"
+   ],
+   "erf_ruta": false
   },
   {
    "id": "2e82012e8d0c59365a6b13bb7bbd0b31582f8a1d",
@@ -32646,6 +33340,41 @@
    "poang": 4,
    "krav": [
     "Svenska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [],
+   "erf_ruta": true
+  },
+  {
+   "id": "b6e51c63316d249d4a799d2075a34de6d47c476e",
+   "rubrik": "Flygsäkerhetsofficer till F 16",
+   "arbetsgivare": "Försvarsmakten",
+   "kommun": "Uppsala",
+   "lan": "Uppsala län",
+   "publicerad": "2026-04-15",
+   "sista": "2026-05-29",
+   "omraden": [
+    "Riskanalys & riskkonsult"
+   ],
+   "nyckelord": [
+    "utbildning",
+    "samverkan",
+    "körkort"
+   ],
+   "utdrag": "F 16 ansvarar för Uppsala garnison och driften av Uppsala flygplats. Flottiljen ansvarar även för bevakningen av det svenska luftrummet dygnet runt, året runt samt leder Flygvapnets stridsflygplan i l",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/b6e51c63316d249d4a799d2075a34de6d47c476e",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD01/RHAD02",
+    "RHAD21/RHAD31",
+    "RHAD39",
+    "RHAD35"
+   ],
+   "match": "Grundläggande",
+   "poang": 4,
+   "krav": [
+    "Körkort"
    ],
    "junior": false,
    "erfarenheter": [],
@@ -47836,48 +48565,6 @@
    "erf_ruta": false
   },
   {
-   "id": "94ef4e22fc9ddc1b764e6ae473f59359392852cb",
-   "rubrik": "Säkerhets- och beredskapssamordnare, För- och grundskolan",
-   "arbetsgivare": "Utbildning, För- och grundskolenämnden",
-   "kommun": "Umeå",
-   "lan": "Västerbottens län",
-   "publicerad": "2025-12-23",
-   "sista": "2026-01-13",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "krisberedskap",
-    "övningar",
-    "utbildning",
-    "säkerhetsprövning",
-    "körkort",
-    "högskoleexamen"
-   ],
-   "utdrag": "För- och grundskoleförvaltningen arbetar på uppdrag av För- och grundskolenämnden. Förvaltningen är en uppdragsfokuserad och professionell utbildningsorganisation med utgångspunkt i skolhuvudmannens a",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/94ef4e22fc9ddc1b764e6ae473f59359392852cb",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD38",
-    "RHAD39"
-   ],
-   "match": "Hög",
-   "poang": 7,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Körkort"
-   ],
-   "junior": false,
-   "erfarenheter": [],
-   "erf_ruta": false
-  },
-  {
    "id": "6e46451c3393a685a4f612212bb918a5085db05b",
    "rubrik": "Utredare Civilt försvar och beredskap",
    "arbetsgivare": "Transportstyrelsen",
@@ -48068,6 +48755,49 @@
    "junior": false,
    "erfarenheter": [
     "Erfarenhet av säkerhetsskyddsfrågor inklusive säkerhetsskyddsplanering"
+   ],
+   "erf_ruta": false
+  },
+  {
+   "id": "1ae84c49aefcc9f5a5fccabde12c7cab226b403b",
+   "rubrik": "Beredskapsstrateg inom NSPL",
+   "arbetsgivare": "Region Uppsala",
+   "kommun": "Uppsala",
+   "lan": "Uppsala län",
+   "publicerad": "2025-12-22",
+   "sista": "2026-01-07",
+   "omraden": [
+    "Krisberedskap & civilt försvar"
+   ],
+   "nyckelord": [
+    "civilt försvar",
+    "höjd beredskap",
+    "totalförsvar",
+    "utbildning",
+    "samverkan"
+   ],
+   "utdrag": "Nationell samordning och planering Beredskapsstrateg inom NSPL – regionernas gemensamma funktion för nationell samordning och planering inför och under höjd beredskap och krig NSPL är en ny strategisk",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/1ae84c49aefcc9f5a5fccabde12c7cab226b403b",
+   "status": "arkiverad",
+   "omfattning": "Heltid",
+   "kurser": [
+    "RHAD21/RHAD31",
+    "MVAE34",
+    "RHAD39"
+   ],
+   "match": "Medel",
+   "poang": 5,
+   "krav": [
+    "Akademisk examen",
+    "Säkerhetsprövning",
+    "Erfarenhet av beredskap/kris",
+    "Engelska i tal och skrift"
+   ],
+   "junior": false,
+   "erfarenheter": [
+    "Erfarenhet av strategiskt arbete inom beredskap, civilt försvar eller liknande",
+    "Erfarenhet av politiskt styrda organisationer",
+    "Erfarenhet av att hantera säkerhetsklassad information på ett ansvarsfullt sätt"
    ],
    "erf_ruta": false
   },
@@ -51723,559 +52453,6 @@
    "junior": false,
    "erfarenheter": [
     "Erfarenhet inom säkerhet och beredskapsfrågor, systematiskt arbetsmiljöarbete, grundläggande arbetsrätt"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "2c54434fc430703ed3bbdd74dbcc0b68e3f0193c",
-   "rubrik": "Beredskapshandläggare",
-   "arbetsgivare": "Länsstyrelsen i Hallands län, Beredskapsenheten",
-   "kommun": "Halmstad",
-   "lan": "Hallands län",
-   "publicerad": "2025-12-05",
-   "sista": "2026-01-06",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "civilt försvar",
-    "utbildning",
-    "säkerhetsprövning",
-    "körkort"
-   ],
-   "utdrag": "Länsstyrelsen är regeringens företrädare i länet och samordnar det regionala utvecklingsarbetet. Vi arbetar med frågor som bland annat avser miljö- och naturvård, landsbygd, samhällsplanering, djursky",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/2c54434fc430703ed3bbdd74dbcc0b68e3f0193c",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD21/RHAD31",
-    "RHAD39"
-   ],
-   "match": "Grundläggande",
-   "poang": 4,
-   "krav": [
-    "Säkerhetsprövning",
-    "Körkort"
-   ],
-   "junior": false,
-   "erfarenheter": [],
-   "erf_ruta": true
-  },
-  {
-   "id": "47d5f94c7d4d3b77d93d0af9e5e6bc5af227dd22",
-   "rubrik": "Säkerhetsstrateg",
-   "arbetsgivare": "Åre Kommun, Säkerhet och Hållbarhet",
-   "kommun": "Åre",
-   "lan": "Jämtlands län",
-   "publicerad": "2025-12-05",
-   "sista": "2026-01-04",
-   "omraden": [
-    "Säkerhet & trygghet"
-   ],
-   "nyckelord": [
-    "säkerhetsskydd",
-    "utbildning",
-    "projektledning",
-    "säkerhetsprövning"
-   ],
-   "utdrag": "Vi på Åre kommun skapar förutsättningar för att alla som bor eller vistas här kan förverkliga sina drömmar. I vår storslagna fjällmiljö samsas förväntansfulla skidåkare med jordnära livskonstnärer. De",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/47d5f94c7d4d3b77d93d0af9e5e6bc5af227dd22",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 7,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Körkort",
-    "Erfarenhet av beredskap/kris"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Gedigen erfarenhet av säkerhets- eller beredskapsfrågor och är en person som kan skapa en helhetssyn …"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "756b1ace0ddbab73c6269873fe22fd1b28a1a35d",
-   "rubrik": "Regional säkerhetschef",
-   "arbetsgivare": "Försvarsmakten",
-   "kommun": "Karlskrona",
-   "lan": "Blekinge län",
-   "publicerad": "2025-12-05",
-   "sista": "2026-01-07",
-   "omraden": [
-    "Säkerhet & trygghet"
-   ],
-   "nyckelord": [
-    "övningar",
-    "utbildning",
-    "samverkan",
-    "säkerhetsprövning",
-    "körkort"
-   ],
-   "utdrag": "Försvarsmaktens telekommunikations- och informationssystemförband (FMTIS) har ett samlat ansvar för drift, underhåll och förvaltning av ledningsstödsystem i Försvarsmakten. FMTIS verkar kontinuerligt ",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/756b1ace0ddbab73c6269873fe22fd1b28a1a35d",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Medel",
-   "poang": 5,
-   "krav": [
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Körkort",
-    "Erfarenhet av säkerhet/risk"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Dokumenterad tidigare erfarenhet av arbete med säkerhetskänslig verksamhet",
-    "Tidigare erfarenhet av säkerhetsprövning av personal",
-    "Tidigare erfarenhet av att ha genomfört säkerhetsskyddsanalyser och säkerhetsskyddsplanering",
-    "Erfarenhet av arbete i dokument- och ärendehanteringssystem i offentlig verksamhet"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "8ddc4cf1d189d21b34ce5f88436c575fa19b9ac8",
-   "rubrik": "Strateg brottsförebyggande & verksamhetsskydd",
-   "arbetsgivare": "Åre Kommun, Säkerhet och Hållbarhet",
-   "kommun": "Åre",
-   "lan": "Jämtlands län",
-   "publicerad": "2025-12-05",
-   "sista": "2026-01-04",
-   "omraden": [
-    "Säkerhet & trygghet",
-    "Skadeförebyggande & personsäkerhet"
-   ],
-   "nyckelord": [
-    "säkerhetsskydd",
-    "utbildning",
-    "brottsförebyggande",
-    "säkerhetsprövning",
-    "styrdokument"
-   ],
-   "utdrag": "Vi på Åre kommun skapar förutsättningar för att alla som bor eller vistas här kan förverkliga sina drömmar. I vår storslagna fjällmiljö samsas förväntansfulla skidåkare med jordnära livskonstnärer. De",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/8ddc4cf1d189d21b34ce5f88436c575fa19b9ac8",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD12/RHAD22",
-    "MVAE34",
-    "RHAD38",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 8,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Körkort",
-    "Tidigare erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av brottsförebyggande och verksamhetsskydd och är en person som kan skapa en helhetssyn kombinerat …"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "4e0281780a8a76e5e81873149c3343498524ff03",
-   "rubrik": "Riskansvarig till Dina Försäkringar Väst",
-   "arbetsgivare": "Maquire Sverige AB",
-   "kommun": "Göteborg",
-   "lan": "Västra Götalands län",
-   "publicerad": "2025-12-05",
-   "sista": "2025-12-14",
-   "omraden": [
-    "Finansiell & operativ risk (angränsande)"
-   ],
-   "nyckelord": [
-    "riskbedömning",
-    "skadeförebyggande",
-    "utbildning"
-   ],
-   "utdrag": "Dina Försäkringar är en grupp lokalt förankrade, kundägda försäkringsbolag med 250 års historia. Hos oss är beslutsvägarna korta, utvecklingstakten hög och möjligheterna att påverka stora. Vår vision ",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/4e0281780a8a76e5e81873149c3343498524ff03",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD12/RHAD22",
-    "RHAD35"
-   ],
-   "match": "Grundläggande",
-   "poang": 3,
-   "krav": [
-    "Akademisk examen",
-    "Erfarenhet av säkerhet/risk"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av underwriting och riskbedömning"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "a56f9448681555713fb5879d09a6ad9a8dcd1a14",
-   "rubrik": "Beredskapsspecialist",
-   "arbetsgivare": "Boverket, Enheten för tillsyn",
-   "kommun": "Karlskrona",
-   "lan": "Blekinge län",
-   "publicerad": "2025-12-05",
-   "sista": "2026-01-04",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "krisberedskap",
-    "totalförsvar",
-    "utbildning",
-    "samverkan",
-    "projektledning",
-    "säkerhetsprövning"
-   ],
-   "utdrag": "Boverket är den nationella myndigheten för planering, byggande och boende. Vi vill bidra till ett hållbart samhälle med bra boende i livskraftiga miljöer. I fokus står frågor om byggd miljö, hushållni",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/a56f9448681555713fb5879d09a6ad9a8dcd1a14",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 7,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Erfarenhet av beredskap/kris",
-    "Projektledning",
-    "Engelska i tal och skrift"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av infrastruktur och logistik inom totalförsvar och krisberedskap",
-    "Erfarenhet inom bygg och anläggningssektorn",
-    "Erfarenhet av relevant arbete på en beredskapsmyndighet",
-    "Erfarenhet av kartläggning av försörjningskedjor"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "2ffed81f6c6e2ba5b05aa064d216dfe4cb8182c8",
-   "rubrik": "Specialist inom beredskap och byggande",
-   "arbetsgivare": "Boverket, Enheten för tillsyn",
-   "kommun": "Karlskrona",
-   "lan": "Blekinge län",
-   "publicerad": "2025-12-05",
-   "sista": "2026-01-04",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "krisberedskap",
-    "totalförsvar",
-    "utbildning",
-    "samverkan",
-    "projektledning",
-    "säkerhetsprövning"
-   ],
-   "utdrag": "Boverket är den nationella myndigheten för planering, byggande och boende. Vi vill bidra till ett hållbart samhälle med bra boende i livskraftiga miljöer. I fokus står frågor om byggd miljö, hushållni",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/2ffed81f6c6e2ba5b05aa064d216dfe4cb8182c8",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "RHAD39",
-    "RHAD35"
-   ],
-   "match": "Hög",
-   "poang": 7,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Erfarenhet av beredskap/kris",
-    "Projektledning",
-    "Engelska i tal och skrift"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av infrastruktur och logistik inom totalförsvar och krisberedskap",
-    "Erfarenhet inom bygg och anläggningssektorn",
-    "Erfarenhet av relevant arbete på en beredskapsmyndighet",
-    "Erfarenhet av kartläggning av försörjningskedjor"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "27a6cc2d2d36017e1abb3476850e745b9900643f",
-   "rubrik": "Beredskapsstrateg inom NSPL",
-   "arbetsgivare": "Region Uppsala",
-   "kommun": "Uppsala",
-   "lan": "Uppsala län",
-   "publicerad": "2025-12-03",
-   "sista": "2026-01-07",
-   "omraden": [
-    "Krisberedskap & civilt försvar"
-   ],
-   "nyckelord": [
-    "civilt försvar",
-    "höjd beredskap",
-    "totalförsvar",
-    "utbildning",
-    "samverkan"
-   ],
-   "utdrag": "Nationell samordning och planering Beredskapsstrateg inom NSPL – regionernas gemensamma funktion för nationell samordning och planering inför och under höjd beredskap och krig NSPL är en ny strategisk",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/27a6cc2d2d36017e1abb3476850e745b9900643f",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD21/RHAD31",
-    "MVAE34",
-    "RHAD39"
-   ],
-   "match": "Medel",
-   "poang": 5,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Erfarenhet av beredskap/kris",
-    "Engelska i tal och skrift"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av strategiskt arbete inom beredskap, civilt försvar eller liknande",
-    "Erfarenhet av politiskt styrda organisationer",
-    "Erfarenhet av att hantera säkerhetsklassad information på ett ansvarsfullt sätt",
-    "Erfarenhet från offentlig verksamhet, kommunal, regional eller statlig"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "f05a352d68ea58a91929ea14113856752f901977",
-   "rubrik": "Trygghetssamordnare,  vikariat",
-   "arbetsgivare": "Tomelilla kommun, Kommunledning",
-   "kommun": "Tomelilla",
-   "lan": "Skåne län",
-   "publicerad": "2025-12-03",
-   "sista": "2025-12-24",
-   "omraden": [
-    "Säkerhet & trygghet"
-   ],
-   "nyckelord": [
-    "höjd beredskap",
-    "utbildning",
-    "samverkan",
-    "brottsförebyggande",
-    "körkort",
-    "styrdokument"
-   ],
-   "utdrag": "På Österlen skapar vi förutsättningar för hög livskvalitet där Tomelilla kommun är en plats för inspiration och utveckling. Kommunen har cirka 800 medarbetare och vi erbjuder dig goda utvecklingsmöjli",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/f05a352d68ea58a91929ea14113856752f901977",
-   "status": "arkiverad",
-   "omfattning": "Deltid",
-   "kurser": [
-    "RHAD12/RHAD22",
-    "RHAD21/RHAD31",
-    "RHAD38",
-    "RHAD35"
-   ],
-   "match": "Medel",
-   "poang": 6,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Svenskt medborgarskap",
-    "Körkort",
-    "Tidigare erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet från strategisk samordning av trygghets- och brottsförebyggande frågor"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "7cd24c3d1613c63c82d7d2df34dbdf1e2328f778",
-   "rubrik": "Civilingenjör inom riskhantering",
-   "arbetsgivare": "Malmö stad",
-   "kommun": "Malmö",
-   "lan": "Skåne län",
-   "publicerad": "2025-12-03",
-   "sista": "2025-12-17",
-   "omraden": [
-    "Riskanalys & riskkonsult"
-   ],
-   "nyckelord": [
-    "risk- och sårbarhetsanalys",
-    "RSA",
-    "krisberedskap",
-    "civilt försvar",
-    "krisledning",
-    "samverkan"
-   ],
-   "utdrag": "Ref: **** Arbetsuppgifter Stadsfastigheter söker en civilingenjör till skyddssektionen. Civilingenjören ska strategiskt utveckla, samordna och följer upp stadsfastigheters kris- och beredskapsarbete. ",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/7cd24c3d1613c63c82d7d2df34dbdf1e2328f778",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD03",
-    "MVAE34",
-    "RHAD38"
-   ],
-   "match": "Hög",
-   "poang": 7,
-   "krav": [],
-   "junior": false,
-   "erfarenheter": [],
-   "erf_ruta": true
-  },
-  {
-   "id": "dad021ba96a4493e5f56c59467cedc9b2130c0f1",
-   "rubrik": "Chef intern kontroll och riskhantering",
-   "arbetsgivare": "Karolinska Universitetssjukhuset, Stab Juridik",
-   "kommun": "Stockholm",
-   "lan": "Stockholms län",
-   "publicerad": "2025-12-03",
-   "sista": "2025-12-21",
-   "omraden": [
-    "Riskanalys & riskkonsult"
-   ],
-   "nyckelord": [
-    "utbildning"
-   ],
-   "utdrag": "Karolinska Universitetssjukhuset är ett av världens främsta universitetssjukhus. Tillsammans med Karolinska Institutet utgör sjukhuset ett medicinskt centrum med högt internationellt anseende. Vi strä",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/dad021ba96a4493e5f56c59467cedc9b2130c0f1",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "RHAD21/RHAD31",
-    "RHAD38",
-    "RHAD35"
-   ],
-   "match": "Medel",
-   "poang": 6,
-   "krav": [
-    "Akademisk examen",
-    "Erfarenhet av säkerhet/risk",
-    "Flera års erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av kvalificerat arbete med internkontroll och riskhantering",
-    "Erfarenhet av att arbeta i en stor organisation med förståelse för komplexa verksamheter och beslutsprocesser",
-    "Dokumenterad erfarenhet av att leda arbetet i en stor komplex organisation med förändringsprojekt, inklusive …",
-    "Erfarenhet från hälso- och sjukvårdssektorn"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "8c82cacd534a104fb2ac11b9a6139b7178322898",
-   "rubrik": "Konsult inom hälsa och säkerhet till Afry!",
-   "arbetsgivare": "Academic Work",
-   "kommun": "Skellefteå",
-   "lan": "Västerbottens län",
-   "publicerad": "2025-12-03",
-   "sista": "2026-01-03",
-   "omraden": [
-    "Riskanalys & riskkonsult"
-   ],
-   "nyckelord": [
-    "utbildning",
-    "säkerhetskultur",
-    "körkort"
-   ],
-   "utdrag": "Vi söker dig som brinner för HSE och som vill vara med och skapa trygga, hållbara och framtidssäkra arbetsmiljöer. I den här rollen får du chansen att kliva in som HSE-konsult i projekt som verkligen ",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/8c82cacd534a104fb2ac11b9a6139b7178322898",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD01/RHAD02",
-    "MVAE34",
-    "RHAD39"
-   ],
-   "match": "Grundläggande",
-   "poang": 3,
-   "krav": [
-    "Körkort",
-    "Projektledning",
-    "Svenska i tal och skrift",
-    "Engelska i tal och skrift",
-    "Tidigare erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av arbete inom hälsa och säkerhet"
-   ],
-   "erf_ruta": false
-  },
-  {
-   "id": "9074453e0f6073d4f5215879394905ee83d61626",
-   "rubrik": "Samordnare inom klimat och energi",
-   "arbetsgivare": "Länsstyrelsen Kronoberg",
-   "kommun": "Växjö",
-   "lan": "Kronobergs län",
-   "publicerad": "2025-12-03",
-   "sista": "2026-01-05",
-   "omraden": [
-    "Klimatanpassning & naturolyckor"
-   ],
-   "nyckelord": [
-    "höjd beredskap",
-    "utbildning",
-    "säkerhetsprövning",
-    "körkort"
-   ],
-   "utdrag": "Är du vår nya samordnare inom klimat och energi? Vi erbjuder ett spännande arbete i en stimulerande miljö tillsammans med erfarna och kompetenta kollegor. Du blir en av nio medarbetare på enheten för ",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/9074453e0f6073d4f5215879394905ee83d61626",
-   "status": "arkiverad",
-   "omfattning": "Heltid",
-   "kurser": [
-    "RHAD21/RHAD31",
-    "MVAE34",
-    "RHAD39"
-   ],
-   "match": "Grundläggande",
-   "poang": 3,
-   "krav": [
-    "Akademisk examen",
-    "Säkerhetsprövning",
-    "Körkort",
-    "Svenska i tal och skrift",
-    "Tidigare erfarenhet"
-   ],
-   "junior": false,
-   "erfarenheter": [
-    "Erfarenhet av att leda eller arbeta i projekt eller processer med flera olika aktörer",
-    "Erfarenhet av att arbeta med utvecklingsfrågor inom statlig/offentlig sektor",
-    "Erfarenhet av att arbeta med tvärsektoriella frågor"
    ],
    "erf_ruta": false
   }
