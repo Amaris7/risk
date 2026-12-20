@@ -128,6 +128,14 @@ ul.clean li::before { content: ""; position: absolute; left: 2px; top: .62em; wi
 .chip.klim { background: color-mix(in srgb, var(--klim) 14%, transparent); color: var(--klim) }
 .chip.klim-omst { background: transparent; color: var(--klim); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--klim) 45%, transparent) }
 .klimrad { display: flex; flex-direction: column; gap: 2px }
+.kal-dela { display: grid; gap: 12px }
+.kal-dela-text { display: grid; gap: 4px }
+.kal-knappar { display: flex; flex-wrap: wrap; gap: 10px }
+.knapp { display: inline-block; font: 600 .92rem var(--f-body); background: var(--accent); color: var(--bg, #fff); border-radius: var(--r-sm); padding: 10px 16px; text-decoration: none }
+.knapp.sek { background: var(--accent-soft); color: var(--accent) }
+.knapp:hover { filter: brightness(1.08) }
+.kal-dela details ul { margin: 8px 0; padding-left: 20px; display: grid; gap: 6px }
+.kal-dela code { word-break: break-all }
 .erf-ruta { display: block; margin-top: 4px }
 .linkbtn { background: none; border: 0; padding: 0; font: inherit; color: var(--klim); text-decoration: underline; text-underline-offset: 2px; cursor: pointer }
 .klim-sum { margin: 0 0 18px; border-top: 0; padding-top: 0 }
@@ -475,6 +483,23 @@ button.reset { font: 600 .9rem var(--f-body); background: none; border: 0; color
   </div></div>
   <div id="kal-wrap" class="stack lg">
     <div class="stack"><span class="sub-h">Härnäst</span><div class="kal-next" id="kal-next"></div></div>
+    <div class="panel kal-dela" id="kal-dela">
+      <div class="kal-dela-text"><b>Lägg in kalendern i din egen kalenderapp</b>
+        <span class="muted small">Samma händelser som här. Prenumererar du uppdateras den av sig själv när kalendern ändras.</span></div>
+      <div class="kal-knappar">
+        <a class="knapp" id="kal-ladda" href="kurskalender.ics" download="RHAD-ht26.ics">Ladda ner (.ics)</a>
+        <a class="knapp sek" id="kal-pren" href="#" hidden>Prenumerera</a>
+      </div>
+      <details class="small"><summary>Så gör du på iPhone, Google Kalender och Outlook</summary>
+        <ul>
+          <li><b>iPhone/Mac:</b> tryck på <i>Prenumerera</i> och bekräfta. Eller <i>Inställningar → Kalender → Konton → Lägg till konto → Annat → Lägg till prenumererad kalender</i> och klistra in adressen nedan.</li>
+          <li><b>Google Kalender (webben):</b> <i>Andra kalendrar → + → Från webbadress</i> och klistra in adressen nedan. Google uppdaterar prenumerationer med några timmars fördröjning.</li>
+          <li><b>Outlook:</b> <i>Lägg till kalender → Prenumerera från webben</i> och klistra in adressen nedan.</li>
+          <li><b>Bara en gång:</b> välj <i>Ladda ner</i> och öppna filen. Då uppdateras den inte av sig själv.</li>
+        </ul>
+        <p class="muted small">Adress: <code id="kal-adress">kurskalender.ics</code></p>
+      </details>
+    </div>
     <div class="panel kal-tools">
       <label class="inline-label">Kurs
         <select id="kal-kurs" class="field sm"></select>
@@ -838,6 +863,13 @@ function go(f) { Object.assign(st, { q: "", lan: "", kommun: "", omr: "", roll: 
     return { ...e, dag: e.start.slice(0, 10), rubrik: kalRubrik(e.titel, kurs), kurs, typ: kalTyp(e) };
   });
   const sv = (d, o) => new Date(d + (d.length === 10 ? "T12:00" : "")).toLocaleDateString("sv-SE", o);
+  // Prenumeration fungerar bara när sidan ligger på webben (inte när filen öppnas lokalt)
+  if (location.protocol === "https:") {
+    const ics = new URL("kurskalender.ics", location.href);
+    $("kal-pren").href = "webcal://" + ics.host + ics.pathname;
+    $("kal-pren").hidden = false;
+    $("kal-adress").textContent = ics.href;
+  }
   $("kal-sub").hidden = false;
   $("kal-sub").textContent = `Kalendern uppdaterades senast ${sv(K.andrad, { day: "numeric", month: "long", year: "numeric" })}.`;
   const kurser = [...new Set(EV.map(e => e.kurs))].sort((a, b) => a.localeCompare(b, "sv"));

@@ -95,6 +95,20 @@ test("kalendern visar händelser med kursnamn och inga kurskoder", async ({ page
   expect(synligt).not.toContain("Övrigt");
 });
 
+test("kalendern går att ladda ner som .ics", async ({ page, request }) => {
+  await page.goto("/index.html#kalender");
+  const lank = page.locator("#kal-ladda");
+  await expect(lank).toBeVisible();
+  await expect(lank).toHaveAttribute("href", "kurskalender.ics");
+  const svar = await request.get("/kurskalender.ics");
+  expect(svar.ok()).toBe(true);
+  const ics = await svar.text();
+  expect(ics.startsWith("BEGIN:VCALENDAR")).toBe(true);
+  expect(ics).not.toContain("zoom.us");
+  // Prenumeration visas bara på webben (https), inte på den lokala testservern
+  await expect(page.locator("#kal-pren")).toBeHidden();
+});
+
 test("annonslänkar går bara till Platsbanken och öppnas säkert", async ({ page }) => {
   await page.goto("/index.html#annonser");
   const lankar = page.locator(".ad h3 a");

@@ -21,6 +21,9 @@ MALL = os.path.join(ROT, "skript", "mall.html")
 DATA = os.path.join(ROT, "data", "annonser.json")
 KALENDER = os.path.join(ROT, "data", "kurskalender.ics")
 UT = os.path.join(ROT, "index.html")
+# Rensad kalender som kurskamrater kan ladda ner eller prenumerera på (publiceras bredvid index.html)
+PUBLIK_KALENDER = os.path.join(ROT, "kurskalender.ics")
+KALENDERNAMN = "RHAD – Riskhantering i samhället HT26"
 
 # Personliga Zoom-rum ska inte ligga på en publik sida. Sätt till False om sidan bara är för dig.
 DOLJ_ZOOMLANKAR = True
@@ -82,6 +85,43 @@ def las_ics(sokvag):
     return {"andrad": andrad, "handelser": ut}
 
 
+ZOOM_URL = re.compile(r"https?://[^\s\\,;]*zoom\.us[^\s\\,;]*", re.I)
+
+
+def publik_ics(text):
+    """Kalenderfilen utan personliga uppgifter: kalendernamnet (i Canvas-exporter ditt namn) byts ut och
+    Zoom-länkar (lärarnas personliga rum) tas bort, som på kalenderfliken. Resten lämnas orört."""
+    rader = text.replace("\r\n", "\n").replace("\n ", "").replace("\n\t", "").split("\n")
+    ut = []
+    for rad in rader:
+        nyckel = rad.split(":", 1)[0].split(";")[0]
+        if nyckel in ("X-WR-CALNAME", "NAME"):
+            rad = f"{nyckel}:{KALENDERNAMN}"
+        elif nyckel == "URL" and ZOOM_URL.search(rad):
+            continue
+        elif nyckel == "DESCRIPTION":
+            rad = re.sub(r"(\\n)?Anslut via Zoom:\s*" + ZOOM_URL.pattern, "\\\\n(Zoom-länk i Canvas)", rad, flags=re.I)
+            rad = ZOOM_URL.sub("(länk i Canvas)", rad)
+        else:
+            rad = ZOOM_URL.sub("(länk i Canvas)", rad)
+        ut.append(rad)
+    while ut and not ut[-1]:
+        ut.pop()
+    return "".join(vik_rad(r) + "\r\n" for r in ut)
+
+
+def vik_rad(rad, max_byte=75):
+    """ICS-rader får vara högst 75 byte; längre rader viks med radbrytning + mellanslag (utan att dela tecken)."""
+    delar, nu = [], ""
+    for tecken in rad:
+        grans = max_byte if not delar else max_byte - 1
+        if len((nu + tecken).encode("utf-8")) > grans:
+            delar.append(nu); nu = ""
+        nu += tecken
+    delar.append(nu)
+    return "\r\n ".join(delar)
+
+
 LOGIK = os.path.join(ROT, "skript", "logik.js")
 
 # Säkerhet: sidan får bara ladda skript/data från sig själv och typsnitt från Google Fonts
@@ -122,6 +162,11 @@ def main():
     with open(DATA, encoding="utf-8") as f:
         data = json.load(f)
     data["kalender"] = las_ics(KALENDER) if os.path.exists(KALENDER) else None
+    if data["kalender"]:
+        with open(KALENDER, encoding="utf-8") as f:
+            publik = publik_ics(f.read())
+        with open(PUBLIK_KALENDER, "w", encoding="utf-8", newline="") as f:
+            f.write(publik)
     with open(MALL, encoding="utf-8") as f:
         mall = f.read()
     with open(LOGIK, encoding="utf-8") as f:

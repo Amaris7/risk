@@ -95,6 +95,43 @@ class Kalender(unittest.TestCase):
         self.assertNotIn("Efternamn", json.dumps(self.kal, ensure_ascii=False))
 
 
+class PublikKalender(unittest.TestCase):
+    """Kalenderfilen som kurskamrater kan ladda ner: inga personliga uppgifter, giltig ICS och samma händelser."""
+
+    def setUp(self):
+        self.ut = B.publik_ics(ICS)
+
+    def test_namn_och_zoom_tas_bort(self):
+        self.assertNotIn("Förnamn", self.ut)
+        self.assertNotIn("zoom.us", self.ut)
+        self.assertNotIn("hemlig", self.ut)
+        self.assertIn("X-WR-CALNAME:" + B.KALENDERNAMN, self.ut)
+        self.assertIn("(Zoom-länk i Canvas)", self.ut)
+
+    def test_giltig_ics(self):
+        rader = self.ut.split("\r\n")
+        self.assertEqual(rader[0], "BEGIN:VCALENDAR")
+        self.assertEqual(rader[-2], "END:VCALENDAR")
+        self.assertEqual(rader[-1], "", "sista raden avslutas med CRLF")
+        self.assertTrue(all(len(r.encode("utf-8")) <= 75 for r in rader), "rader över 75 byte ska vikas")
+
+    def test_samma_handelser_som_kalenderfliken(self):
+        with tempfile.TemporaryDirectory() as d:
+            fore, efter = os.path.join(d, "a.ics"), os.path.join(d, "b.ics")
+            with open(fore, "w", encoding="utf-8", newline="") as f:
+                f.write(ICS)
+            with open(efter, "w", encoding="utf-8", newline="") as f:
+                f.write(self.ut)
+            nyckel = lambda e: (e["kod"], e["titel"], e["start"], e["slut"], e["plats"])
+            self.assertEqual([nyckel(e) for e in B.las_ics(fore)["handelser"]], [nyckel(e) for e in B.las_ics(efter)["handelser"]])
+
+    def test_langa_rader_viks_utan_att_dela_tecken(self):
+        rad = "DESCRIPTION:" + "åäö " * 60
+        vikt = B.vik_rad(rad)
+        self.assertEqual(vikt.replace("\r\n ", ""), rad)
+        self.assertTrue(all(len(r.encode("utf-8")) <= 75 for r in vikt.split("\r\n")))
+
+
 class SakerInbaddning(unittest.TestCase):
     def test_data_kan_inte_avsluta_scripttaggen(self):
         js = B.data_som_js({"x": "</script><script>alert(1)</script><!--"})

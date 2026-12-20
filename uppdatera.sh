@@ -25,6 +25,10 @@ if [ "$LAGE" != annonser ]; then
     echo "== Kalender: ingen nyare fil i ~/rhad-kalender, behåller data/kurskalender.ics"
   fi
 fi
+# Lokala tillägg som inte publiceras (privat/ står i .gitignore)
+if [ "$LAGE" != kalender ] && [ -x privat/kor.sh ]; then
+  privat/kor.sh || true
+fi
 echo "== Bygger index.html"
 "$PY" skript/bygg_sida.py
 echo "== Testar"

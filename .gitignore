@@ -7,3 +7,6 @@ node_modules/
 test-results/
 playwright-report/
 tester/webblasare/_xss.html
+
+# Lokala filer som inte ska publiceras
+privat/

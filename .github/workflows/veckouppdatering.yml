@@ -77,11 +77,11 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add data index.html
+          git add data index.html kurskalender.ics
           git diff --cached --quiet || git commit -m "Veckouppdatering av annonser $(date +%F)"
           git push
       - name: Förbered publicering
-        run: mkdir -p _site/data && cp index.html _site/ && cp data/annonstext.json _site/data/
+        run: mkdir -p _site/data && cp index.html _site/ && cp data/annonstext.json _site/data/ && if [ -f kurskalender.ics ]; then cp kurskalender.ics _site/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -17,6 +17,7 @@ En webbsida som matchar Karlstads universitets masterprogram **Riskhantering i s
 | `skript/logik.js` | Sidans rena logik (sökning, escaping, kalender). Bäddas in i sidan vid bygget och testas separat |
 | `data/annonser.json`, `data/annonser.csv` | Senast hämtade annonser (CSV går att öppna i Excel) |
 | `data/annonstext.json` | Hela annonstexterna (gemener), som sidan laddar först när någon söker. Måste publiceras bredvid `index.html` i mappen `data/` |
+| `kurskalender.ics` | Rensad kopia av kurskalendern (utan ditt namn och Zoom-länkar) som kurskamrater kan ladda ner eller prenumerera på från kalenderfliken. Skapas av `bygg_sida.py` och publiceras bredvid `index.html` |
 | `data/kurskalender.ics` | Kurskalendern som visas under fliken Kurskalender. `uppdatera.sh` kopierar in den senaste `.ics`-filen från `~/rhad-kalender` om den finns |
 | `.github/workflows/veckouppdatering.yml` | Veckovis automatisk uppdatering och publicering på GitHub Pages |
 | `schema-mac/` | Alternativ: veckovis uppdatering på din egen Mac |
@@ -66,6 +67,8 @@ Om mappen ligger i Dokument, Skrivbord eller Hämtade filer kan macOS blockera k
 
 Byt kalender genom att lägga en ny `.ics`-fil i `~/rhad-kalender` (den nyaste används) eller direkt som `data/kurskalender.ics`, och kör `python3 skript/bygg_sida.py`. Personliga Zoom-länkar tas bort från sidan eftersom den kan vara publik. Vill du behålla dem, sätt `DOLJ_ZOOMLANKAR = False` i `skript/bygg_sida.py`. På GitHub används den kalenderfil som ligger i repot, så ladda upp en ny `data/kurskalender.ics` när kalendern ändras.
 
+**Dela med kurskamrater:** kalenderfliken har knapparna *Ladda ner (.ics)* och *Prenumerera* (en `webcal://`-länk som bara visas på webben). Filen som delas är `kurskalender.ics`, en rensad kopia: kalendernamnet (ditt namn i Canvas-exporter) byts mot "RHAD – Riskhantering i samhället HT26" och Zoom-länkar byts mot "(länk i Canvas)". Den som prenumererar får ändringar automatiskt när du pushar en ny kalenderfil.
+
 ## Tester
 
 `./testa.sh` kör alla tester. `./uppdatera.sh` och GitHub-workflowen kör dem automatiskt efter bygget. Går ett test sönder på GitHub sparas ingen ny data och sidan publiceras inte, så den gamla versionen ligger kvar.
@@ -73,7 +76,7 @@ Byt kalender genom att lägga en ny `.ics`-fil i `~/rhad-kalender` (den nyaste a
 | Del | Verktyg | Vad som testas |
 |---|---|---|
 | `tester/test_hamta.py` | Python `unittest` | Urval och klassning av annonser, utsortering av forskartjänster, krav och erfarenhet (med exempel från riktiga annonser), dubbletter, säkra länkar, sparade filer |
-| `tester/test_bygg.py` | Python `unittest` | Kalenderläsning (Canvas-format, tidszoner, Zoom-länkar och namn tas bort), säker inbäddning av data, CSP |
+| `tester/test_bygg.py` | Python `unittest` | Kalenderläsning (Canvas-format, tidszoner, Zoom-länkar och namn tas bort), den rensade kalenderfilen för nedladdning, säker inbäddning av data, CSP |
 | `tester/test_validering.py` | Python `unittest` | Validering av den riktiga datan och `index.html`: fält, datum, länkar, kalender, hemligheter, escaping |
 | `tester/test_statistik.py` | Python `unittest` | Avrundning, rollindelning, klimatgrupperna, att varje siffra går att räkna om från datan, och att sökordsräknaren i webbläsaren ger exakt samma antal som Python |
 | `tester/logik.test.cjs` | Node `node:test` | Sidans logik i `skript/logik.js`: sökning, escaping, kalender, länkar |

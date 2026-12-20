@@ -89,6 +89,18 @@ class Kalenderdata(unittest.TestCase):
             raise unittest.SkipTest("ingen kurskalender")
         cls.ev = B.las_ics(sokvag)["handelser"]
 
+    def test_publik_kalenderfil_finns_och_ar_rensad(self):
+        """kurskalender.ics läggs ut bredvid index.html för nedladdning och prenumeration."""
+        sokvag = os.path.join(ROT, "kurskalender.ics")
+        self.assertTrue(os.path.exists(sokvag), "kör skript/bygg_sida.py")
+        with open(sokvag, encoding="utf-8", newline="") as f:
+            ics = f.read()
+        for monster, vad in [(r"zoom\.us/", "Zoom-länk"), (r"instructure\.com/feeds", "Canvas-flöde"),
+                             (r"user_[A-Za-z0-9]{30,}", "Canvas-flödesnyckel")]:
+            self.assertIsNone(re.search(monster, ics), vad)
+        self.assertEqual(re.findall(r"X-WR-CALNAME:(.*)\r", ics), [B.KALENDERNAMN])
+        self.assertEqual(ics.count("BEGIN:VEVENT"), len(self.ev))
+
     def test_har_handelser(self):
         self.assertGreater(len(self.ev), 0)
 
