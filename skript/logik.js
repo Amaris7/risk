@@ -54,7 +54,7 @@ function klock(e) {
 
 /** Antal aktiva filter (sökningen räknas inte). */
 function aktivaFilter(st) {
-  return ["lan", "kommun", "omr", "roll"].filter(k => st[k]).length + (st.status !== "alla") + (st.match !== "alla") + (!!st.erf && st.erf !== "alla") + !!st.klim;
+  return ["lan", "kommun", "omr", "roll"].filter(k => st[k]).length + (st.status !== "alla") + (st.match !== "alla") + (!!st.erf && st.erf !== "alla") + !!st.klim + !!st.utb;
 }
 
 /** Säker länk: bara https-adresser till Platsbanken, annars ingen länk. */
@@ -64,9 +64,30 @@ function sakerAnnonsUrl(url) {
 
 // Titlar, procent och all annan statistik räknas i Python: skript/statistik.py
 
+/** Annonstexten som sökningen räknas på: de första 5 000 tecknen, gemener, på en rad. Samma regel som soktext() i statistik.py. */
+const SOK_MAX = 5000;
+function soktext(t) {
+  const s = String(t ?? "").replace(/\s+/g, " ").trim();
+  return (/[\ud800-\udfff]/.test(s) ? [...s].slice(0, SOK_MAX).join("") : s.slice(0, SOK_MAX)).toLowerCase();
+}
+
+/** Hela annonstexten som HTML: ett stycke per rad. All text escapas. */
+function annonsHtml(t) {
+  return String(t ?? "").split("\n").filter(r => r.trim()).map(r => `<p>${esc(r)}</p>`).join("");
+}
+
+/** Kraven på annonskortet. Bestämda examina visas med namn i stället för "Akademisk examen",
+    och erfarenhetskraven tas bort eftersom de visas på egen rad. */
+const ERF_KRAV = ["Erfarenhet av beredskap/kris", "Erfarenhet av säkerhet/risk", "Flera års erfarenhet", "Tidigare erfarenhet"];
+function kortKrav(a) {
+  const examen = a.examen || [];
+  return [...(a.anstallning ? ["Anställning som " + a.anstallning] : []), ...examen,
+    ...(a.krav || []).filter(k => !ERF_KRAV.includes(k) && !(examen.length && k === "Akademisk examen"))];
+}
+
 /** Erfarenhetsfiltret. "ja": annonsen kräver erfarenhet (se a.erfarenheter för vilken). "nej": inga erfarenhetskrav.
     "ny": annonsen vänder sig uttryckligen till nyexaminerade eller juniora. Samma regel som kraver_erfarenhet() i Python. */
-const kraverErfarenhet = a => (a.erfarenheter || []).length > 0;
+const kraverErfarenhet = a => (a.erfarenheter || []).length > 0 || !!a.anstallning;
 function erfarenhetOk(a, val) {
   if (val === "ja") return kraverErfarenhet(a);
   if (val === "nej") return !kraverErfarenhet(a);
@@ -74,5 +95,13 @@ function erfarenhetOk(a, val) {
   return true;
 }
 
+/** Utbildningskravet jämfört med masterprogrammet. Samma nycklar och namn som TYPER i skript/utbildning.py. */
+const UTB_TYPER = { prog: "Passar programmet", allman: "Allmän akademisk", oppet: "Annat ämne men öppet", annan: "Kräver annan utbildning", inget: "Inget krav hittat" };
+const UTB_FARG = { prog: "good", allman: "sig", oppet: "plain", annan: "krav", inget: "plain" };
+function utbHtml(a) {
+  const typ = UTB_TYPER[a.utb] ? a.utb : "inget";
+  return `<span class="chip ${UTB_FARG[typ]}">${UTB_TYPER[typ]}</span>${a.utb_text ? `<span class="small utb-text">${esc(a.utb_text)}</span>` : ""}`;
+}
+
 /* node-export */
-if (typeof module !== "undefined") module.exports = { esc, count, makeMatcher, kalTyp, kalRubrik, klock, aktivaFilter, sakerAnnonsUrl, erfarenhetOk };
+if (typeof module !== "undefined") module.exports = { esc, count, makeMatcher, kalTyp, kalRubrik, klock, aktivaFilter, sakerAnnonsUrl, erfarenhetOk, kraverErfarenhet, soktext, annonsHtml, kortKrav, UTB_TYPER, utbHtml };

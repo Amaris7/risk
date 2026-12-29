@@ -16,7 +16,7 @@ En webbsida som matchar Karlstads universitets masterprogram **Riskhantering i s
 | `data/statistik.md`, `data/statistik.json` | Granskningsbar rapport med varje siffra som sidan visar, med antal och nämnare |
 | `skript/logik.js` | Sidans rena logik (sökning, escaping, kalender). Bäddas in i sidan vid bygget och testas separat |
 | `data/annonser.json`, `data/annonser.csv` | Senast hämtade annonser (CSV går att öppna i Excel) |
-| `data/annonstext.json` | Hela annonstexterna (gemener), som sidan laddar först när någon söker. Måste publiceras bredvid `index.html` i mappen `data/` |
+| `data/annonstext.json` | Hela annonstexterna, som sidan laddar först när någon söker eller väljer "Läs mer". Sökning och statistik räknas på de första 5 000 tecknen (`soktext`). Telefonnummer och e-post är borttagna ur arkiverade annonser. Måste publiceras bredvid `index.html` i mappen `data/` |
 | `kurskalender.ics` | Rensad kopia av kurskalendern (utan ditt namn och Zoom-länkar) som kurskamrater kan ladda ner eller prenumerera på från kalenderfliken. Skapas av `bygg_sida.py` och publiceras bredvid `index.html` |
 | `data/kurskalender.ics` | Kurskalendern som visas under fliken Kurskalender. `uppdatera.sh` kopierar in den senaste `.ics`-filen från `~/rhad-kalender` om den finns |
 | `.github/workflows/veckouppdatering.yml` | Veckovis automatisk uppdatering och publicering på GitHub Pages |
@@ -92,13 +92,16 @@ Första gången på en ny dator: `npm install && npx playwright install chromium
 - **Tjänster som programmet inte leder till** sorteras bort (`kraver_annan_utbildning`):
   - postdoktor och (biträdande) universitetslektor, som alltid kräver doktorsexamen,
   - forskare och forskningssekreterare när texten *kräver* doktorsexamen eller forskarutbildning (är den bara meriterande får annonsen vara kvar),
-  - doktorandtjänster vars rubrik inte nämner risk, säkerhet, kris, beredskap eller civilt försvar.
+  - doktorandtjänster vars rubrik inte nämner risk, säkerhet, kris, beredskap eller civilt försvar, eller vars behörighetskrav är examen i ett bestämt annat ämne, t.ex. historia (`kraver_annat_amne`).
 - **Kopplingen till utbildningen** måste vara tillräckligt stark: antal kursområden som texten träffar, plus 2 om rubriken är en tydlig riskroll, ska vara minst 3.
 
 ### Krav och erfarenhet
 
 - **Krav** (`KRAV`) plockas ur annonstexten. Meningar som säger meriterande, önskvärt, gärna m.m. räknas inte, och inte heller listor under en rubrik som "Meriterande:" eller "Vi ser gärna att du har:". Rubriken står ofta sist på en lång rad i Platsbankens text, så bara radens sista mening kan vara en rubrik.
-- **Erfarenhet** (`hitta_erfarenheter`) är fraser som "Minst 3 års erfarenhet av …" ur texten. **Texten avgör:** om arbetsgivaren har kryssat i Arbetsförmedlingens ruta "erfarenhet krävs" men texten inte ställer något erfarenhetskrav räknas annonsen som *Kräver inte erfarenhet*, och kortet visar en anmärkning om rutan (fältet `erf_ruta`). Annonser som vänder sig till nyexaminerade får inga erfarenhetskrav. Uppgifter som "75 års erfarenhet" handlar om arbetsgivaren och räknas inte.
+- **Bestämda examina** (`EXAMINA`), t.ex. brandingenjörsexamen, visas med namn på kortet och räknas som *Akademisk examen* i statistiken. Godtar annonsen annat står det "eller likvärdigt". Doktorandtjänster visar behörighetskraven (`doktorandkrav`).
+- **Viss anställning** (`ANSTALLNING`): "förutsätter en grundanställning som gästprofessor" visas som krav och räknas som erfarenhetskrav.
+- **Utbildning** (`skript/utbildning.py`) jämför annonsens utbildningskrav med masterprogrammet: *Passar programmet* (risk, kris, beredskap, samhällssäkerhet), *Allmän akademisk* (relevant examen, inget ämne), *Annat ämne men öppet* (andra ämnen men "eller likvärdigt" eller bara exempel), *Kräver annan utbildning* (till exempel brandingenjör eller socionom) och *Inget krav hittat*. Kortet visar också annonsens egen formulering. Inga annonser tas bort.
+- **Erfarenhet** (`hitta_erfarenheter`) är fraser som "Minst 3 års erfarenhet av …" ur texten. **Texten avgör:** om arbetsgivaren har kryssat i Arbetsförmedlingens ruta "erfarenhet krävs" men texten inte ställer något erfarenhetskrav räknas annonsen som *Inget erfarenhetskrav hittat i texten*, och kortet visar en anmärkning om rutan (fältet `erf_ruta`). Annonser som vänder sig till nyexaminerade får inga erfarenhetskrav. Uppgifter som "75 års erfarenhet" handlar om arbetsgivaren och räknas inte. I "minst 5 års erfarenhet av kreditarbete, gärna inom bank" räknas kravet, men inte tillägget efter "gärna".
 - **Passar nyexaminerade** betyder att annonsen uttryckligen vänder sig till nyexaminerade, juniorer eller traineer (`NYEXAD`).
 
 ### Klimatgrupper (`skript/kompetenser.py`, `klimattyp`)

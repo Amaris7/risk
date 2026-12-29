@@ -101,3 +101,17 @@ test("erfarenhetsfiltret", () => {
   assert.equal(L.aktivaFilter({ status: "alla", match: "alla", klim: "" }), 0);
 });
 
+test("hela annonstexten blir stycken och escapas", () => {
+  assert.equal(L.annonsHtml("Om jobbet\n\n<img src=x>"), "<p>Om jobbet</p><p>&lt;img src=x&gt;</p>");
+  assert.equal(L.annonsHtml(undefined), "");
+});
+
+test("bestämda examina och anställningskrav visas på kortet", () => {
+  assert.deepEqual(L.kortKrav({ krav: ["Akademisk examen", "Körkort", "Tidigare erfarenhet"] }), ["Akademisk examen", "Körkort"]);
+  assert.deepEqual(L.kortKrav({ krav: ["Akademisk examen", "Körkort"], examen: ["Socionomexamen"] }), ["Socionomexamen", "Körkort"]);
+  const prof = { krav: [], erfarenheter: [], anstallning: "gästprofessor" };
+  assert.deepEqual(L.kortKrav(prof), ["Anställning som gästprofessor"]);
+  assert.equal(L.erfarenhetOk(prof, "nej"), false);
+  assert.equal(L.erfarenhetOk(prof, "ja"), true);
+  assert.deepEqual(L.kortKrav({}), []);
+});

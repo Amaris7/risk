@@ -171,11 +171,7 @@ def main():
         mall = f.read()
     with open(LOGIK, encoding="utf-8") as f:
         logik = f.read()
-    texter = {}
-    sokvag = os.path.join(ROT, "data", "annonstext.json")
-    if os.path.exists(sokvag):
-        with open(sokvag, encoding="utf-8") as f:
-            texter = json.load(f)
+    texter = statistik.las_texter(os.path.join(ROT, "data", "annonstext.json"))
     # All statistik räknas här i Python och sparas även som granskningsbara filer i data/
     data["statistik"] = statistik.berakna(data["annonser"], {c for c, _, _ in hamta_annonser.COURSES}, texter)
     data["kompetens"] = kompetenser.statistik(data["annonser"], texter)

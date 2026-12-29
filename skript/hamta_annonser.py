@@ -12,11 +12,12 @@ Kör:  python3 skript/hamta_annonser.py
 """
 import csv, datetime, json, os, re, sys, time, urllib.parse, urllib.request
 
+from utbildning import jamna_forkortningar, utbildningskrav
+
 ROT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROT, "data")
 DAGAR_BAKAT = 365          # hur långt bak arkiverade annonser hämtas
 MIN_ANTAL = 200            # färre annonser än så tolkas som API-fel; då skrivs inget över
-TEXT_MAX = 5000            # max antal tecken per annonstext i sökfilen data/annonstext.json
 FROM = (datetime.date.today() - datetime.timedelta(days=DAGAR_BAKAT)).isoformat() + "T00:00:00"
 
 TERMS = [
@@ -102,13 +103,18 @@ KRAV_NAMN = [n for n, _ in KRAV] + ["Tidigare erfarenhet"]
 ARBETSGIVAREN = re.compile(r"\bdu får\b|du kommer att få|\berbjuder\b|möjlighet att|\bvi har\b|\bvår |\bvåra |\bvi är\b", re.I)
 
 
+# "Minst 5 års erfarenhet av kreditarbete, gärna inom bank": kravet gäller, bara tillägget efter "gärna" är mjukt
+GARNA_TILLAGG = re.compile(r"(\b(?:minst|flerårig|flera års|några års)\b.{0,120}?erfarenhet.*?),?\s+gärna\b.*$", re.I)
+
+
 def krav_meningar(text):
     """Meningar som kan innehålla krav. Hoppar över meriterande meningar och listor under en rubrik som
     "Meriterande:" eller "Det är meriterande om du har" (fram till nästa tomma rad eller rubrik).
     Bara radens sista mening kan vara en rubrik: i Platsbankens text står rubriken ofta sist på en lång rad
     ("… B-körkort. Det är meriterande om du har")."""
     def meningar(s):
-        return [m for m in re.split(r"[.!?•]+|\s[–-]\s", s) if m.strip() and not MERIT.search(m)]
+        delar = (GARNA_TILLAGG.sub(r"\1", m) for m in re.split(r"[.!?•]+|\s[–-]\s", s))
+        return [m for m in delar if m.strip() and not MERIT.search(m)]
     ut, merit_lista = [], False
     for rad in (text or "").split("\n"):
         r = rad.strip()
@@ -147,6 +153,9 @@ def hitta_krav(text, korkort_kravs=False, erfarenhet_kravs=False, nyexad=False):
 ERF_FRAS = re.compile(r"((?:(?:minst|gedigen|god|goda|dokumenterad|flerårig|relevant|tidigare|längre|några års)\s+)*"
                       r"(?:\d+\s*(?:[–-]\s*\d+\s*)?års?\s+(?:arbetslivs|yrkes|relevant\s+)?)?"
                       r"erfarenhet (?:av|från|inom|med) [^.;:!?•·\n]{3,160})", re.I)
+# Reserv när inget av ovanstående finns: "flerårig relevant arbetslivserfarenhet", "minst 8 års erfarenhet i ledande roll"
+ERF_FRAS_AR = re.compile(r"((?:(?:minst|mer än|över|något eller)\s+)?(?:flerårig|flera års|några års|(?:\d+\s*(?:[–-]\s*\d+\s*)?|(?:ett|två|tre|fyra|fem|sex|sju|åtta|tio) )års)\s+"
+                         r"(?:[a-zåäö-]+\s+){0,2}?[a-zåäö]*erfarenhet\b[^.;:!?•·\n]{0,160})", re.I)
 ERF_SLUT = re.compile(r"\s(?:samt|och du|eller du|då du|vilket|som du|för att|eftersom|är ett krav|krävs|är meriterande)\b.*$", re.I)
 
 
@@ -155,13 +164,16 @@ def hitta_erfarenheter(text, nyexad=False, max_antal=4, max_tecken=110):
     Nyexaminerade: inga krav. Arbetsförmedlingens ruta "erfarenhet krävs" påverkar inte: texten avgör."""
     if nyexad:
         return []
+    meningar = [m for m in krav_meningar(text) if not ARBETSGIVAREN.search(m)]
+    return (_erfarenhetsfraser(meningar, ERF_FRAS, max_tecken) or _erfarenhetsfraser(meningar, ERF_FRAS_AR, max_tecken))[:max_antal]
+
+
+def _erfarenhetsfraser(meningar, monster, max_tecken):
     ut = []
-    for mening in krav_meningar(text):
-        if ARBETSGIVAREN.search(mening):
-            continue
-        for m in ERF_FRAS.finditer(mening):
+    for mening in meningar:
+        for m in monster.finditer(mening):
             fras = re.sub(r"\s+", " ", ERF_SLUT.sub("", m.group(1))).strip(" ,")
-            ar = re.match(r"(?:över )?(\d+)\s*års", fras, re.I)
+            ar = re.match(r"(?:(?:över|mer än|minst) )?(\d+)\s*års", fras, re.I)
             if ar and int(ar.group(1)) >= 20:  # "Studsvik har över 75 års erfarenhet" handlar om arbetsgivaren
                 continue
             if len(fras) > max_tecken:
@@ -169,7 +181,7 @@ def hitta_erfarenheter(text, nyexad=False, max_antal=4, max_tecken=110):
             fras = fras[:1].upper() + fras[1:]
             if fras.lower() not in (f.lower() for f in ut):
                 ut.append(fras)
-    return ut[:max_antal]
+    return ut
 
 
 # Tjänster som en master i riskhantering inte leder till
@@ -180,14 +192,120 @@ DOKTORAND = re.compile(r"doktorand", re.I)
 DOKTORAND_AMNE = re.compile(r"risk|säkerhet|kris|beredskap|civil[at]? försvar|totalförsvar|samhällsskydd", re.I)
 
 
+# Särskild behörighet till forskarutbildning: "Särskild behörighet … har den som avlagt examen i historia (…)"
+SARSKILD = re.compile(r"särskild behörighet[^\n]*", re.I)
+AMNESEXAMEN = re.compile(r"\bexamen i (?:ämnet |huvudområdet )?([a-zåäö][a-zåäö -]{2,50}?)(?=\s*[(,.;:]|\s+(?:på|eller|om|med|och)\b|$)", re.I)
+ANDRA_AMNEN = re.compile(r"relevan|närliggande|angränsande|annat ämne|andra ämnen|annat område", re.I)
+PROGRAMAMNE = re.compile(r"risk|säkerhet|kris|beredskap|katastrof|miljö|klimat|folkhälso|samhällsvetenskap", re.I)
+
+
+def kraver_annat_amne(text):
+    """Ämnet om en forskarutbildning kräver examen i ett bestämt ämne utanför programmet, annars "".
+    Godtar annonsen även andra relevanta ämnen räknas det inte."""
+    for m in SARSKILD.finditer(text or ""):
+        amne = AMNESEXAMEN.search(m.group(0))
+        if amne and not PROGRAMAMNE.search(amne.group(1)) and not ANDRA_AMNEN.search(m.group(0)):
+            return amne.group(1).strip().lower()
+    return ""
+
+
 def kraver_annan_utbildning(rubrik, text):
-    """True om tjänsten kräver doktorsexamen, eller är en doktorandtjänst i ett ämne utanför programmet.
-    "Doktorsexamen är meriterande" räknas inte som krav."""
+    """True om tjänsten kräver doktorsexamen, eller är en doktorandtjänst i ett ämne utanför programmet
+    (enligt rubriken eller behörighetskraven i texten). "Doktorsexamen är meriterande" räknas inte som krav."""
     if FORSKARTJANST.search(rubrik):
         return True
     if FORSKARE.search(rubrik) and any(FORSKARKRAV.search(m) for m in krav_meningar(text)):
         return True
-    return bool(DOKTORAND.search(rubrik)) and not DOKTORAND_AMNE.search(rubrik)
+    return bool(DOKTORAND.search(rubrik)) and (not DOKTORAND_AMNE.search(rubrik) or bool(kraver_annat_amne(text)))
+
+
+# Bestämda examina som inte täcks av "Akademisk examen" i KRAV. De visas med namn på annonskortet.
+EXAMINA = [
+    ("Master i {}", r"master(?:s)?examen med ([a-zåäö]+) som huvudämne"),
+    ("Brandingenjörsexamen", r"brandingenjörsexamen"),
+    ("Civilingenjörsexamen", r"civilingenjörsexamen"),
+    ("Högskoleingenjörsexamen", r"högskoleingenjörsexamen"),
+    ("Ingenjörsexamen", r"\bingenjörsexamen"),
+    ("Socionomexamen", r"socionomexamen"),
+    ("Juristexamen", r"juristexamen"),
+    ("Masterexamen", r"mastersexamen(?! med [a-zåäö]+ som huvudämne)"),
+    ("Examen på avancerad nivå", r"examen på avancerad nivå"),
+]
+# "… eller annan utbildning som vi bedömer likvärdig": då räcker även annat än just den examen
+LIKVARDIGT = re.compile(r"\b(?:eller|alternativt|alt)\b[^\n]{0,80}?\b(?:ann(?:an|at)|motsvarande|likvärdig\w*|erfarenhet|utbildning|insatsl\w*|räddningsl\w*|kurs\w*|tillsyn\w*|genomgått|godkänd)\b", re.I)
+SE_ANNONSEN = "Särskild behörighet: se hela annonsen"
+
+
+def hitta_examen(text):
+    """Bestämda examina som krävs, t.ex. ["Brandingenjörsexamen eller likvärdigt"]. Meriterande räknas inte."""
+    ut = []
+    for mening in krav_meningar(text):
+        for namn, rx in EXAMINA:
+            m = re.search(rx, mening, re.I)
+            if not m:
+                continue
+            namn = namn.format(*(g.lower() for g in m.groups()))
+            fore = mening[max(0, m.start() - 60):m.start()]
+            # Alternativet kan också stå i nästa mening eller på nästa rad: "Alternativt annan utbildning …"
+            efter = text[text.find(mening) + m.end():]
+            if (LIKVARDIGT.search(mening[m.end():]) or re.search(r"\bantingen\b|\balternativt\b|\beller\b[^,]*$", fore, re.I)
+                    or re.match(r"[^.\n]*[.\n]\s*(?:alternativt|motsvarande)\b", efter, re.I)):
+                namn += " eller likvärdigt"
+            if namn.split(" eller")[0] not in [u.split(" eller")[0] for u in ut]:
+                ut.append(namn)
+    return ut
+
+
+def doktorandkrav(text):
+    """Behörighet för doktorandtjänster. Grundläggande behörighet kräver alltid examen på avancerad nivå eller
+    motsvarande (högskoleförordningen 7 kap. 39 §). Särskild behörighet hämtas ur texten när den står där."""
+    text = text or ""
+    ut = ["Examen på avancerad nivå"]
+    eller = lambda s: " eller annat relevant ämne" if re.search(r"\beller (?:annat|andra)\b", s, re.I) else ""
+    m = re.search(r"särskild behörighet[^.\n]*?(\d+) (?:högskolepoäng|hp)[^.\n]*? inom ([^.,\n]+?)(?= eller| och|[.,\n]|$)([^.\n]*)", text, re.I)
+    if m:
+        ut.append(f"{m.group(1)} hp inom {m.group(2).strip()}{eller(m.group(3))}")
+    m = re.search(r"master(?:s)?examen(?: eller motsvarande)? inom ([^.\n]+)", text, re.I)
+    if m and not MERIT.search(m.group(0)):
+        amnen = [a.strip() for a in re.split(r",| eller ", m.group(1)) if a.strip()]
+        ut.append("Master inom t.ex. " + ", ".join(amnen[:2]) + eller(m.group(1)))
+    return ut if len(ut) > 1 else ut + [SE_ANNONSEN]
+
+
+# Villkor om en viss anställning: "Uppdraget förutsätter en grundanställning som gästprofessor vid …"
+ANSTALLNING = re.compile(r"\b(?:förutsätter|kräver)\b[^.\n]{0,30}?\b(?:grund|huvud)?anställning som ([a-zåäö]+)", re.I)
+
+
+def hitta_anstallning(text):
+    """Anställningen som tjänsten förutsätter, t.ex. "gästprofessor", annars ""."""
+    for mening in krav_meningar(text):
+        m = ANSTALLNING.search(mening)
+        if m:
+            return m.group(1).lower()
+    return ""
+
+
+# Kontaktuppgifter tas bort ur arkiverade annonser: de är gamla och sidan är publik
+EPOST = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+TELEFON = re.compile(r"(?<![\w/:.+-])(?<!\d )(?:(?:\+ ?46|0046)[ -]*(?:\(0\))?[ -]*[1-9]\d{0,2}|0[1-9]\d{0,2})(?: ?[-–/] ?| )?\d{2,3}(?:[ -]?\d{2,3}){1,3}(?![\w-])")
+
+
+def rensa_text(text, arkiverad=False):
+    """Hela annonstexten med styckena kvar, utan osynliga tecken och tomma rader."""
+    text = re.sub(r"[\ufeff\u200b-\u200d\u2060\x00-\x08\x0b-\x1f]", "", (text or "").replace("\r", "\n"))
+    rader = (re.sub(r"\s+", " ", r).strip() for r in text.split("\n"))
+    text = "\n".join(r for r in rader if r)
+    if arkiverad:
+        text = TELEFON.sub("[telefonnummer borttaget]", EPOST.sub("[e-post borttagen]", text))
+    return text
+
+
+def gor_utdrag(text, langd=200):
+    """Textens början, högst langd tecken. Slutar vid ett helt ord med "…" om texten fortsätter."""
+    text = re.sub(r"\s+", " ", text or "").strip()
+    if len(text) <= langd:
+        return text
+    return text[:langd - 1].rsplit(" ", 1)[0].rstrip(" ,;:–-") + " …"
 
 
 def get(base, params):
@@ -242,21 +360,39 @@ def bearbeta(h, src, sokterm, fran=FROM):
     url = h.get("webpage_url") or ""
     if not url.startswith(PLATSBANKEN):
         url = PLATSBANKEN + urllib.parse.quote(str(h.get("id", "")), safe="")
+    krav = hitta_krav(text, bool(h.get("driving_license_required")), bool(erfarenheter), nyexad=nyexad)
+    if not erfarenheter:  # kortet, filtret och statistiken ska säga samma sak
+        krav = [k for k in krav if k not in ERFARENHETSKRAV]
+    doktorand = bool(DOKTORAND.search(head))
+    examen = doktorandkrav(text) if doktorand else [] if "Akademisk examen" in krav else hitta_examen(text)
+    if examen and "Akademisk examen" not in krav:
+        krav = ["Akademisk examen"] + krav
+    anstallning = hitta_anstallning(text)
+    if anstallning:
+        utb, utb_text = "annan", "Anställning som " + anstallning
+    else:
+        utb, utb_text = utbildningskrav(krav_meningar(jamna_forkortningar(text)), "Akademisk examen" in krav,
+                                        " · ".join(examen) if doktorand else "")
+    hel_text = rensa_text(text, arkiverad=src != "aktuell")
     return {
         "id": str(h["id"]), "rubrik": head.strip(), "arbetsgivare": emp.get("workplace") or emp.get("name") or "Okänd arbetsgivare",
         "kommun": wa.get("municipality") or wa.get("city") or "Ospecificerad", "lan": wa.get("region") or "Ospecificerat",
         "publicerad": pub, "sista": (h.get("application_deadline") or "")[:10],
         "omraden": areas, "nyckelord": kws,
-        "utdrag": re.sub(r"\s+", " ", text).strip()[:200], "url": url,
+        "utdrag": gor_utdrag(hel_text), "url": url,
         "status": "aktuell" if src == "aktuell" else "arkiverad",
         "omfattning": (h.get("working_hours_type") or {}).get("label"),
         "kurser": kurser, "match": match, "poang": score,
         "junior": nyexad,
         "erfarenheter": erfarenheter,
         # Arbetsförmedlingens ruta "erfarenhet krävs" är ikryssad men texten ställer inget erfarenhetskrav
-        "erf_ruta": bool(h.get("experience_required")) and not erfarenheter and not nyexad,
-        "krav": hitta_krav(text, bool(h.get("driving_license_required")), bool(erfarenheter), nyexad=nyexad),
-        "text": re.sub(r"\s+", " ", text).strip()[:TEXT_MAX],
+        "erf_ruta": bool(h.get("experience_required")) and not erfarenheter and not nyexad and not anstallning,
+        "krav": krav,
+        "examen": examen,            # visas i stället för "Akademisk examen"
+        "anstallning": anstallning,  # tjänsten förutsätter en viss anställning, räknas som erfarenhetskrav
+        "utb": utb,                  # utbildningskravet jämfört med programmet, se utbildning.py
+        "utb_text": utb_text,
+        "text": hel_text,
     }
 
 
@@ -291,11 +427,12 @@ def hamta():
 
 # Fälten som sidan använder (texten sparas separat i annonstext.json)
 KEEP = ["id", "rubrik", "arbetsgivare", "kommun", "lan", "publicerad", "sista", "omraden", "nyckelord", "utdrag",
-        "url", "status", "omfattning", "kurser", "match", "poang", "krav", "junior", "erfarenheter", "erf_ruta"]
+        "url", "status", "omfattning", "kurser", "match", "poang", "krav", "junior", "erfarenheter", "erf_ruta",
+        "examen", "anstallning", "utb", "utb_text"]
 
 
 def spara(out, data_dir=DATA_DIR):
-    texter = {a["id"]: a["text"].lower() for a in out}
+    texter = {a["id"]: a["text"] for a in out}
     poster = [{k: a.get(k) for k in KEEP} for a in out]
     os.makedirs(data_dir, exist_ok=True)
     data = {"hamtad": datetime.date.today().isoformat(), "fran": FROM[:10], "kurser": [[c, n] for c, n, _ in COURSES], "annonser": poster}

@@ -136,6 +136,7 @@ ul.clean li::before { content: ""; position: absolute; left: 2px; top: .62em; wi
 .knapp:hover { filter: brightness(1.08) }
 .kal-dela details ul { margin: 8px 0; padding-left: 20px; display: grid; gap: 6px }
 .kal-dela code { word-break: break-all }
+.utb-text { line-height: 1.45 }
 .erf-ruta { display: block; margin-top: 4px }
 .linkbtn { background: none; border: 0; padding: 0; font: inherit; color: var(--klim); text-decoration: underline; text-underline-offset: 2px; cursor: pointer }
 .klim-sum { margin: 0 0 18px; border-top: 0; padding-top: 0 }
@@ -224,9 +225,13 @@ button.reset { font: 600 .9rem var(--f-body); background: none; border: 0; color
 .ad .meta { color: var(--muted); font-size: .93rem }
 .ad .right { text-align: right; display: grid; gap: 6px; justify-items: end; align-content: start }
 .ad .date { font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap }
-.ad .ex { grid-column: 1 / -1; color: var(--muted); font-size: .95rem; line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; max-width: 80ch }
-
-.ad .ex { min-height: 3.2em }
+.ad .ex { grid-column: 1 / -1; color: var(--muted); font-size: .95rem; line-height: 1.6; max-width: 80ch }
+.ad { scroll-margin-top: 90px }
+.ad .hel { grid-column: 1 / -1; max-width: 80ch; font-size: .95rem; line-height: 1.6; overflow-wrap: anywhere }
+.ad .hel p { margin: 0 0 .6em }
+.ad .lasrad { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; font-size: .93rem }
+.lasmer { font: 600 .93rem var(--f-body); color: var(--accent); background: none; border: 0; padding: 6px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px }
+.lasrad a { color: var(--accent); padding: 6px 0 }
 .adfacts { grid-column: 1 / -1; margin: 0; display: grid; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line) }
 .adfacts > div { display: grid; grid-template-columns: 76px 1fr; gap: 12px; align-items: start }
 .adfacts dt { font: 600 .72rem/2.1 var(--f-body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted) }
@@ -526,7 +531,7 @@ button.reset { font: 600 .9rem var(--f-body); background: none; border: 0; color
 <section class="view" id="v-annonser" hidden>
   <div class="vbanner"><!--GRAFIK:karta--><div class="vb-text">
     <h2>Jobbannonser</h2>
-    <p class="muted">Aktuella annonser och arkiverade annonser upp till ett år gamla. Länken till en arkiverad annons kan sluta fungera när den tagits bort ur Platsbanken.</p>
+    <p class="muted">Aktuella annonser och arkiverade annonser upp till ett år gamla. Välj ”Läs mer” för att läsa hela annonsen här. Arkiverade annonser finns inte kvar hos Arbetsförmedlingen, så bara aktuella annonser har en länk dit.</p>
   </div></div>
   <div class="panel filterpanel">
     <div class="fhead">
@@ -541,10 +546,11 @@ button.reset { font: 600 .9rem var(--f-body); background: none; border: 0; color
       <label>Yrkesroll<select id="f-roll"></select></label>
       <label>Erfarenhet<select id="f-erf">
         <option value="alla">Alla annonser</option>
-        <option value="nej">Kräver inte erfarenhet</option>
+        <option value="nej">Inget erfarenhetskrav hittat i texten</option>
         <option value="ja">Kräver erfarenhet</option>
         <option value="ny">Passar nyexaminerade</option>
       </select></label>
+      <label>Utbildning<select id="f-utb"></select></label>
       <label>Klimat<select id="f-klim">
         <option value="">Alla annonser</option>
         <option value="risk">Klimatrisker och naturolyckor</option>
@@ -611,6 +617,7 @@ button.reset { font: 600 .9rem var(--f-body); background: none; border: 0; color
     <p>Annonserna kommer från Arbetsförmedlingens öppna API:er (JobTech JobSearch för aktuella annonser och Historical Ads för arkiverade). De hämtades <b id="om-date"></b> och omfattar annonser publicerade från <b id="om-from"></b>.</p>
     <p>Urval: sökning på ett 40-tal begrepp kopplade till utbildningen (t.ex. beredskapssamordnare, risk- och sårbarhetsanalys, kontinuitetsplanering, klimatanpassning, skadeförebyggande, trygghetssamordnare). Rubriker utan koppling till området och rena IT-säkerhets-, vakt-, brandmans- och vårdtjänster sorterades bort. Dubbletter med samma titel, arbetsgivare och ort slogs ihop.</p>
     <p><b>Matchning</b> räknas ut från hur många av programmets kursområden som annonstexten anknyter till, plus en bonus om titeln är en tydlig riskhanteringsroll. Hög betyder bred överlapp med utbildningen. Grundläggande betyder att rollen ligger i området men kräver annat i första hand. Måttet är en tumregel och ingen bedömning av behörighet.</p>
+    <p><b>Utbildning</b> visar annonsens utbildningskrav jämfört med masterprogrammet, med annonsens egen formulering. ”Allmän akademisk” betyder att annonsen ber om en relevant examen utan att nämna ämne. ”Annat ämne men öppet” betyder att annonsen nämner andra ämnen men godtar annan likvärdig utbildning. Indelningen görs automatiskt och kan bli fel, så läs alltid annonsen.</p>
     <p class="muted">Annonserna hämtas på nytt en gång i veckan. Senaste hämtning: <span id="om-date2"></span>.</p>
   </div>
 </section>
@@ -653,13 +660,13 @@ const TERMS = [
 // Statistiken räknas i Python (skript/statistik.py) och ligger i DATA.statistik. Här visas den bara.
 const S = DATA.statistik;
 ADS.forEach(a => { a._s = (a.rubrik + " " + a.arbetsgivare + " " + a.kommun + " " + a.lan + " " + a.utdrag).toLowerCase(); });
-// Hela annonstexterna ligger i data/annonstext.json och laddas först när någon söker
-let TEXT_STATUS = "ej laddad", textPromise = null;
+// Hela annonstexterna ligger i data/annonstext.json och laddas först när någon söker eller väljer "Läs mer"
+let TEXTER = {}, TEXT_STATUS = "ej laddad", textPromise = null;
 function loadText() {
   if (!textPromise) {
     TEXT_STATUS = "laddar";
     textPromise = fetch("data/annonstext.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(t => { ADS.forEach(a => { if (t[a.id]) a._s += " " + t[a.id]; }); TEXT_STATUS = "klar"; })
+      .then(t => { TEXTER = t; ADS.forEach(a => { if (t[a.id]) a._s += " " + soktext(t[a.id]); }); TEXT_STATUS = "klar"; })
       .catch(() => { TEXT_STATUS = "fel"; });
   }
   return textPromise;
@@ -764,38 +771,42 @@ bars($("krav"), S.krav.map(([k, n, p]) => [k, n, `${p} %`]), { max: S.antal });
 $("om-date").textContent = DATA.hamtad; $("om-date2").textContent = DATA.hamtad; $("om-from").textContent = DATA.fran;
 
 // Annonser
-const st = { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", status: "alla", match: "alla", sort: "datum", shown: 50 };
+const st = { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", utb: "", status: "alla", match: "alla", sort: "datum", shown: 50 };
 function opts(sel, rows, all) { sel.innerHTML = `<option value="">${all}</option>` + rows.map(([k, v]) => `<option value="${esc(k)}">${esc(k)} (${v})</option>`).join(""); }
 opts($("f-lan"), S.filter.lan, "Alla län");
 opts($("f-omr"), S.filter.omraden, "Alla områden");
 opts($("f-roll"), S.filter.roller, "Alla roller");
 function kommunOpts() { opts($("f-kommun"), S.filter.kommuner[st.lan || ""] || [], "Alla orter"); $("f-kommun").value = st.kommun; }
 kommunOpts();
+$("f-utb").innerHTML = `<option value="">Alla annonser</option>` + Object.entries(UTB_TYPER).map(([k, namn]) => `<option value="${k}">${namn} (${ADS.filter(a => a.utb === k).length})</option>`).join("");
 const MR = { "Hög": 3, "Medel": 2, "Grundläggande": 1 };
 function filtered() {
   const q = st.q.toLowerCase().trim();
-  let r = ADS.filter(a => (!q || matchQ(a, q)) && (!st.lan || a.lan === st.lan) && (!st.kommun || a.kommun === st.kommun) && (!st.omr || a.omraden.includes(st.omr)) && (!st.roll || a.roll === st.roll) && erfarenhetOk(a, st.erf) && (!st.klim || a.klimat === st.klim)
+  let r = ADS.filter(a => (!q || matchQ(a, q)) && (!st.lan || a.lan === st.lan) && (!st.kommun || a.kommun === st.kommun) && (!st.omr || a.omraden.includes(st.omr)) && (!st.roll || a.roll === st.roll) && erfarenhetOk(a, st.erf) && (!st.klim || a.klimat === st.klim) && (!st.utb || a.utb === st.utb)
     && (st.status === "alla" || a.status === st.status) && (st.match === "alla" || (st.match === "Hög" ? a.match === "Hög" : a.match !== "Grundläggande")));
   const s = { datum: (a, b) => b.publicerad.localeCompare(a.publicerad), match: (a, b) => b.poang - a.poang || b.publicerad.localeCompare(a.publicerad),
     ort: (a, b) => a.kommun.localeCompare(b.kommun, "sv") || b.publicerad.localeCompare(a.publicerad), sista: (a, b) => (a.status !== "aktuell") - (b.status !== "aktuell") || (a.sista || "9").localeCompare(b.sista || "9") }[st.sort];
   return r.sort(s);
 }
-// Erfarenhetskraven visas som punktlista på egen rad, så de upprepas inte bland övriga krav
-const ERF_KRAV = ["Erfarenhet av beredskap/kris", "Erfarenhet av säkerhet/risk", "Flera års erfarenhet", "Tidigare erfarenhet"];
-const ovrigaKrav = a => (a.krav || []).filter(k => !ERF_KRAV.includes(k));
+// Länk till Platsbanken bara för aktuella annonser: arkiverade är borttagna där
+const annonsLank = a => a.status === "aktuell" ? sakerAnnonsUrl(a.url) : "";
 const fmt = d => d ? new Date(d).toLocaleDateString("sv-SE", { day: "numeric", month: "short", year: "numeric" }) : "";
 function renderList() {
   const r = filtered();
   $("count").textContent = `${r.length.toLocaleString("sv-SE")} annonser` + (st.q.trim() ? (TEXT_STATUS === "klar" ? " (sökt i hela annonstexten)" : TEXT_STATUS === "laddar" ? " (laddar annonstexterna…)" : TEXT_STATUS === "fel" ? " (sökt i rubrik och utdrag)" : "") : "");
   $("list").innerHTML = r.length ? r.slice(0, st.shown).map(a => `<article class="ad m-${a.match}">
-    <div class="head"><h3>${sakerAnnonsUrl(a.url) ? `<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.rubrik)}</a>` : esc(a.rubrik)}</h3>
+    <div class="head"><h3>${annonsLank(a) ? `<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.rubrik)}</a>` : esc(a.rubrik)}</h3>
       <div class="meta">${esc(a.arbetsgivare)} · <b>${esc(a.kommun)}</b>, ${esc(a.lan)}${a.omfattning ? " · " + esc(a.omfattning) : ""}</div></div>
     <div class="right"><span class="chip ${a.status === "aktuell" ? "now" : "plain"}">${a.status === "aktuell" ? "Aktuell" : "Arkiverad"}</span>
       <span class="date">Publicerad ${fmt(a.publicerad)}</span><span class="date">${a.status === "aktuell" && a.sista ? `Sista dag ${fmt(a.sista)}` : "Ansökan stängd"}</span></div>
     <p class="ex">${esc(a.utdrag || "Ingen beskrivning i annonsen.")}</p>
+    <div class="hel" id="hel-${esc(a.id)}" hidden></div>
+    <div class="lasrad"><button class="lasmer" type="button" data-id="${esc(a.id)}" aria-expanded="false" aria-controls="hel-${esc(a.id)}" aria-label="Läs mer om ${esc(a.rubrik)}">Läs mer</button>
+      ${annonsLank(a) ? `<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Öppna annonsen hos Arbetsförmedlingen ↗</a>` : a.status === "aktuell" ? "" : `<span class="muted">Annonsen är stängd och finns inte kvar hos Arbetsförmedlingen</span>`}</div>
     <dl class="adfacts">
-      <div><dt>Krav</dt><dd>${ovrigaKrav(a).length ? ovrigaKrav(a).map(k => `<span class="chip krav">${esc(k)}</span>`).join("") : `<span class="muted small">Inga andra tydliga krav i annonstexten</span>`}</dd></div>
-      <div><dt>Erfarenhet</dt><dd>${(a.erfarenheter || []).length ? `<ul class="erf">${a.erfarenheter.map(e => `<li>${esc(e)}</li>`).join("")}</ul>` : `<span class="chip good">Kräver inte erfarenhet</span>${a.erf_ruta ? `<span class="muted small erf-ruta">Annonstexten kräver ingen erfarenhet, men arbetsgivaren har kryssat i ”erfarenhet krävs” hos Arbetsförmedlingen. Fråga gärna kontaktpersonen.</span>` : ""}`}</dd></div>
+      <div><dt>Krav</dt><dd>${kortKrav(a).length ? kortKrav(a).map(k => `<span class="chip krav">${esc(k)}</span>`).join("") : `<span class="muted small">Inga andra tydliga krav i annonstexten</span>`}</dd></div>
+      <div><dt>Utbildning</dt><dd>${utbHtml(a)}</dd></div>
+      <div><dt>Erfarenhet</dt><dd>${kraverErfarenhet(a) ? `<ul class="erf">${(a.anstallning ? ["Kräver behörighet som " + a.anstallning] : []).concat(a.erfarenheter || []).map(e => `<li>${esc(e)}</li>`).join("")}</ul>` : `<span class="chip good">Inget erfarenhetskrav hittat i texten</span>${a.erf_ruta ? `<span class="muted small erf-ruta">Annonstexten kräver ingen erfarenhet, men arbetsgivaren har kryssat i ”erfarenhet krävs” hos Arbetsförmedlingen. Fråga gärna kontaktpersonen.</span>` : ""}`}</dd></div>
       <div><dt>Passar</dt><dd>${a.junior ? `<span class="chip good">Passar nyexaminerade</span>` : ""}${a.klimat === "risk" ? `<span class="chip klim">Klimatrisker</span>` : a.klimat === "omst" ? `<span class="chip klim-omst">Klimatomställning</span>` : ""}<span class="chip ${a.match === "Hög" ? "good" : a.match === "Medel" ? "sig" : "plain"}">Matchning: ${a.match}</span>${a.omraden.slice(0, 1).map(o => `<span class="chip">${esc(o)}</span>`).join("")}${a.kurser.filter(isCourse).slice(0, 2).map(k => `<span class="chip plain">${esc(cname(k))}</span>`).join("")}</dd></div>
     </dl>
   </article>`).join("") : `<div class="empty">Inga annonser matchar filtren. Prova att rensa ett filter.</div>`;
@@ -804,18 +815,31 @@ function renderList() {
   $("more").textContent = `Visa fler (${(r.length - st.shown).toLocaleString("sv-SE")} kvar)`;
 }
 function syncControls() {
-  $("f-q").value = st.q; $("f-lan").value = st.lan; kommunOpts(); $("f-omr").value = st.omr; $("f-roll").value = st.roll; $("f-erf").value = st.erf; $("f-klim").value = st.klim; $("f-sort").value = st.sort;
+  $("f-q").value = st.q; $("f-lan").value = st.lan; kommunOpts(); $("f-omr").value = st.omr; $("f-roll").value = st.roll; $("f-erf").value = st.erf; $("f-klim").value = st.klim; $("f-utb").value = st.utb; $("f-sort").value = st.sort;
   ["status", "match"].forEach(k => $("f-" + k).querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === st[k])));
 }
 const upd = (k, v) => { st[k] = v; st.shown = 50; if (k === "lan") { st.kommun = ""; kommunOpts(); } renderList(); };
 $("f-q").oninput = e => { upd("q", e.target.value); if (TEXT_STATUS === "ej laddad") loadText().then(renderList); };
-["lan", "kommun", "omr", "roll", "erf", "klim", "sort"].forEach(k => $("f-" + k).onchange = e => upd(k, e.target.value));
+["lan", "kommun", "omr", "roll", "erf", "klim", "utb", "sort"].forEach(k => $("f-" + k).onchange = e => upd(k, e.target.value));
 ["status", "match"].forEach(k => $("f-" + k).querySelectorAll("button").forEach(b => b.onclick = () => { upd(k, b.dataset.v); syncControls(); }));
+// "Läs mer": hela annonstexten visas i kortet i stället för utdraget
+$("list").onclick = async e => {
+  const knapp = e.target.closest(".lasmer");
+  if (!knapp) return;
+  const kort = knapp.closest(".ad"), hel = kort.querySelector(".hel"), oppna = hel.hidden;
+  hel.hidden = !oppna; kort.querySelector(".ex").hidden = oppna;
+  knapp.setAttribute("aria-expanded", oppna);
+  knapp.textContent = oppna ? "Visa mindre" : "Läs mer";
+  knapp.setAttribute("aria-label", knapp.textContent + " om " + kort.querySelector("h3").textContent);
+  if (!oppna) { if (kort.getBoundingClientRect().top < 0) kort.scrollIntoView({ block: "start" }); return; }
+  if (TEXT_STATUS !== "klar") { hel.innerHTML = `<p class="muted">Laddar hela annonsen…</p>`; await loadText(); }
+  hel.innerHTML = annonsHtml(TEXTER[knapp.dataset.id]) || `<p>${esc(kort.querySelector(".ex").textContent)}</p><p class="muted">Hela annonstexten kunde inte laddas. ${location.protocol === "file:" ? "Den går bara att läsa på den publika sidan, inte när filen öppnas direkt på datorn." : "Ladda om sidan och försök igen."}</p>`;
+};
 $("more").onclick = () => { st.shown += 50; renderList(); };
 $("ftoggle").onclick = () => { const o = $("more-filters").classList.toggle("open"); $("ftoggle").setAttribute("aria-expanded", o); };
 function fcount() { const n = aktivaFilter(st); $("fcount").hidden = !n; $("fcount").textContent = n; }
-$("reset").onclick = () => { Object.assign(st, { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", status: "alla", match: "alla", shown: 50 }); syncControls(); renderList(); };
-function go(f) { Object.assign(st, { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", shown: 50 }, f); syncControls(); renderList(); if (st.q && TEXT_STATUS === "ej laddad") loadText().then(renderList); location.hash = "annonser"; window.scrollTo(0, 0); }
+$("reset").onclick = () => { Object.assign(st, { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", utb: "", status: "alla", match: "alla", shown: 50 }); syncControls(); renderList(); };
+function go(f) { Object.assign(st, { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", utb: "", shown: 50 }, f); syncControls(); renderList(); if (st.q && TEXT_STATUS === "ej laddad") loadText().then(renderList); location.hash = "annonser"; window.scrollTo(0, 0); }
 
 // Valbara kurser: kompetensprofil och kort per kurs
 (function () {

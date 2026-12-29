@@ -18,9 +18,7 @@ ROT = hjalp.ROT
 def ladda():
     with open(os.path.join(ROT, "data", "annonser.json"), encoding="utf-8") as f:
         ads = json.load(f)["annonser"]
-    with open(os.path.join(ROT, "data", "annonstext.json"), encoding="utf-8") as f:
-        tx = json.load(f)
-    return ads, tx
+    return ads, S.las_texter(os.path.join(ROT, "data", "annonstext.json"))
 
 
 class Avrundning(unittest.TestCase):
@@ -102,7 +100,7 @@ class RiktigaSiffror(unittest.TestCase):
     def test_erfarenhet_delar_upp_alla_annonser(self):
         f = self.st["fakta"]
         self.assertEqual(f["kraver_erfarenhet"] + f["kraver_inte_erfarenhet"], self.n)
-        self.assertEqual(f["kraver_erfarenhet"], len([a for a in self.ads if a["erfarenheter"]]))
+        self.assertEqual(f["kraver_erfarenhet"], len([a for a in self.ads if a["erfarenheter"] or a["anstallning"]]))
         self.assertTrue(all(not a["erfarenheter"] for a in self.ads if a["junior"]), "nyexaminerade har inga erfarenhetskrav")
         self.assertEqual(f["erfarenhet_bara_ruta"], len([a for a in self.ads if a["erf_ruta"]]))
         self.assertTrue(all(not a["erfarenheter"] for a in self.ads if a["erf_ruta"]), "rutan anmärks bara när texten saknar krav")
@@ -201,7 +199,7 @@ const L = require(process.argv[1]); const fs = require("fs"); const path = requi
 const rot = process.argv[2], ord = JSON.parse(process.argv[3]);
 const ads = JSON.parse(fs.readFileSync(path.join(rot, "data/annonser.json"), "utf8")).annonser;
 const tx = JSON.parse(fs.readFileSync(path.join(rot, "data/annonstext.json"), "utf8"));
-ads.forEach(a => { a._s = (a.rubrik + " " + a.arbetsgivare + " " + a.kommun + " " + a.lan + " " + a.utdrag).toLowerCase(); if (tx[a.id]) a._s += " " + tx[a.id]; });
+ads.forEach(a => { a._s = (a.rubrik + " " + a.arbetsgivare + " " + a.kommun + " " + a.lan + " " + a.utdrag).toLowerCase(); if (tx[a.id]) a._s += " " + L.soktext(tx[a.id]); });
 const ut = {}; for (const q of ord) ut[q] = ads.filter(a => L.makeMatcher(q)(a._s)).length;
 console.log(JSON.stringify(ut));
 """
@@ -209,6 +207,13 @@ console.log(JSON.stringify(ut));
                              capture_output=True, text=True, check=True)
         js = json.loads(res.stdout)
         self.assertEqual(js, py)
+
+    def test_samma_soktext(self):
+        prov = ["Ett  STYCKE\n\nTill\u00a0slut ", "å" * 6000, "\U0001f6a8 Kris " * 900, ""]
+        skript = "const L = require(process.argv[1]); console.log(JSON.stringify(JSON.parse(process.argv[2]).map(L.soktext)));"
+        res = subprocess.run(["node", "-e", skript, os.path.join(ROT, "skript", "logik.js"), json.dumps(prov)],
+                             capture_output=True, text=True, check=True)
+        self.assertEqual(json.loads(res.stdout), [S.soktext(t) for t in prov])
 
 
 if __name__ == "__main__":

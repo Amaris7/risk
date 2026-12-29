@@ -68,10 +68,28 @@ class Urval(unittest.TestCase):
     def test_arkiverad_status(self):
         self.assertEqual(H.bearbeta(annons(), "historisk", "x", fran="2026-01-01")["status"], "arkiverad")
 
-    def test_text_och_utdrag_kortas(self):
-        r = H.bearbeta(annons(description={"text": "krisberedskap RSA krisledning övningar " * 500}), "aktuell", "x", fran="2026-01-01")
+    def test_utdrag_kortas_men_hela_texten_sparas(self):
+        text = ("krisberedskap RSA krisledning övningar " * 500).strip()
+        r = H.bearbeta(annons(description={"text": text}), "aktuell", "x", fran="2026-01-01")
         self.assertLessEqual(len(r["utdrag"]), 200)
-        self.assertLessEqual(len(r["text"]), H.TEXT_MAX)
+        self.assertEqual(r["text"], text)
+
+    def test_utdrag_slutar_vid_helt_ord(self):
+        u = H.gor_utdrag("ettlångtord " * 40)
+        self.assertRegex(u, r"ettlångtord …$")
+        self.assertEqual(H.gor_utdrag("Kort text."), "Kort text.")
+
+    def test_text_behaller_stycken_och_versaler(self):
+        self.assertEqual(H.rensa_text("Om  jobbet\r\n\n Du leder\u200b arbetet.\n"), "Om jobbet\nDu leder arbetet.")
+
+    def test_kontaktuppgifter_tas_bort_bara_i_arkiverade(self):
+        text = "Ring Kim, 08-123 45 67, 070-123\u00a045\u00a067 eller +46 70 123 45 67. Mejl: kim@exempel.se"
+        self.assertEqual(H.rensa_text(text, arkiverad=True).count("[telefonnummer borttaget]"), 3)
+        self.assertNotIn("kim@", H.rensa_text(text, arkiverad=True))
+        self.assertIn("08-123 45 67", H.rensa_text(text))
+        for inte in ("Lön 42 000 – 51 000 kr", "Ref 2026-01-15", "Diarienummer 03166-2026-2", "lagen (2018:585)", "651 88 Karlstad", "org.nr 202100-3120"):
+            with self.subTest(text=inte):
+                self.assertEqual(H.rensa_text(inte, arkiverad=True), inte)
 
 
 class AnnanUtbildning(unittest.TestCase):
@@ -100,6 +118,17 @@ class AnnanUtbildning(unittest.TestCase):
         self.assertTrue(self.ta_med("Doktorand i trafiksäkerhet"))
         self.assertTrue(self.ta_med("Doktorand i krisberedskap"))
         self.assertFalse(self.ta_med("Doktorand i fysiologi och modellering av ärftlig klimatanpassning"))
+
+    def test_doktorand_som_kraver_examen_i_annat_amne(self):
+        """KAU, Doktorand i historia med fokus beredskap: rubriken nämner beredskap men behörigheten kräver historia."""
+        historia = ("\nSärskild behörighet att antas till forskarutbildningen i historia har den som avlagt examen i historia "
+                    "(eller motsvarande inom idéhistoria) på avancerad nivå och minst 120 högskolepoäng i ämnet.")
+        self.assertFalse(self.ta_med("Doktorand i historia med fokus beredskap", historia))
+        self.assertEqual(H.kraver_annat_amne(historia), "historia")
+        self.assertTrue(self.ta_med("Doktorand i krisberedskap", "\nSärskild behörighet har den som avlagt examen i riskhantering på avancerad nivå."))
+        self.assertTrue(self.ta_med("Doktorand i krisberedskap", "\nSärskild behörighet har den som avlagt examen i statistik eller annat ämne som är relevant."))
+        # Gäller bara doktorandtjänster
+        self.assertTrue(self.ta_med("Beredskapssamordnare", historia))
 
     def test_andra_forskningsroller_finns_kvar(self):
         for rubrik in ("Forskningsassistent inom krisberedskap", "Universitetsadjunkt i risk och miljöstudier",
@@ -178,6 +207,44 @@ class Krav(unittest.TestCase):
         self.assertIn("Körkort", r["krav"])
 
 
+class Examenskrav(unittest.TestCase):
+    def test_bestamda_examina(self):
+        for text, vantat in (
+                ("Behörig är den som har en mastersexamen med riskhantering som huvudämne.", ["Master i riskhantering"]),
+                ("Vi söker dig som har socionomexamen.", ["Socionomexamen"]),
+                ("civilingenjörsexamen eller annan utbildning som myndigheten bedömer relevant", ["Civilingenjörsexamen eller likvärdigt"]),
+                ("Du har brandingenjörsexamen från Luleå eller Lund.", ["Brandingenjörsexamen"]),
+                ("Du har brandingenjörsexamen.\nAlternativt annan utbildning som ger behörighet.", ["Brandingenjörsexamen eller likvärdigt"]),
+                ("Socionomexamen är meriterande.", []),
+                ("", [])):
+            with self.subTest(text=text):
+                self.assertEqual(H.hitta_examen(text), vantat)
+
+    def test_examen_raknas_som_akademisk_examen(self):
+        r = H.bearbeta(annons(description={"text": annons()["description"]["text"] + "\nDu har socionomexamen."}), "aktuell", "x", fran="2026-01-01")
+        self.assertEqual((r["examen"], r["krav"]), (["Socionomexamen"], ["Akademisk examen"]))
+
+    def test_doktorandkrav(self):
+        self.assertEqual(H.doktorandkrav("Läs mer på webben."), ["Examen på avancerad nivå", H.SE_ANNONSEN])
+        self.assertEqual(H.doktorandkrav("För särskild behörighet krävs godkända kurser om minst 60 högskolepoäng på lägst avancerad nivå "
+                                         "inom miljöteknik eller andra ämnen som bedöms relevanta."),
+                         ["Examen på avancerad nivå", "60 hp inom miljöteknik eller annat relevant ämne"])
+        self.assertEqual(H.doktorandkrav("Masterexamen eller motsvarande inom transportteknik, trafikteknik, statistik eller annat område."),
+                         ["Examen på avancerad nivå", "Master inom t.ex. transportteknik, trafikteknik eller annat relevant ämne"])
+
+    def test_viss_anstallning(self):
+        """Försvarshögskolan, föreståndare för Campus totalförsvar."""
+        text = "Uppdraget förutsätter en grundanställning som gästprofessor vid Försvarshögskolan."
+        self.assertEqual(H.hitta_anstallning(text), "gästprofessor")
+        r = H.bearbeta(annons(description={"text": annons()["description"]["text"] + "\n" + text}, experience_required=True), "aktuell", "x", fran="2026-01-01")
+        self.assertEqual(r["anstallning"], "gästprofessor")
+        self.assertFalse(r["erf_ruta"])
+        for inte in ("Anställningen förutsätter godkänd säkerhetsprövning.", "Vi förutsätter att du har god datorvana.",
+                     "Vi erbjuder en anställning som handläggare."):
+            with self.subTest(text=inte):
+                self.assertEqual(H.hitta_anstallning(inte), "")
+
+
 class Nyexaminerade(unittest.TestCase):
     def test_uttryckliga_formuleringar(self):
         for text in ("Vi söker dig som är nyexaminerad.", "Rollen passar dig i början av din karriär.", "Vi söker juniora utredare.",
@@ -231,6 +298,23 @@ class Erfarenheter(unittest.TestCase):
         self.assertEqual(H.hitta_erfarenheter("Du har erfarenhet av beredskap.", nyexad=True), [])
         self.assertEqual(H.hitta_erfarenheter("Har du erfarenhet av beredskap från dina studier är det bra."), [])
 
+    def test_ar_av_erfarenhet_utan_av_eller_inom(self):
+        for text, vantat in (("Du har:\nFlerårig relevant arbetslivserfarenhet", ["Flerårig relevant arbetslivserfarenhet"]),
+                             ("Har minst 8 års erfarenhet i ledande roll inom kommunal verksamhet", ["Minst 8 års erfarenhet i ledande roll inom kommunal verksamhet"]),
+                             ("Minst 5 års erfarenhet av kreditarbete, gärna inom bank- och finanssektorn.", ["Minst 5 års erfarenhet av kreditarbete"]),
+                             ("Minst två års relevant arbetslivserfarenhet, gärna från studieförbund", ["Minst två års relevant arbetslivserfarenhet"]),
+                             ("Du har gärna flera års erfarenhet av riskanalys.", []),
+                             ("BRM har över 25 års erfarenhet av risk- och krishantering", []),
+                             ("Meriterande är flerårig yrkeserfarenhet.", [])):
+            with self.subTest(text=text):
+                self.assertEqual(H.hitta_erfarenheter(text), vantat)
+
+    def test_kort_och_filter_sager_samma_sak(self):
+        """Arbetsgivarens egen erfarenhet får inte ge ett erfarenhetskrav som sedan döljs på kortet."""
+        r = H.bearbeta(annons(description={"text": annons()["description"]["text"] + "\nBRM har över 25 års erfarenhet av krisberedskap."}),
+                       "aktuell", "x", fran="2026-01-01")
+        self.assertEqual((r["erfarenheter"], set(r["krav"]) & H.ERFARENHETSKRAV), ([], set()))
+
     def test_langa_fraser_kortas_vid_ordgrans(self):
         f = H.hitta_erfarenheter("Du har erfarenhet av " + "mycket långa och detaljerade beskrivningar " * 6 + "av saker.")[0]
         self.assertLessEqual(len(f), 112)
@@ -278,7 +362,7 @@ class Spara(unittest.TestCase):
         post = data["annonser"][0]
         self.assertEqual(sorted(post), sorted(H.KEEP))
         self.assertNotIn("text", post, "hela texten ska bara ligga i annonstext.json")
-        self.assertEqual(texter[post["id"]], texter[post["id"]].lower())
+        self.assertEqual(texter[post["id"]], annons()["description"]["text"], "hela texten med versaler")
         self.assertIn("krisberedskap", texter[post["id"]])
 
 

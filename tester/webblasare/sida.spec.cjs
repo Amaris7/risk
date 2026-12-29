@@ -119,6 +119,38 @@ test("annonslänkar går bara till Platsbanken och öppnas säkert", async ({ pa
   }
 });
 
+test("Läs mer visar hela annonsen, och bara aktuella annonser länkar till Arbetsförmedlingen", async ({ page, request }) => {
+  const texter = await (await request.get("/data/annonstext.json")).json();
+  await page.goto("/index.html#annonser");
+  const kort = page.locator(".ad").first(), knapp = kort.locator(".lasmer");
+  const text = texter[await knapp.getAttribute("data-id")];
+  await expect(knapp).toHaveText("Läs mer");
+  await expect(kort.locator(".hel")).toBeHidden();
+  await knapp.click();
+  await expect(knapp).toHaveText("Visa mindre");
+  await expect(knapp).toHaveAttribute("aria-expanded", "true");
+  await expect(kort.locator(".ex")).toBeHidden();
+  const stycken = text.split("\n");
+  await expect(kort.locator(".hel p")).toHaveCount(stycken.length);
+  await expect(kort.locator(".hel p").last()).toHaveText(stycken[stycken.length - 1]);
+  await knapp.click();
+  await expect(kort.locator(".hel")).toBeHidden();
+  await expect(kort.locator(".ex")).toBeVisible();
+  await expect(kort.locator(".lasrad a")).toHaveText(/Öppna annonsen hos Arbetsförmedlingen/);
+  if (await page.locator("#ftoggle").isVisible()) await page.locator("#ftoggle").click();
+  await page.locator("#f-status button[data-v='arkiverad']").click();
+  await expect(page.locator(".ad").first()).toContainText("finns inte kvar hos Arbetsförmedlingen");
+  await expect(page.locator(".ad a")).toHaveCount(0);
+});
+
+test("Läs mer säger till när texten inte kan laddas", async ({ page }, info) => {
+  info.fel = null; // hämtningen stoppas med flit
+  await page.route("**/annonstext.json", r => r.abort());
+  await page.goto("/index.html#annonser");
+  await page.locator(".lasmer").first().click();
+  await expect(page.locator(".ad .hel").first()).toContainText("kunde inte laddas");
+});
+
 test("erfarenhetsfiltret minskar antalet och visar nyexaminerade", async ({ page, isMobile }) => {
   await page.goto("/index.html#annonser");
   const alla = await antal(page);
@@ -129,12 +161,27 @@ test("erfarenhetsfiltret minskar antalet och visar nyexaminerade", async ({ page
   await page.locator("#f-erf").selectOption("nej");
   const nej = await antal(page);
   expect(ja + nej).toBe(alla);
-  await expect(page.locator(".ad .adfacts").first()).toContainText("Kräver inte erfarenhet");
+  await expect(page.locator(".ad .adfacts").first()).toContainText("Inget erfarenhetskrav hittat i texten");
   await page.locator("#f-erf").selectOption("ny");
   const ny = await antal(page);
   expect(ny).toBeGreaterThan(0);
   expect(ny).toBeLessThanOrEqual(nej);
   expect(await page.locator(".ad .chip:text('Passar nyexaminerade')").count()).toBe(Math.min(ny, 50));
+});
+
+test("utbildningsfiltret delar in annonserna och kortet visar kravet", async ({ page, isMobile }) => {
+  await page.goto("/index.html#annonser");
+  const alla = await antal(page);
+  if (isMobile) await page.locator("#ftoggle").click();
+  let summa = 0;
+  for (const [typ, namn] of [["prog", "Passar programmet"], ["allman", "Allmän akademisk"], ["oppet", "Annat ämne men öppet"], ["annan", "Kräver annan utbildning"], ["inget", "Inget krav hittat"]]) {
+    await page.locator("#f-utb").selectOption(typ);
+    const n = await antal(page);
+    expect(n).toBeGreaterThan(0);
+    summa += n;
+    await expect(page.locator(".ad .adfacts").first()).toContainText(namn);
+  }
+  expect(summa).toBe(alla);
 });
 
 test("klimatfiltret visar klimatrisker och omställning och nås från yrkesrollerna", async ({ page, isMobile }) => {
@@ -232,5 +279,12 @@ test.describe("säkerhet: elak data körs inte (XSS)", () => {
     await page.goto("/tester/webblasare/_xss.html#annonser");
     await expect(page.locator(".ad h3")).toContainText("<img src=x");
     await expect(page.locator(".ad h3 a"), "javascript:-länk ska inte bli en länk").toHaveCount(0);
+    // Hela annonstexten
+    await page.route("**/annonstext.json", r => r.fulfill({ json: { 999: 'Rad ett\n<img src=x onerror="window.__xss=1"><script>window.__xss=1</script>' } }));
+    await page.reload();
+    await page.locator(".lasmer").click();
+    await expect(page.locator(".ad .hel")).toContainText("<img src=x");
+    expect(await page.locator("main img, main script").count()).toBe(0);
+    expect(await page.evaluate(() => window.__xss)).toBeUndefined();
   });
 });

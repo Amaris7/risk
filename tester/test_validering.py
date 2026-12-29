@@ -58,6 +58,10 @@ class Annonsdata(unittest.TestCase):
                 self.assertLessEqual(len(a["utdrag"]), 200)
                 self.assertIsInstance(a["krav"], list)
                 self.assertTrue(set(a["krav"]) <= set(H.KRAV_NAMN), a["krav"])
+                self.assertTrue(all(isinstance(x, str) and x for x in a["examen"]), a["examen"])
+                self.assertTrue(not a["examen"] or "Akademisk examen" in a["krav"], "bestämda examina räknas i statistiken")
+                self.assertIsInstance(a["anstallning"], str)
+                self.assertEqual(bool(a["erfarenheter"]), bool(set(a["krav"]) & H.ERFARENHETSKRAV), "erfarenhetskrav ska synas på kortet")
 
     def test_publiceringsdatum_inom_perioden(self):
         idag = datetime.date.today().isoformat()
@@ -76,9 +80,14 @@ class Annonsdata(unittest.TestCase):
         texter = json.loads(las("data", "annonstext.json"))
         saknas = [a["id"] for a in self.ads if a["id"] not in texter]
         self.assertEqual(saknas, [], "annonser utan text i annonstext.json")
-        for t in texter.values():
-            self.assertEqual(t, t.lower())
-            self.assertLessEqual(len(t), H.TEXT_MAX)
+
+    def test_arkiverade_texter_saknar_kontaktuppgifter(self):
+        texter = json.loads(las("data", "annonstext.json"))
+        for a in self.ads:
+            if a["status"] == "arkiverad":
+                with self.subTest(id=a["id"]):
+                    self.assertIsNone(H.EPOST.search(texter[a["id"]]))
+                    self.assertIsNone(H.TELEFON.search(texter[a["id"]]))
 
 
 class Kalenderdata(unittest.TestCase):
@@ -175,7 +184,7 @@ class Sakerhet(unittest.TestCase):
     def test_data_escapas_i_mallen(self):
         """Varje ${...} i mallen som tar ett fält från annonser eller kalendern måste gå genom esc()
         (eller en funktion som escapar själv). Uttryck som bara innehåller en mall (`...`) kontrolleras via sina delar."""
-        falt = re.compile(r"\.(rubrik|arbetsgivare|kommun|lan|utdrag|titel|plats|info|url|kurs|roll|omfattning|omraden|krav)\b")
+        falt = re.compile(r"\.(rubrik|arbetsgivare|kommun|lan|utdrag|titel|plats|info|url|kurs|roll|omfattning|omraden|krav|examen|anstallning|utb_text)\b")
         sakra = re.compile(r"^\s*(esc|sakerAnnonsUrl|fmt|klock|sv|list|cname)\(")
         farliga = [u for u in self.uttryck(self.mall)
                    if "`" not in u and falt.search(u) and not sakra.match(u) and "esc(" not in u and ".map(esc)" not in u]

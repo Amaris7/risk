@@ -68,8 +68,9 @@ def procent_dec(del_, hel):
 
 
 def kraver_erfarenhet(a):
-    """Samma regel som filtret på sidan (kraverErfarenhet i logik.js): annonsen har minst ett erfarenhetskrav."""
-    return bool(a.get("erfarenheter"))
+    """Samma regel som filtret på sidan (kraverErfarenhet i logik.js): annonsen har minst ett erfarenhetskrav
+    eller förutsätter en viss anställning, t.ex. som gästprofessor."""
+    return bool(a.get("erfarenheter") or a.get("anstallning"))
 
 
 def roll(rubrik):
@@ -111,6 +112,22 @@ def sok_matcher(q):
     ord_ = [w for w in (q or "").lower().split() if w]
     res = [re.compile(r"(?:^|[\W_])" + re.escape(w)) for w in ord_]  # som [^\p{L}\p{N}] i webbläsaren
     return lambda text: all(r.search(text) for r in res)
+
+
+SOK_MAX = 5000  # sökning och statistik räknas på de första 5 000 tecknen, samma som SOK_MAX i logik.js
+
+
+def soktext(text):
+    """Annonstexten som sökning och statistik räknas på: gemener, på en rad. Samma regel som soktext() i logik.js."""
+    return re.sub(r"\s+", " ", text or "").strip()[:SOK_MAX].lower()
+
+
+def las_texter(sokvag):
+    """data/annonstext.json (hela texterna) som söktexter, {id: text}."""
+    if not os.path.exists(sokvag):
+        return {}
+    with open(sokvag, encoding="utf-8") as f:
+        return {k: soktext(t) for k, t in json.load(f).items()}
 
 
 def sokbar_text(a, texter):
@@ -195,7 +212,7 @@ def rapport(stat, kompetens=None):
     f = stat["fakta"]
     namn = {"annonser": "Annonser", "aktuella": "Aktuella just nu", "hog_matchning": "Hög matchning", "orter": "Orter",
             "arbetsgivare": "Arbetsgivare", "nyexaminerade": "Passar nyexaminerade", "kraver_erfarenhet": "Kräver erfarenhet",
-            "kraver_inte_erfarenhet": "Kräver inte erfarenhet", "erfarenhet_bara_ruta": "Kräver inte erfarenhet enligt texten, men Arbetsförmedlingens ruta är ikryssad",
+            "kraver_inte_erfarenhet": "Inget erfarenhetskrav hittat i texten", "erfarenhet_bara_ruta": "Inget erfarenhetskrav hittat i texten, men Arbetsförmedlingens ruta är ikryssad",
             "klimat": "Handlar om klimatrisker och naturolyckor",
             "klimat_procent": "Andel klimatriskannonser (%)",
             "klimat_omst": "Handlar om klimatomställning, energi och utsläpp",
@@ -235,6 +252,5 @@ if __name__ == "__main__":
     import kompetenser as K
     with open(os.path.join(ROT, "data", "annonser.json"), encoding="utf-8") as fh:
         ads = json.load(fh)["annonser"]
-    with open(os.path.join(ROT, "data", "annonstext.json"), encoding="utf-8") as fh:
-        tx = json.load(fh)
+    tx = las_texter(os.path.join(ROT, "data", "annonstext.json"))
     print(rapport(berakna(ads, {c for c, _, _ in H.COURSES}, tx), K.statistik(ads, tx)))

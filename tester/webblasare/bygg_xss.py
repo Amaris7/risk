@@ -18,7 +18,7 @@ annons = {
     "publicerad": "2026-11-01", "sista": "2026-12-01", "omraden": ["Krisberedskap & civilt försvar", ELAK],
     "nyckelord": [ELAK], "utdrag": ELAK, "url": "javascript:window.__xss=1", "status": "aktuell",
     "omfattning": ELAK, "kurser": ["RHAD21/RHAD31", ELAK], "match": "Hög", "poang": 9,
-    "krav": ["Körkort", ELAK], "junior": True,
+    "krav": ["Körkort", ELAK], "junior": True, "examen": [ELAK], "anstallning": ELAK, "utb": "prog", "utb_text": ELAK, "erfarenheter": [ELAK],
 }
 data = {
     "hamtad": "2026-11-11", "fran": "2025-11-11", "kurser": [], "annonser": [annons],
