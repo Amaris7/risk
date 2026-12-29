@@ -184,7 +184,21 @@ test("utbildningsfiltret delar in annonserna och kortet visar kravet", async ({ 
   expect(summa).toBe(alla);
 });
 
-test("klimatfiltret visar klimatrisker och omställning och nås från yrkesrollerna", async ({ page, isMobile }) => {
+test("omfattningsfiltret delar in annonserna och etiketten syns på kortet", async ({ page, isMobile }) => {
+  await page.goto("/index.html#annonser");
+  const alla = await antal(page);
+  if (isMobile) await page.locator("#ftoggle").click();
+  let summa = 0;
+  for (const [typ, namn] of [["heltid", "Heltid"], ["bada", "Hel- eller deltid"], ["deltid", "Deltid"], ["ovrigt", "Behovsanställning"]]) {
+    await page.locator("#f-omf").selectOption(typ);
+    const n = await antal(page);
+    summa += n;
+    if (n) await expect(page.locator(".ad .chip.omf").first()).toContainText(namn);
+  }
+  expect(summa).toBe(alla);
+});
+
+test("klimatgrupperna nås från yrkesrollerna och nollställs med Rensa filter", async ({ page, isMobile }) => {
   await page.goto("/index.html#yrkesroller");
   const tal = async sel => parseInt((await page.locator(sel).textContent()).match(/: ([\d\s]+) av/)[1].replace(/\D/g, ""), 10);
   const risk = await tal("#roles-klim b >> nth=0"), omst = await tal("#roles-klim b >> nth=1");
@@ -202,14 +216,17 @@ test("klimatfiltret visar klimatrisker och omställning och nås från yrkesroll
   await expect(page).toHaveURL(/#annonser$/);
   expect(await antal(page)).toBe(n);
   if (isMobile) await page.locator("#ftoggle").click();
-  await expect(page.locator("#f-klim")).toHaveValue("risk");
+  await expect(page.locator("#f-klim")).toHaveCount(0);
+  await expect(page.locator("#count")).toContainText("om klimatrisker och naturolyckor");
   await page.locator("#f-roll").selectOption("");
   expect(await antal(page)).toBe(risk);
   expect(await page.locator(".ad .chip.klim").count()).toBe(Math.min(risk, 50));
-  await page.locator("#f-klim").selectOption("omst");
+  await page.goto("/index.html#yrkesroller");
+  await page.locator("#roles-klim-omst").click();
   expect(await antal(page)).toBe(omst);
   expect(await page.locator(".ad .chip.klim-omst").count()).toBe(Math.min(omst, 50));
-  await page.locator("#f-klim").selectOption("");
+  await page.locator("#reset").click();
+  await expect(page.locator("#count")).not.toContainText("klimat");
   expect(await antal(page)).toBeGreaterThan(risk + omst);
 });
 
@@ -218,7 +235,7 @@ test("alla annonskort har samma struktur med krav och matchning", async ({ page 
   const kort = page.locator(".ad");
   const n = await kort.count();
   expect(n).toBeGreaterThan(10);
-  for (const del of [".head h3", ".right .chip", ".ex", ".adfacts dt:text('Krav')", ".adfacts dt:text('Erfarenhet')", ".adfacts dt:text('Passar')"]) {
+  for (const del of [".head h3", ".right .chip:not(.omf)", ".right .chip.omf", ".ex", ".adfacts dt:text('Krav')", ".adfacts dt:text('Erfarenhet')", ".adfacts dt:text('Passar')"]) {
     expect(await page.locator(`.ad ${del}`).count(), del).toBe(n);
   }
 });

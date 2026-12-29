@@ -12,6 +12,7 @@ Kör:  python3 skript/hamta_annonser.py
 """
 import csv, datetime, json, os, re, sys, time, urllib.parse, urllib.request
 
+from omfattning import hitta_omfattning
 from utbildning import jamna_forkortningar, utbildningskrav
 
 ROT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -373,6 +374,8 @@ def bearbeta(h, src, sokterm, fran=FROM):
     else:
         utb, utb_text = utbildningskrav(krav_meningar(jamna_forkortningar(text)), "Akademisk examen" in krav,
                                         " · ".join(examen) if doktorand else "")
+    tid = (h.get("working_hours_type") or {}).get("label")
+    omf, omf_procent = hitta_omfattning(text, tid)
     hel_text = rensa_text(text, arkiverad=src != "aktuell")
     return {
         "id": str(h["id"]), "rubrik": head.strip(), "arbetsgivare": emp.get("workplace") or emp.get("name") or "Okänd arbetsgivare",
@@ -381,7 +384,9 @@ def bearbeta(h, src, sokterm, fran=FROM):
         "omraden": areas, "nyckelord": kws,
         "utdrag": gor_utdrag(hel_text), "url": url,
         "status": "aktuell" if src == "aktuell" else "arkiverad",
-        "omfattning": (h.get("working_hours_type") or {}).get("label"),
+        "omfattning": tid,           # Arbetsförmedlingens uppgift
+        "omf": omf,                  # med annonstexten inräknad, se omfattning.py
+        "omf_procent": omf_procent,
         "kurser": kurser, "match": match, "poang": score,
         "junior": nyexad,
         "erfarenheter": erfarenheter,
@@ -427,7 +432,7 @@ def hamta():
 
 # Fälten som sidan använder (texten sparas separat i annonstext.json)
 KEEP = ["id", "rubrik", "arbetsgivare", "kommun", "lan", "publicerad", "sista", "omraden", "nyckelord", "utdrag",
-        "url", "status", "omfattning", "kurser", "match", "poang", "krav", "junior", "erfarenheter", "erf_ruta",
+        "url", "status", "omfattning", "omf", "omf_procent", "kurser", "match", "poang", "krav", "junior", "erfarenheter", "erf_ruta",
         "examen", "anstallning", "utb", "utb_text"]
 
 

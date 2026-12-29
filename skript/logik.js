@@ -54,7 +54,7 @@ function klock(e) {
 
 /** Antal aktiva filter (sökningen räknas inte). */
 function aktivaFilter(st) {
-  return ["lan", "kommun", "omr", "roll"].filter(k => st[k]).length + (st.status !== "alla") + (st.match !== "alla") + (!!st.erf && st.erf !== "alla") + !!st.klim + !!st.utb;
+  return ["lan", "kommun", "omr", "roll"].filter(k => st[k]).length + (st.status !== "alla") + (st.match !== "alla") + (!!st.erf && st.erf !== "alla") + !!st.klim + !!st.utb + !!st.omf;
 }
 
 /** Säker länk: bara https-adresser till Platsbanken, annars ingen länk. */
@@ -103,5 +103,19 @@ function utbHtml(a) {
   return `<span class="chip ${UTB_FARG[typ]}">${UTB_TYPER[typ]}</span>${a.utb_text ? `<span class="small utb-text">${esc(a.utb_text)}</span>` : ""}`;
 }
 
+/** Tjänstens omfattning. Samma nycklar och namn som TYPER i skript/omfattning.py. */
+const OMF_TYPER = { heltid: "Heltid", bada: "Hel- eller deltid", deltid: "Deltid", ovrigt: "Behovsanställning eller ej angivet" };
+function omfText(a) {
+  const namn = OMF_TYPER[a.omf] || OMF_TYPER.ovrigt;
+  return a.omf_procent ? `${namn} ${a.omf_procent}` : namn;
+}
+
+/** Datumraden på kortet. Aktuella: sista ansökningsdag. Arkiverade: månaden då annonsen låg ute. */
+function datumText(a) {
+  const d = (s, val) => new Date(s + "T12:00:00").toLocaleDateString("sv-SE", val);
+  if (a.status === "aktuell") return a.sista ? "Sista dag " + d(a.sista, { day: "numeric", month: "short", year: "numeric" }) : "Ingen sista dag angiven";
+  return "Publicerad " + d(a.publicerad, { month: "short", year: "numeric" });
+}
+
 /* node-export */
-if (typeof module !== "undefined") module.exports = { esc, count, makeMatcher, kalTyp, kalRubrik, klock, aktivaFilter, sakerAnnonsUrl, erfarenhetOk, kraverErfarenhet, soktext, annonsHtml, kortKrav, UTB_TYPER, utbHtml };
+if (typeof module !== "undefined") module.exports = { esc, count, makeMatcher, kalTyp, kalRubrik, klock, aktivaFilter, sakerAnnonsUrl, erfarenhetOk, kraverErfarenhet, soktext, annonsHtml, kortKrav, UTB_TYPER, utbHtml, OMF_TYPER, omfText, datumText };

@@ -2823,6 +2823,46 @@
      "Kontinuitetshantering",
      12
     ]
+   ],
+   "utb": [
+    [
+     "prog",
+     353
+    ],
+    [
+     "allman",
+     367
+    ],
+    [
+     "oppet",
+     262
+    ],
+    [
+     "annan",
+     49
+    ],
+    [
+     "inget",
+     211
+    ]
+   ],
+   "omf": [
+    [
+     "heltid",
+     1187
+    ],
+    [
+     "bada",
+     9
+    ],
+    [
+     "deltid",
+     30
+    ],
+    [
+     "ovrigt",
+     16
+    ]
    ]
   }
  },

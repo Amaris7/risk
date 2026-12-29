@@ -10,6 +10,9 @@ import os
 import re
 from collections import Counter
 
+import omfattning
+import utbildning
+
 ROT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Yrkesroller: den första rollen vars mönster matchar rubriken gäller. Ordningen spelar alltså roll.
@@ -202,6 +205,9 @@ def berakna(annonser, kurskoder, texter=None):
             "lan": alfabetiskt(rakna(annonser, lambda a: a["lan"])),
             "omraden": rakna(annonser, lambda a: a["omraden"]),
             "roller": rakna(annonser, lambda a: a["roll"]),
+            # Alla grupper i fast ordning, även de som är tomma
+            "utb": [[k, sum(a.get("utb") == k for a in annonser)] for k, _ in utbildning.TYPER],
+            "omf": [[k, sum(a.get("omf") == k for a in annonser)] for k, _ in omfattning.TYPER],
         },
     }
 

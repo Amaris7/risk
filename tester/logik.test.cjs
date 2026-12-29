@@ -115,3 +115,12 @@ test("bestämda examina och anställningskrav visas på kortet", () => {
   assert.equal(L.erfarenhetOk(prof, "ja"), true);
   assert.deepEqual(L.kortKrav({}), []);
 });
+
+test("kortets datum och omfattning", () => {
+  const L = require("../skript/logik.js");
+  assert.match(L.datumText({ status: "aktuell", sista: "2027-01-15", publicerad: "2026-12-29" }), /^Sista dag 15 jan\.? 2027$/);
+  assert.match(L.datumText({ status: "arkiverad", sista: "2026-11-30", publicerad: "2026-11-05" }), /^Publicerad nov\.? 2026$/);
+  assert.equal(L.datumText({ status: "aktuell", sista: "", publicerad: "2026-12-29" }), "Ingen sista dag angiven");
+  assert.equal(L.omfText({ omf: "deltid", omf_procent: "75 %" }), "Deltid 75 %");
+  assert.equal(L.omfText({ omf: "heltid", omf_procent: "" }), "Heltid");
+});

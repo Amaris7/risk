@@ -551,11 +551,7 @@ button.reset { font: 600 .9rem var(--f-body); background: none; border: 0; color
         <option value="ny">Passar nyexaminerade</option>
       </select></label>
       <label>Utbildning<select id="f-utb"></select></label>
-      <label>Klimat<select id="f-klim">
-        <option value="">Alla annonser</option>
-        <option value="risk">Klimatrisker och naturolyckor</option>
-        <option value="omst">Klimatomställning, energi och utsläpp</option>
-      </select></label>
+      <label>Omfattning<select id="f-omf"></select></label>
     </div>
     <div class="bar">
       <div class="seg" role="group" aria-label="Status" id="f-status">
@@ -771,18 +767,22 @@ bars($("krav"), S.krav.map(([k, n, p]) => [k, n, `${p} %`]), { max: S.antal });
 $("om-date").textContent = DATA.hamtad; $("om-date2").textContent = DATA.hamtad; $("om-from").textContent = DATA.fran;
 
 // Annonser
-const st = { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", utb: "", status: "alla", match: "alla", sort: "datum", shown: 50 };
+const st = { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", utb: "", omf: "", status: "alla", match: "alla", sort: "datum", shown: 50 };
 function opts(sel, rows, all) { sel.innerHTML = `<option value="">${all}</option>` + rows.map(([k, v]) => `<option value="${esc(k)}">${esc(k)} (${v})</option>`).join(""); }
 opts($("f-lan"), S.filter.lan, "Alla län");
 opts($("f-omr"), S.filter.omraden, "Alla områden");
 opts($("f-roll"), S.filter.roller, "Alla roller");
 function kommunOpts() { opts($("f-kommun"), S.filter.kommuner[st.lan || ""] || [], "Alla orter"); $("f-kommun").value = st.kommun; }
 kommunOpts();
-$("f-utb").innerHTML = `<option value="">Alla annonser</option>` + Object.entries(UTB_TYPER).map(([k, namn]) => `<option value="${k}">${namn} (${ADS.filter(a => a.utb === k).length})</option>`).join("");
+const typOpts = (id, rader, namn) => { $(id).innerHTML = `<option value="">Alla annonser</option>` + rader.map(([k, n]) => `<option value="${esc(k)}">${esc(namn[k])} (${n})</option>`).join(""); };
+typOpts("f-utb", S.filter.utb, UTB_TYPER);
+typOpts("f-omf", S.filter.omf, OMF_TYPER);
 const MR = { "Hög": 3, "Medel": 2, "Grundläggande": 1 };
+// Klimatgruppen väljs bara via länkarna under Yrkesroller och nollställs med "Rensa filter"
+const KLIM_NAMN = { risk: "klimatrisker och naturolyckor", omst: "klimatomställning" };
 function filtered() {
   const q = st.q.toLowerCase().trim();
-  let r = ADS.filter(a => (!q || matchQ(a, q)) && (!st.lan || a.lan === st.lan) && (!st.kommun || a.kommun === st.kommun) && (!st.omr || a.omraden.includes(st.omr)) && (!st.roll || a.roll === st.roll) && erfarenhetOk(a, st.erf) && (!st.klim || a.klimat === st.klim) && (!st.utb || a.utb === st.utb)
+  let r = ADS.filter(a => (!q || matchQ(a, q)) && (!st.lan || a.lan === st.lan) && (!st.kommun || a.kommun === st.kommun) && (!st.omr || a.omraden.includes(st.omr)) && (!st.roll || a.roll === st.roll) && erfarenhetOk(a, st.erf) && (!st.klim || a.klimat === st.klim) && (!st.utb || a.utb === st.utb) && (!st.omf || a.omf === st.omf)
     && (st.status === "alla" || a.status === st.status) && (st.match === "alla" || (st.match === "Hög" ? a.match === "Hög" : a.match !== "Grundläggande")));
   const s = { datum: (a, b) => b.publicerad.localeCompare(a.publicerad), match: (a, b) => b.poang - a.poang || b.publicerad.localeCompare(a.publicerad),
     ort: (a, b) => a.kommun.localeCompare(b.kommun, "sv") || b.publicerad.localeCompare(a.publicerad), sista: (a, b) => (a.status !== "aktuell") - (b.status !== "aktuell") || (a.sista || "9").localeCompare(b.sista || "9") }[st.sort];
@@ -790,15 +790,14 @@ function filtered() {
 }
 // Länk till Platsbanken bara för aktuella annonser: arkiverade är borttagna där
 const annonsLank = a => a.status === "aktuell" ? sakerAnnonsUrl(a.url) : "";
-const fmt = d => d ? new Date(d).toLocaleDateString("sv-SE", { day: "numeric", month: "short", year: "numeric" }) : "";
 function renderList() {
   const r = filtered();
-  $("count").textContent = `${r.length.toLocaleString("sv-SE")} annonser` + (st.q.trim() ? (TEXT_STATUS === "klar" ? " (sökt i hela annonstexten)" : TEXT_STATUS === "laddar" ? " (laddar annonstexterna…)" : TEXT_STATUS === "fel" ? " (sökt i rubrik och utdrag)" : "") : "");
+  $("count").textContent = `${r.length.toLocaleString("sv-SE")} annonser` + (KLIM_NAMN[st.klim] ? ` om ${KLIM_NAMN[st.klim]}` : "") + (st.q.trim() ? (TEXT_STATUS === "klar" ? " (sökt i hela annonstexten)" : TEXT_STATUS === "laddar" ? " (laddar annonstexterna…)" : TEXT_STATUS === "fel" ? " (sökt i rubrik och utdrag)" : "") : "");
   $("list").innerHTML = r.length ? r.slice(0, st.shown).map(a => `<article class="ad m-${a.match}">
     <div class="head"><h3>${annonsLank(a) ? `<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.rubrik)}</a>` : esc(a.rubrik)}</h3>
-      <div class="meta">${esc(a.arbetsgivare)} · <b>${esc(a.kommun)}</b>, ${esc(a.lan)}${a.omfattning ? " · " + esc(a.omfattning) : ""}</div></div>
+      <div class="meta">${esc(a.arbetsgivare)} · <b>${esc(a.kommun)}</b>, ${esc(a.lan)}</div></div>
     <div class="right"><span class="chip ${a.status === "aktuell" ? "now" : "plain"}">${a.status === "aktuell" ? "Aktuell" : "Arkiverad"}</span>
-      <span class="date">Publicerad ${fmt(a.publicerad)}</span><span class="date">${a.status === "aktuell" && a.sista ? `Sista dag ${fmt(a.sista)}` : "Ansökan stängd"}</span></div>
+      <span class="chip ${a.omf === "heltid" || a.omf === "ovrigt" ? "plain" : "sig"} omf">${esc(omfText(a))}</span><span class="date">${esc(datumText(a))}</span>${a.status === "aktuell" ? "" : `<span class="date">Ansökan stängd</span>`}</div>
     <p class="ex">${esc(a.utdrag || "Ingen beskrivning i annonsen.")}</p>
     <div class="hel" id="hel-${esc(a.id)}" hidden></div>
     <div class="lasrad"><button class="lasmer" type="button" data-id="${esc(a.id)}" aria-expanded="false" aria-controls="hel-${esc(a.id)}" aria-label="Läs mer om ${esc(a.rubrik)}">Läs mer</button>
@@ -815,12 +814,12 @@ function renderList() {
   $("more").textContent = `Visa fler (${(r.length - st.shown).toLocaleString("sv-SE")} kvar)`;
 }
 function syncControls() {
-  $("f-q").value = st.q; $("f-lan").value = st.lan; kommunOpts(); $("f-omr").value = st.omr; $("f-roll").value = st.roll; $("f-erf").value = st.erf; $("f-klim").value = st.klim; $("f-utb").value = st.utb; $("f-sort").value = st.sort;
+  $("f-q").value = st.q; $("f-lan").value = st.lan; kommunOpts(); $("f-omr").value = st.omr; $("f-roll").value = st.roll; $("f-erf").value = st.erf; $("f-utb").value = st.utb; $("f-omf").value = st.omf; $("f-sort").value = st.sort;
   ["status", "match"].forEach(k => $("f-" + k).querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === st[k])));
 }
 const upd = (k, v) => { st[k] = v; st.shown = 50; if (k === "lan") { st.kommun = ""; kommunOpts(); } renderList(); };
 $("f-q").oninput = e => { upd("q", e.target.value); if (TEXT_STATUS === "ej laddad") loadText().then(renderList); };
-["lan", "kommun", "omr", "roll", "erf", "klim", "utb", "sort"].forEach(k => $("f-" + k).onchange = e => upd(k, e.target.value));
+["lan", "kommun", "omr", "roll", "erf", "utb", "omf", "sort"].forEach(k => $("f-" + k).onchange = e => upd(k, e.target.value));
 ["status", "match"].forEach(k => $("f-" + k).querySelectorAll("button").forEach(b => b.onclick = () => { upd(k, b.dataset.v); syncControls(); }));
 // "Läs mer": hela annonstexten visas i kortet i stället för utdraget
 $("list").onclick = async e => {
@@ -838,8 +837,8 @@ $("list").onclick = async e => {
 $("more").onclick = () => { st.shown += 50; renderList(); };
 $("ftoggle").onclick = () => { const o = $("more-filters").classList.toggle("open"); $("ftoggle").setAttribute("aria-expanded", o); };
 function fcount() { const n = aktivaFilter(st); $("fcount").hidden = !n; $("fcount").textContent = n; }
-$("reset").onclick = () => { Object.assign(st, { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", utb: "", status: "alla", match: "alla", shown: 50 }); syncControls(); renderList(); };
-function go(f) { Object.assign(st, { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", utb: "", shown: 50 }, f); syncControls(); renderList(); if (st.q && TEXT_STATUS === "ej laddad") loadText().then(renderList); location.hash = "annonser"; window.scrollTo(0, 0); }
+$("reset").onclick = () => { Object.assign(st, { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", utb: "", omf: "", status: "alla", match: "alla", shown: 50 }); syncControls(); renderList(); };
+function go(f) { Object.assign(st, { q: "", lan: "", kommun: "", omr: "", roll: "", erf: "alla", klim: "", utb: "", omf: "", shown: 50 }, f); syncControls(); renderList(); if (st.q && TEXT_STATUS === "ej laddad") loadText().then(renderList); location.hash = "annonser"; window.scrollTo(0, 0); }
 
 // Valbara kurser: kompetensprofil och kort per kurs
 (function () {

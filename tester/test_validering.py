@@ -184,7 +184,7 @@ class Sakerhet(unittest.TestCase):
     def test_data_escapas_i_mallen(self):
         """Varje ${...} i mallen som tar ett fält från annonser eller kalendern måste gå genom esc()
         (eller en funktion som escapar själv). Uttryck som bara innehåller en mall (`...`) kontrolleras via sina delar."""
-        falt = re.compile(r"\.(rubrik|arbetsgivare|kommun|lan|utdrag|titel|plats|info|url|kurs|roll|omfattning|omraden|krav|examen|anstallning|utb_text)\b")
+        falt = re.compile(r"\.(rubrik|arbetsgivare|kommun|lan|utdrag|titel|plats|info|url|kurs|roll|omfattning|omf_procent|omraden|krav|examen|anstallning|utb_text)\b")
         sakra = re.compile(r"^\s*(esc|sakerAnnonsUrl|fmt|klock|sv|list|cname)\(")
         farliga = [u for u in self.uttryck(self.mall)
                    if "`" not in u and falt.search(u) and not sakra.match(u) and "esc(" not in u and ".map(esc)" not in u]
