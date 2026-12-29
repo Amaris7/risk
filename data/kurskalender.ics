@@ -410,4 +410,83 @@ URL:https://canvas.kau.se/courses/29108/assignments/175936
 DESCRIPTION:För instruktioner se studiehandledning.\nUppgift i Canvas: htt
  ps://canvas.kau.se/courses/29108/assignments/175936
 END:VEVENT
+BEGIN:VEVENT
+UID:event-assignment-175937
+DTSTAMP:20261229T211318Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:RHAD12: Inlämning 2. Metod och resultat
+LOCATION:Canvas
+URL:https://canvas.kau.se/courses/29108/assignments/175937
+DESCRIPTION:För instruktioner se studiehandledning.\nUppgift i Canvas: htt
+ ps://canvas.kau.se/courses/29108/assignments/175937
+END:VEVENT
+BEGIN:VEVENT
+UID:event-assignment-175938
+DTSTAMP:20261229T211318Z
+DTSTART;TZID=Europe/Stockholm:20270112T160000
+DTEND;TZID=Europe/Stockholm:20270112T160000
+SUMMARY:RHAD12: Inlämning 3. Diskussion\, sammanfattning och konklusion
+LOCATION:Canvas
+URL:https://canvas.kau.se/courses/29108/assignments/175938
+DESCRIPTION:Uppgift i Canvas: https://canvas.kau.se/courses/29108/assignmen
+ ts/175938
+END:VEVENT
+BEGIN:VEVENT
+UID:rhad12-ht26-tentaanmalan@rhad-kalender
+DTSTAMP:20261229T211318Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:RHAD12: Sista dag att anmäla sig till salstentan 14/1
+LOCATION:Mitt KAU (deadline)
+DESCRIPTION:Anmälan görs i Mitt KAU senast 14 dagar före tentan\, enligt
+  studiehandledningen (avsnitt 3.2). Utan anmälan får du inte skriva. Fö
+ r lärcentrum var sista dagen 12/12.
+END:VEVENT
+BEGIN:VEVENT
+UID:rhad12-vt27-rapport-grupp@rhad-kalender
+DTSTAMP:20261229T211318Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+SUMMARY:RHAD12: Ladda upp projektrapporten i gruppens mapp (rekommenderad d
+ ag)
+LOCATION:Canvas (inlämning)
+DESCRIPTION:Rekommendation\, inte en deadline från kursen: ladda upp samma
+  dag som inlämning 3 (kl. 16.00)\, så att gruppen hinner läsa och skriv
+ a frågor till fredag 15/1 kl. 12.00.\nFilnamn: Namn_Efternamn_Projektrapp
+ ort.\nGruppindelningen meddelas i samband med inlämningen av slutversione
+ n. Finns inte mappen än\, ladda upp så fort du ser din grupp.
+END:VEVENT
+BEGIN:VEVENT
+UID:rhad12-vt27-seminariefragor@rhad-kalender
+DTSTAMP:20261229T211318Z
+DTSTART;TZID=Europe/Stockholm:20270115T120000
+DTEND;TZID=Europe/Stockholm:20270115T120000
+SUMMARY:RHAD12: Seminariefrågor – ladda upp i gruppens mapp (senast 12.0
+ 0)
+LOCATION:Canvas (inlämning)
+DESCRIPTION:Granska de andra gruppmedlemmarnas rapporter. Skriv 2–3 fråg
+ or per rapport\, med tydligt angivet vilken rapport varje fråga gäller\,
+  och ladda upp dem som en Word-fil i samma mapp som rapporten.\nFilnamn: N
+ amn_Efternamn_Seminariefrågor.\nBestäm också vem i gruppen som sammanst
+ äller frågorna till den 18:e.\nStudiehandledningen skriver "onsdag 15 ja
+ n"\, men 15/1 2027 är en fredag.
+END:VEVENT
+BEGIN:VEVENT
+UID:rhad12-vt27-sammanstallda-fragor@rhad-kalender
+DTSTAMP:20261229T211318Z
+DTSTART;TZID=Europe/Stockholm:20270118T080000
+DTEND;TZID=Europe/Stockholm:20270118T080000
+SUMMARY:RHAD12: Gruppens sammanställda frågor – en person laddar upp (s
+ enast 08.00)
+LOCATION:Canvas (inlämning)
+DESCRIPTION:En person i gruppen samlar allas seminariefrågor i ett dokumen
+ t\, sorterar dem och laddar upp det i Canvas. Kom överens i gruppen om ve
+ m som gör det.\nAlla: fundera på frågorna om din egen rapport inför se
+ minariet 08.15.\nStudiehandledningen skriver "tisdag 18 jan"\, men 18/1 20
+ 27 är en måndag.
+END:VEVENT
 END:VCALENDAR
